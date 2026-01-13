@@ -1,0 +1,1 @@
+Click on this link for the list with all issues representing user stories
