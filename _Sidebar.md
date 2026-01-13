@@ -1,4 +1,4 @@
 ### Table of Contents
-* [Introduction](Home)
+* [Introduction](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/Introduction)
 * [Backlog](Installation)
 * [Sprint Summaries](Usage-Guide)
