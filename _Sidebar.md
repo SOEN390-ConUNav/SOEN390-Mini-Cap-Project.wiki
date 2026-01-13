@@ -1,4 +1,4 @@
 ### Table of Contents
 * [Introduction](Introduction)
-* [Backlog](Installation)
+* [Backlog](Backlog)
 * [Sprint Summaries](Usage-Guide)
