@@ -1,0 +1,3 @@
+## 5.1 Personas
+## 5.2 Equity
+## 5.3 Mockups
