@@ -9,7 +9,7 @@ For all personas we have created Figma templates to document their needs and use
 <img width="799" height="735" alt="UX Persona" src="https://github.com/user-attachments/assets/04a3b217-d61e-4496-9b8b-10bfc06c871c"/>
 
 ### Student that needs to use both campuses equally
-<img width="799" height="735" alt="persona2" src="https://github.com/user-attachments/assets/46df2d0b-7147-43cd-a147-30230c6698e3" />
+<img width="799" height="735" alt="persona2" src="https://github.com/user-attachments/assets/b42013bc-409f-46a2-827b-e3db8929f92e" />
 
 ### Visitor
 <img width="799" height="735" alt="persona3" src="https://github.com/user-attachments/assets/942562fd-5378-4df2-b6db-169b1f44e39f" />
