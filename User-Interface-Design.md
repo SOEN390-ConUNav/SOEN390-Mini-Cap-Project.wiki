@@ -6,7 +6,7 @@ For all personas we have created Figma templates to document their needs and use
 
 ### Student that has a main campus and rarely needs to go to the secondary campus
 
-<img width="799" height="735" alt="UX Persona" src="https://github.com/user-attachments/assets/04a3b217-d61e-4496-9b8b-10bfc06c871c"/>
+<img width="799" height="735" alt="UX Persona" src="https://github.com/user-attachments/assets/b132ecf5-5c03-4f97-a2c4-2c2733851de4" />
 
 ### Student that needs to use both campuses equally
 <img width="799" height="735" alt="persona2" src="https://github.com/user-attachments/assets/46df2d0b-7147-43cd-a147-30230c6698e3" />
