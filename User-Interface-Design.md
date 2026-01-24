@@ -12,7 +12,8 @@ For all personas we have created Figma templates to document their needs and use
 <img width="799" height="735" alt="persona2" src="https://github.com/user-attachments/assets/eb77a2f3-e7b9-452c-acdb-88e29fa1c2d1" />
 
 ### Visitor
-<img width="799" height="735" alt="persona3" src="https://github.com/user-attachments/assets/942562fd-5378-4df2-b6db-169b1f44e39f" />
+<img width="799" height="735" alt="persona3" src="https://github.com/user-attachments/assets/d07e94f8-5c17-43b9-80d3-aecc57a60aed" />
+
 
 ### Student with reduced mobility due to his need for a wheelchair
 <img width="794" height="722" alt="persona4" src="https://github.com/user-attachments/assets/344e5f6f-513d-45b7-a409-50bb390deaf7" />
