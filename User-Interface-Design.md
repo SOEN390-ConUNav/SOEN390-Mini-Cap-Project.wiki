@@ -29,4 +29,6 @@ For all personas we have created Figma templates to document their needs and use
 
 
 ## 5.2 Equity
+
 ## 5.3 Mockups
+
