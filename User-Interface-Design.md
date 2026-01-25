@@ -26,9 +26,3 @@ For all personas we have created Figma templates to document their needs and use
 
 ### Studend with a hand injury 
 <img width="799" height="735" alt="persona7" src="https://github.com/user-attachments/assets/baa15460-7c5f-4e06-8713-da216477da7c" />
-
-
-## 5.2 Equity
-
-## 5.3 Mockups
-
