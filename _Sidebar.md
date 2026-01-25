@@ -1,4 +1,6 @@
 ### Table of Contents
+- [Home](Home)
+
 1. [Introduction](Introduction)
 2. [Backlog](Backlog)
 3. [Sprint Summaries](Sprints)
