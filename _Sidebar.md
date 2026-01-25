@@ -7,6 +7,8 @@
 - [4. Architecture](Architecture)
    - [4.2 Domain Model](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/Domain-Model)
    - [4.3 Component Diagram](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/Component-Diagram)
+   - [4.4 ER Diagram](ER Diagram)
+   - [4.5 Class Diagram](Class Diagram)
 - [5. User Interface Design](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/User-Interface-Design)
    - [5.2 Equity](Equity)
    - [5.3 Mockups](Mockups)
