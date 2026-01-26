@@ -46,7 +46,6 @@ Text
 
 <img width="397" height="487" alt="image" src="https://github.com/user-attachments/assets/22c4b6e7-ae77-4bdc-acbb-af175d50b399" />
 <img width="431" height="467" alt="image" src="https://github.com/user-attachments/assets/320701d4-3cec-4b5b-9333-09d2cd05f7ae" />
-<img width="258" height="460" alt="image" src="https://github.com/user-attachments/assets/56265e5c-a6c9-4125-beee-8ad411a19d97" />
 
 ## Settings Page Mockups
 
