@@ -6,7 +6,11 @@ The team focused greatly on researching and documenting technologies and solutio
 
 The set up for the Google Maps Api was brought forward from Sprint 2 to Sprint 1 due to its simple and quick to perform nature. The main feature of exploring the campus and so on (US1 and US2) will remain on their planned Sprint because there is no time for them to be implemented withing Sprint 1's timeframe.
 
-Table
+### Table
+| Story ID | Planned USP | Status |
+|:---------|:------------|:------:|
+| [US1.1.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/30)  | 2 | DONE |
+|Total | 2 | 2 |
 
 Burndown Chart
 
