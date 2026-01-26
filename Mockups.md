@@ -2,6 +2,8 @@
 
 ## Home Page Mockups
 
+The mockups are distributed per view (screen), each view has their own set of possible components as displayed in the pictures. Every sprint, the updated mockups shall be updated and it shall be noted besides the view. Otherwise, they have remained the same since. Finally, some mockups are literally the same thing (i.e. Home UI) for both campuses thus only one example of it has been kept in the wiki for the sake of keeping things light and compact.
+
 ### Mockup 1, 2, 3 & 4 ([US-1.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/2), [US-1.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/3))
 #### Description
 Displays the home page view of our app, a simple map that tracks the user's location and outlines the campuses buildings of Concordia University. Additionally, there a view example for a Concordia building's information pop up and another pop up and redirects the user to his phone's settings to enable location tracking.
@@ -38,33 +40,13 @@ Text
 
 ### Mockup 1 ([US-2.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/11))
 #### Description
-Tt
+This view shows the Shuttle tab, this tab shows the next buses scheduled to depart from each campus along with the possibility to view the full schedule.
 ### Personas Consideration
 Text
 
 <img width="397" height="487" alt="image" src="https://github.com/user-attachments/assets/22c4b6e7-ae77-4bdc-acbb-af175d50b399" />
-
-##### Description
-
-##### Personas Consideration
-
-#### Mockup 2 ([US-2.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/11))
-
 <img width="431" height="467" alt="image" src="https://github.com/user-attachments/assets/320701d4-3cec-4b5b-9333-09d2cd05f7ae" />
 <img width="258" height="460" alt="image" src="https://github.com/user-attachments/assets/56265e5c-a6c9-4125-beee-8ad411a19d97" />
-
-##### Description
-
-##### Personas Consideration
-
-#### Mockup 3 ([US-2.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/11))
-
-<img width="280" height="478" alt="image" src="https://github.com/user-attachments/assets/3ef98c8f-87b9-4755-a9de-7978d3e839f7" />
-
-##### Description
-
-##### Personas Consideration
-
 
 ### Settings Page Mockups
 
