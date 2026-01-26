@@ -4,9 +4,9 @@
 
 The mockups are distributed per view (screen), each view has their own set of possible components as displayed in the pictures. Every sprint, the updated mockups shall be updated and it shall be noted besides the view. Otherwise, they have remained the same since. Finally, some mockups are literally the same thing (i.e. Home UI) for both campuses thus only one example of it has been kept in the wiki for the sake of keeping things light and compact.
 
-### Mockups 1, 2, 3 & 4 ([US-1.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/2), [US-1.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/3))
+### Mockups 1, 2, 3,4 & 5 ([US-1.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/2), [US-1.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/3))
 #### Description
-Displays the home page view of our app, a simple map that tracks the user's location and outlines the campuses buildings of Concordia University. Additionally, there a view example for a Concordia building's information pop up and another pop up and redirects the user the app's settings to put his accessibility preferences.
+Displays the home page view of our app, a simple map that tracks the user's location and outlines the campuses buildings of Concordia University. Additionally, there a view example for a Concordia building's information pop up and another pop up and redirects the user the app's settings to put his accessibility preferences. There is another pop up prompting the user to turn their location on as well.
 #### Personas Consideration
 Text
 
@@ -14,6 +14,7 @@ Text
 <img width="314" height="561" alt="image" src="https://github.com/user-attachments/assets/4aa467c8-29c9-47de-b288-789b5dc06744" />
 <img width="438" height="575" alt="image" src="https://github.com/user-attachments/assets/bc423029-72c1-4a46-985a-f10be79c47f4" />
 <img width="382" height="559" alt="image" src="https://github.com/user-attachments/assets/4e542715-b7e8-4588-9ad4-c1abede726e0" />
+<img width="391" height="555" alt="image" src="https://github.com/user-attachments/assets/cb14dfd9-0003-424c-99d3-df736574103f" />
 
 ## Search Page Mockups
 
@@ -51,7 +52,7 @@ Text
 
 ### Mockups 1  ([US-1.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/2), and [US-1.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/3))
 #### Description
-This view showcases the settings tab, where the user can modify the app to its accessibility needs along with the possibility of enabling location tracking.
+This view showcases the settings tab, where the user can modify the app to its accessibility needs, enable location tracking along many other standard setting features.
 #### Personas Consideration
 Text
 
@@ -61,15 +62,4 @@ Text
 <img width="698" height="1178" alt="image" src="https://github.com/user-attachments/assets/eda8c407-a91d-4830-9aee-92cc89b7cf07" />
 <img width="698" height="1178" alt="image" src="https://github.com/user-attachments/assets/b0c551e2-e02f-445c-bee6-05a4f110ce57" />
 
-## Miscellaneous Pages
-
-#### Enable Location Page Mockup
-
-##### Mockup 1 ([US-1.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/2))
-
-<img width="391" height="555" alt="image" src="https://github.com/user-attachments/assets/cb14dfd9-0003-424c-99d3-df736574103f" />
-
-###### Description
-
-###### Personas Consideration
 
