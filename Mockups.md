@@ -4,6 +4,36 @@
 
 #### Mockup 1
 
+<img width="556" height="648" alt="image" src="https://github.com/user-attachments/assets/9479279d-4332-45e3-81f5-385845f7e8f1" />
+<img width="314" height="561" alt="image" src="https://github.com/user-attachments/assets/4aa467c8-29c9-47de-b288-789b5dc06744" />
+
+##### Description
+
+##### Personas Consideration
+
+#### Mockup 2
+
+<img width="438" height="575" alt="image" src="https://github.com/user-attachments/assets/bc423029-72c1-4a46-985a-f10be79c47f4" />
+
+##### Description
+
+##### Personas Consideration
+
+#### Mockup 3
+
+<img width="382" height="559" alt="image" src="https://github.com/user-attachments/assets/4e542715-b7e8-4588-9ad4-c1abede726e0" />
+
+##### Description
+
+##### Personas Consideration
+
+
+### Search Page Mockups
+
+#### Mockup 1
+
+<img width="418" height="601" alt="image" src="https://github.com/user-attachments/assets/8c79bbad-5081-4326-b8ce-95348918ac16" />
+
 ##### Description
 
 ##### Personas Consideration
@@ -36,7 +66,7 @@
 ##### Personas Consideration
 
 
-### Settings Page Mockups
+### Shuttle Schedule Page Mockups
 
 #### Mockup 1
 
@@ -57,6 +87,7 @@
 #### Mockup 3
 
 <img width="431" height="467" alt="image" src="https://github.com/user-attachments/assets/320701d4-3cec-4b5b-9333-09d2cd05f7ae" />
+<img width="258" height="460" alt="image" src="https://github.com/user-attachments/assets/56265e5c-a6c9-4125-beee-8ad411a19d97" />
 
 ##### Description
 
@@ -64,16 +95,50 @@
 
 #### Mockup 4
 
-<img width="505" height="483" alt="image" src="https://github.com/user-attachments/assets/47c494cb-be41-4db1-b903-de53b39c8db8" />
+<img width="280" height="478" alt="image" src="https://github.com/user-attachments/assets/3ef98c8f-87b9-4755-a9de-7978d3e839f7" />
 
 ##### Description
 
 ##### Personas Consideration
 
 
-### Shuttle Schedule Page Mockups
+### Settings Page Mockups
 
 #### Mockup 1
+
+<img width="698" height="1178" alt="image" src="https://github.com/user-attachments/assets/a031fcfd-81f8-479e-b6c9-2f0ecc72c60b" />
+
+##### Description
+
+##### Personas Consideration
+
+#### Mockup 2
+
+<img width="698" height="1178" alt="image" src="https://github.com/user-attachments/assets/5761bbd0-825c-4b1d-a0ec-f737c60b282b" />
+
+##### Description
+
+##### Personas Consideration
+
+#### Mockup 3
+
+<img width="698" height="1178" alt="image" src="https://github.com/user-attachments/assets/7b3e7e29-13dd-46ed-903d-4b6273e228a4" />
+
+##### Description
+
+##### Personas Consideration
+
+#### Mockup 4
+
+<img width="698" height="1178" alt="image" src="https://github.com/user-attachments/assets/eda8c407-a91d-4830-9aee-92cc89b7cf07" />
+
+##### Description
+
+##### Personas Consideration
+
+#### Mockup 5
+
+<img width="698" height="1178" alt="image" src="https://github.com/user-attachments/assets/b0c551e2-e02f-445c-bee6-05a4f110ce57" />
 
 ##### Description
 
@@ -85,6 +150,8 @@
 #### Enable Location Page Mockup
 
 ##### Mockup 1
+
+<img width="391" height="555" alt="image" src="https://github.com/user-attachments/assets/cb14dfd9-0003-424c-99d3-df736574103f" />
 
 ###### Description
 
