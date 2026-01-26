@@ -70,21 +70,13 @@
 
 #### Mockup 1
 
-<img width="535" height="470" alt="image" src="https://github.com/user-attachments/assets/d4917904-e7bf-4327-85c4-da8b5091ff4c" />
-
-##### Description
-
-##### Personas Consideration
-
-#### Mockup 2
-
 <img width="397" height="487" alt="image" src="https://github.com/user-attachments/assets/22c4b6e7-ae77-4bdc-acbb-af175d50b399" />
 
 ##### Description
 
 ##### Personas Consideration
 
-#### Mockup 3
+#### Mockup 2
 
 <img width="431" height="467" alt="image" src="https://github.com/user-attachments/assets/320701d4-3cec-4b5b-9333-09d2cd05f7ae" />
 <img width="258" height="460" alt="image" src="https://github.com/user-attachments/assets/56265e5c-a6c9-4125-beee-8ad411a19d97" />
@@ -93,7 +85,7 @@
 
 ##### Personas Consideration
 
-#### Mockup 4
+#### Mockup 3
 
 <img width="280" height="478" alt="image" src="https://github.com/user-attachments/assets/3ef98c8f-87b9-4755-a9de-7978d3e839f7" />
 
