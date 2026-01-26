@@ -8,7 +8,7 @@ The mockups are distributed per view (screen), each view has their own set of po
 #### Description
 Displays the home page view of our app, a simple map that tracks the user's location and outlines the campuses buildings of Concordia University. Additionally, there a view example for a Concordia building's information pop up and another pop up and redirects the user the app's settings to put his accessibility preferences. There is another pop up prompting the user to turn their location on as well.
 #### Personas Consideration
-Text
+Alex Chen (rarely used secondary campus student), Daniel Roy (equally uses both campuses), Mark Thompson (visitor), Hugo Ortiz (wheelchair user student), Fatima Wade (color-blind), Victoria Campbell (new staff member), Maria Patel (student with hand injury), all have access to the map view displaying important information related to points of interest.
 
 <img width="556" height="648" alt="image" src="https://github.com/user-attachments/assets/9479279d-4332-45e3-81f5-385845f7e8f1" />
 <img width="314" height="561" alt="image" src="https://github.com/user-attachments/assets/4aa467c8-29c9-47de-b288-789b5dc06744" />
@@ -22,7 +22,7 @@ Text
 #### Description
 View to search and start a route to said location. It can also show nearby points of interests.
 #### Personas Consideration
-Text
+Alex Chen (rarely used secondary campus student), Daniel Roy (equally uses both campuses), Mark Thompson (visitor), Hugo Ortiz (wheelchair user student), Fatima Wade (color-blind), Victoria Campbell (new staff member), Maria Patel (student with hand injury), all have access to the search page.
 
 <img width="418" height="601" alt="image" src="https://github.com/user-attachments/assets/8c79bbad-5081-4326-b8ce-95348918ac16" />
 
@@ -31,7 +31,7 @@ Text
 #### Description
 This view has the steps he user goes through when he starts the navigation process towards the desired destination. There are directions helpful visuals for an effective and concise communication.
 #### Personas Consideration
-Text
+Alex Chen (rarely used secondary campus student), Daniel Roy (equally uses both campuses), Mark Thompson (visitor), Hugo Ortiz (wheelchair user student), Fatima Wade (color-blind), Victoria Campbell (new staff member), Maria Patel (student with hand injury), all have access to the route navigation pages afer having picked a given route.
 
 <img width="347" height="582" alt="image" src="https://github.com/user-attachments/assets/5c2b37e3-d3c3-4f6e-bcf0-0b5a2040f825" />
 <img width="502" height="949" alt="image" src="https://github.com/user-attachments/assets/ee5d65dc-add5-4a4c-bb13-f7bf3a77e74e" />
@@ -43,7 +43,7 @@ Text
 #### Description
 This view shows the Shuttle tab, this tab shows the next buses scheduled to depart from each campus along with the possibility to view the full schedule.
 ### Personas Consideration
-Text
+Alex Chen (rarely used secondary campus student), Daniel Roy (equally uses both campuses), Mark Thompson (visitor), Hugo Ortiz (wheelchair user student), Fatima Wade (color-blind), Victoria Campbell (new staff member), Maria Patel (student with hand injury), all have access to the shuttle schedule page.
 
 <img width="397" height="487" alt="image" src="https://github.com/user-attachments/assets/22c4b6e7-ae77-4bdc-acbb-af175d50b399" />
 <img width="431" height="467" alt="image" src="https://github.com/user-attachments/assets/320701d4-3cec-4b5b-9333-09d2cd05f7ae" />
@@ -54,7 +54,7 @@ Text
 #### Description
 This view showcases the settings tab, where the user can modify the app to its accessibility needs, enable location tracking along many other standard setting features.
 #### Personas Consideration
-Text
+Alex Chen (rarely used secondary campus student), Daniel Roy (equally uses both campuses), Mark Thompson (visitor), Hugo Ortiz (wheelchair user student), Fatima Wade (color-blind), Victoria Campbell (new staff member), Maria Patel (student with hand injury), all have access to all have access to the settings page in order to fine tune their experience according to their personal needs in terms of accesibilty or preferences.
 
 <img width="698" height="1178" alt="image" src="https://github.com/user-attachments/assets/a031fcfd-81f8-479e-b6c9-2f0ecc72c60b" />
 <img width="698" height="1178" alt="image" src="https://github.com/user-attachments/assets/5761bbd0-825c-4b1d-a0ec-f737c60b282b" />
