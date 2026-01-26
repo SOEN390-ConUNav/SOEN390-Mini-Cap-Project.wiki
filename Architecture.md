@@ -1,2 +1,2 @@
-## 4.1 Domain Model 
+## 4.1 Overview of Architecture
 Architecture Style
