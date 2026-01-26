@@ -2,22 +2,14 @@
 
 ### Home Page Mockups
 
-#### Mockup 1 ([US-1.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/2))
+#### Mockup 1 & 2 ([US-1.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/2), [US-1.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/3))
 ##### Description
-Displays the home page our app, a simple map that tracks the user's location and outlines the campuses buildings of Concordia University.
+Displays the home page our app, a simple map that tracks the user's location and outlines the campuses buildings of Concordia University. Additionally, there a view example for a Concordia building's information pop up.
 ##### Personas Consideration
 Text
 
 <img width="556" height="648" alt="image" src="https://github.com/user-attachments/assets/9479279d-4332-45e3-81f5-385845f7e8f1" />
 <img width="314" height="561" alt="image" src="https://github.com/user-attachments/assets/4aa467c8-29c9-47de-b288-789b5dc06744" />
-
-#### Mockup 2 ([US-1.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/3))
-##### Description
-View of a Concordia building's information pop up.
-
-##### Personas Consideration
-Text
-
 <img width="438" height="575" alt="image" src="https://github.com/user-attachments/assets/bc423029-72c1-4a46-985a-f10be79c47f4" />
 
 #### Mockup 3  ([US-1.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/2))
@@ -32,13 +24,12 @@ Text
 ### Search Page Mockups
 
 #### Mockup 1 ([US-2.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/6))
+##### Description
+View to search and start a route to said location. It can also show nearby points of interests.
+##### Personas Consideration
+Text
 
 <img width="418" height="601" alt="image" src="https://github.com/user-attachments/assets/8c79bbad-5081-4326-b8ce-95348918ac16" />
-
-##### Description
-
-##### Personas Consideration
-
 
 ### Navigation Page Mockups
 
