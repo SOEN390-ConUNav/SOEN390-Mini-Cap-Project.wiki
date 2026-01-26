@@ -2,7 +2,7 @@
 
 ### Home Page Mockups
 
-#### Mockup 1, 2 & 3 ([US-1.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/2), [US-1.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/3), [US-1.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/2))
+#### Mockup 1, 2 & 3 ([US-1.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/2), [US-1.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/3))
 ##### Description
 Displays the home page view of our app, a simple map that tracks the user's location and outlines the campuses buildings of Concordia University. Additionally, there a view example for a Concordia building's information pop up and another pop up and redirects the user to his phone's settings to enable location tracking.
 ##### Personas Consideration
