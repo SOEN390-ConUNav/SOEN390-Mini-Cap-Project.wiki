@@ -56,10 +56,11 @@ This view showcases the settings tab, where the user can modify the app to its a
 #### Personas Consideration
 Alex Chen (rarely used secondary campus student), Daniel Roy (equally uses both campuses), Mark Thompson (visitor), Hugo Ortiz (wheelchair user student), Fatima Wade (color-blind), Victoria Campbell (new staff member), Maria Patel (student with hand injury), all have access to all have access to the settings page in order to fine tune their experience according to their personal needs in terms of accesibilty or preferences.
 
-<img width="698" height="1178" alt="image" src="https://github.com/user-attachments/assets/a031fcfd-81f8-479e-b6c9-2f0ecc72c60b" />
-<img width="698" height="1178" alt="image" src="https://github.com/user-attachments/assets/5761bbd0-825c-4b1d-a0ec-f737c60b282b" />
-<img width="698" height="1178" alt="image" src="https://github.com/user-attachments/assets/7b3e7e29-13dd-46ed-903d-4b6273e228a4" />
-<img width="698" height="1178" alt="image" src="https://github.com/user-attachments/assets/eda8c407-a91d-4830-9aee-92cc89b7cf07" />
-<img width="698" height="1178" alt="image" src="https://github.com/user-attachments/assets/b0c551e2-e02f-445c-bee6-05a4f110ce57" />
+<img width="510" height="707" alt="image" src="https://github.com/user-attachments/assets/bf34fbf8-2247-4c61-bd2c-0e816ad1b228" />
+<img width="552" height="679" alt="image" src="https://github.com/user-attachments/assets/43319c23-8ac7-49b5-8c25-c86d9a53cec1" />
+<img width="608" height="654" alt="image" src="https://github.com/user-attachments/assets/ea232a9b-e666-4789-8649-54a41d19e2fb" />
+<img width="587" height="523" alt="image" src="https://github.com/user-attachments/assets/03e16d9e-c5f2-4bf0-810b-e887d2ab1110" />
+
+
 
 
