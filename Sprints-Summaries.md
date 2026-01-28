@@ -13,5 +13,6 @@ The set up for the Google Maps Api was brought forward from Sprint 2 to Sprint 1
 |Total | 2 | 2 |
 
 Burndown Chart
+<img width="90%" height="auto" alt="Figure_3" src="https://github.com/user-attachments/assets/851e96ff-ac54-4d9a-b561-e4c46eefd80e" />
 
 Retrospective
