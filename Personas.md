@@ -4,7 +4,7 @@ For the product implemented during this project we have stablished that there ar
 
 For all personas we have created Figma templates to document their needs and use cases for this application and they are the following ones:
 
-### Student that has a main campus and rarely needs to go to the secondary campus
+### First year undergrad student
 
 <img width="799" height="735" alt="UX Persona" src="https://github.com/user-attachments/assets/04a3b217-d61e-4496-9b8b-10bfc06c871c"/>
 
