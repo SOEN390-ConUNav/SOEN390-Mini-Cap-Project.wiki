@@ -21,8 +21,4 @@ For all personas we have created Figma templates to document their needs and use
 ### Student that is color-blind
 <img width="799" height="719" alt="persona5" src="https://github.com/user-attachments/assets/45f2d71b-48be-495b-be97-176e3dc18038" />
 
-### Staff member that recently started working on campus
-<img width="792" height="719" alt="persona6" src="https://github.com/user-attachments/assets/25e628f3-afe7-42bd-9f55-3e63d08e5620" />
 
-### Studend with a hand injury 
-<img width="799" height="735" alt="persona7" src="https://github.com/user-attachments/assets/baa15460-7c5f-4e06-8713-da216477da7c" />
