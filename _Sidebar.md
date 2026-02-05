@@ -10,6 +10,7 @@
    - [4.4 ER Diagram](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/ER-Diagram)
    - [4.5 Class Digram](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/Class-Diagram)
 - [5. User Interface Design](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/User-Interface-Design)
+   - [5.1 Personas](Personas)
    - [5.2 Equity](Equity)
    - [5.3 Mockups](Mockups)
 - [6. Testing Plan and Report](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/Testing-Plan-and-Report)
