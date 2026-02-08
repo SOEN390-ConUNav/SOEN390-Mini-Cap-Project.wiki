@@ -36,7 +36,7 @@ Polyline: Provides a full polyline of the trip which integrates seamlessly with 
 
 
 ## Google Places API (New)
-The project utilizes the modern Places API (New)—the updated, high-performance version of Google's location service—to provide rich data about points of interest. It allows us to set a radius and filter the places of interest. We can chose the type of places that we want like restaurants. It retrieves data of these places automatically and the data is already structured very cleanly. It was the optimal choice since we are continuing to use the various Google apis to complete our features.
+The project utilizes the modern Places API (New)—the updated, high performance version of Google's location service to provide rich data about points of interest. It allows us to set a radius and filter the places of interest. We can chose the type of places that we want like restaurants. It retrieves data of these places automatically and the data is already structured very cleanly. It was the optimal choice since we are continuing to use the various Google apis to complete our features.
 
 Key Functionalities:
 
