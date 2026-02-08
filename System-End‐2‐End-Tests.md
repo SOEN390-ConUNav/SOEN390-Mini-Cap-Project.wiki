@@ -1,2 +1,4 @@
-Discuss what automation tool you will use for e2e, we need to test individual features
-Screenshots or video links to the examples of the e2e doing its things and testing a feature.
+## Tool of Choice
+We chose Maestro as our end-2-end testing framework because of its simplicity and its compatibility with Android app made by Expo React Native. The framework is capable of automatically identify and connect to a running emulator which makes the setup process very easy for all members of the team. Maestro lets us write flows which mimics user flow and how they would navigate through the app.
+
+## Showcase of Feature 1
