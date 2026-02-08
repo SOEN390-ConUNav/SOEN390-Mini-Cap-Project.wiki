@@ -13,7 +13,7 @@ For the requirements of this project we had to chose between using Concordia's O
 
 
 ## Google Maps SDK for Android/iOS
-The Google Maps SDK is used to integrate the interactive map interface into the application. It serves as the visual foundation, allowing users to see their current location, view the suggested route, and interact with geographical data in real-time. We selected this SDK to ensure seamless compatibility with the Directions API, providing a high-performance, hardware-accelerated map experience that feels native to the device. This decision was also made with the idea of using various Google apis to complete the project.
+The Google Maps SDK is used to integrate the interactive map interface into the application. It serves as the visual foundation, allowing users to see their current location, view the suggested route, and interact with geographical data in real-time. We selected this SDK to ensure seamless compatibility with the Directions API, providing a high-performance, hardware-accelerated map experience that feels native to the device. This decision was also made with the idea of using various Google apis to complete the project. We thought of maybe using leaflet as our map api, but then foresaw many complications when trying to integrate various apis from different sources and decided it was best to choose Google apis since they are built to work together.
 
 Key functionalities:
 
