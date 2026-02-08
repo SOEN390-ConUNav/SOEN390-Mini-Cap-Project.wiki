@@ -14,7 +14,8 @@ text
 insert
 
 ## Retrospective
-insert
+
+Link for the retrospective board: https://www.reetro.app/board/69792c5e6d7e4076342de898/69846c6d7684dc7d94f97c28
 
 ### What Went Well
 text
