@@ -43,3 +43,7 @@ Key Functionalities:
 Rich Place Details: Fetches comprehensive information including business hours, user ratings, high-quality photos, and accessibility options (example: wheelchair access).
 
 Nearby Search: Used to identify points of interest within a specific radius of the user's current GPS coordinates.
+
+
+## JGraphT for Indoor Pathfinding
+For the indoor routing logic, we used JGraphT to compute the shortest path between allowed waypoints. Each floor is modeled as a weighted graph where vertices represent pre-defined allowed waypoints extracted from SVG floor plans, and edges represent valid walkable connections constrained to corridor-like movement. Edge weights are computed using the Euclidean distance between waypoints. The graph is constructed dynamically per building and floor, after which JGraphT’s shortest-path algorithms are used to calculate the optimal route between the waypoint nearest to the user’s starting room and the waypoint nearest to the destination room. This approach allowed us to decouple graph construction from path computation while relying on a robust, well-tested library for routing.
