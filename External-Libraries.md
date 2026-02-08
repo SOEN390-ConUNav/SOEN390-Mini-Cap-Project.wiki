@@ -16,6 +16,7 @@ For the requirements of this project we had to chose between using Concordia's O
 The Google Maps SDK is used to integrate the interactive map interface into the application. It serves as the visual foundation, allowing users to see their current location, view the suggested route, and interact with geographical data in real-time. We selected this SDK to ensure seamless compatibility with the Directions API, providing a high-performance, hardware-accelerated map experience that feels native to the device. This decision was also made with the idea of using various Google apis to complete the project.
 
 Key functionalities:
+
 Custom Map Rendering: It allows us to overlay the trip’s polyline directly onto the map and use custom markers to represent the user's starting point and destination.
 
 Dynamic UI Controls: It provides built-in functions and UI elements that enhance the user's ability to navigate the map during a trip. It allows us to add markers and overlays for visual clarity on some elements like the Concordia buildings.
@@ -25,6 +26,7 @@ The Directions API is used to calculate directions between locations. It provide
 as well as the polyline for the visual route of the trip. We chose this library since Google Maps Platform provides a lot of flexibility and easy integration into our app. There is a lot of different api to be used in this project and to keep it consistent we went with the Google maps. Also the polyline is build for the Google Maps api.
 
 Key Functionalities:
+
 Step-by-step directions: It breaks down the trip into steps to make instructions easy for the user to understand. Example: "Turn left in 500m"
 
 Trip estimation info: It provides an accurate estimation of time and distance for the user to reach their destination and considers the mode of transportation.
@@ -37,6 +39,7 @@ Polyline: Provides a full polyline of the trip which integrates seamlessly with 
 The project utilizes the modern Places API (New)—the updated, high-performance version of Google's location service—to provide rich data about points of interest. It allows us to set a radius and filter the places of interest. We can chose the type of places that we want like restaurants. It retrieves data of these places automatically and the data is already structured very cleanly. It was the optimal choice since we are continuing to use the various Google apis to complete our features.
 
 Key Functionalities:
+
 Rich Place Details: Fetches comprehensive information including business hours, user ratings, high-quality photos, and accessibility options (example: wheelchair access).
 
 Nearby Search: Used to identify points of interest within a specific radius of the user's current GPS coordinates.
