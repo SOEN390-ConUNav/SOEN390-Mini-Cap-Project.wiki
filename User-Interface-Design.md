@@ -1,4 +1,1 @@
-- [5. User Interface Design](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/User-Interface-Design)
-   - [5.1 Personas](Personas)
-   - [5.2 Equity](Equity)
-   - [5.3 Mockups](Mockups)
+t
