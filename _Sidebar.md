@@ -4,6 +4,7 @@
 - [1. Introduction](Introduction)
 - [2. Backlog](Backlog)
 - [3. Sprint Summaries](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/Sprints-Summaries)
+   - [3.1 Sprint 2 Summary](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/Sprint-2-Summary)
 - [4. Architecture](Architecture)
    - [4.2 Domain Model](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/Domain-Model)
    - [4.3 Component Diagram](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/Component-Diagram)
