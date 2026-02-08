@@ -1,0 +1,1 @@
+Add a screenshot from the tool you use for computing test code coverage. The report should include statement/line coverage, branch coverage, function/method coverage.
