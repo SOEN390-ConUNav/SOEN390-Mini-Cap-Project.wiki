@@ -13,7 +13,6 @@
    - [4.6 Design Patterns](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/Design-Patterns)
    - [4.7 External Libraries](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/External-Libraries)
 - [5. User Interface Design](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/User-Interface-Design)
-   - [5.1 Personas](Personas)
    - [5.2 Equity](Equity)
    - [5.3 Mockups](Mockups)
 - [6. Testing Plan and Report](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/Testing-Plan-and-Report)
