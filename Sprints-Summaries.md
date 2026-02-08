@@ -19,7 +19,7 @@ The set up for the Google Maps Api was brought forward from Sprint 2 to Sprint 1
 
 Link for the retrospective board: https://www.reetro.app/board/69792c5e6d7e4076342de898/69792e926d7e4076342de95c
 
-## What Went Well
+### What Went Well
 Overall, the team reported a positive Sprint 2 experience, with strong organization and effective communication throughout the sprint. Meetings were consistently described as organized, concise, and productive, helping the team stay aligned and focused on deliverables.
 
 Team members felt that responsibilities were generally clear, and most sprint tasks were completed as planned. Communication between team members was smooth, with quick responses and good coordination during meetings. Several participants highlighted that everyone contributed to their respective tasks and that work within subteams was well coordinated.
@@ -28,7 +28,7 @@ Sprint satisfaction metrics reflected this positive experience, with approximate
 
 ---
 
-## What Could Be Improved
+### What Could Be Improved
 Despite the overall success of the sprint, several recurring challenges were identified:
 
 - Workload imbalance: 
@@ -41,7 +41,7 @@ Despite the overall success of the sprint, several recurring challenges were ide
 
 ---
 
-## Action Items for Next Sprint
+### Action Items for Next Sprint
 To address the identified issues and improve future sprints, the team agreed on the following action items:
 
 1. Balance workload across teams: 
