@@ -1,2 +1,2 @@
-For each release you will include 3 links with the bug reports for each Sprint. In GitHub you can simply add the following suffix to your project url issues?q=label%3Abug+is%3Aclosed+milestone%3A"Sprint+3"
-where label indicates the label you use for bug-related issues (typically bug) is indicates the status of the bug (open or closed) milestone indicates the Sprint
+## Sprint 2
+Only one bug was encountered and documented this sprint. view [here.](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues?q=is%3Aissue%20state%3Aclosed%20type%3ABug)
