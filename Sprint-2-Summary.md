@@ -12,7 +12,6 @@ This sprint started off with a great start. Epic 1 was completed and fully imple
 | [US-1.2.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/1?issue=SOEN390-ConUNav%7CSOEN390-Mini-Cap-Project%7C54)  | 3 | DONE |
 | [US-1.2.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/55)  | 3 | DONE |
 | [US-2.6.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/63)  | 3 | DONE |
-
 |Total | 15 | 15 |
 
 ## Burndown Chart
