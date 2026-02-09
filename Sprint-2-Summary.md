@@ -1,8 +1,8 @@
 # Sprint 2
-description
+This sprint focused on implementing feature 1, which displays the map and the locations of the Concordia buildings. 
 
 ## Sprint Review
-text
+This sprint started off with a great start. Epic 1 was completed and fully implemented as initially planned. However, many user stories part of Epic 2, regarding the outdoor directions, were not completed and had to be moved to Sprint 3, causing delays to the project timeline. Additionally, the team was too ambitious with the number of user stories initially planned for Sprint 2, as many were moved to Sprint 3. However, part of the user stories for Epics planned for future sprints were implemented, such as Google authentication and linking one's calendar as events. Additionally, the shuttle information was implemented during this sprint. Overall, the takeaway from this sprint is to focus on one Epic, instead of many sub-issues, and to start implementation as soon as the sprint starts. 
 
 ## User Stories Table
 | Story ID | Planned USP | Status |
