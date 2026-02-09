@@ -1,1 +1,16 @@
-## Sprint 1
+## Sprint 1 Top 5 Pull Requests
+
+### PR 1. [Search View Implementation](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/75)
+This PR discussed the reason why this PR was failing a test due to dependencies issues followed by another comment offering advice on places in which further refactoring could be done to improve the quality of the code.
+
+### PR 2. [Google Directions Implementation](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/68)
+This PR discussed the local set up required for testing this PR. It was then followed by a question as to why the Expo version which previously worked as modified. It was a measure taken to satisfy the tests. Finally, the discussion ended with everyone being able to test this PR through Swagger.
+
+### PR 3. [Places of Interest Google API](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/72)
+This PR discusses the correct functionality and logic behind this PR. It tests whether it can successfully perform and return the points of interests. This was tested through Swagger and once completed, approved.
+
+### PR 4. [Import Google Calendar Schedule](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/82)
+This PR discusses about the inconsistency of the current UI with the designed one along with the comment of changing the placement of the log out button. Additionally, another comment brought out the issue of having too many .md files in different places and proposed to put all of them together in CONTRIBUTING.md. Further actions concerning this PR will be taken at a later date.
+
+### PR 5. [Bug Report - Modified the Freeze on Markers](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/83)
+This PR discusses the bug where previously markers did not load without reloading, reviewers tested this fix thoroughly and also exposed a small typo that happened to be part of the PR.
