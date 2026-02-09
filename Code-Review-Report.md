@@ -1,4 +1,4 @@
-## Sprint 1 Top 5 Pull Requests
+## Sprint 1 - Top 5 Pull Requests
 
 ### PR 1. [Search View Implementation](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/75)
 This PR discussed the reason why this PR was failing a test due to dependencies issues followed by another comment offering advice on places in which further refactoring could be done to improve the quality of the code.
