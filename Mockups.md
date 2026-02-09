@@ -1,6 +1,6 @@
 # 5.3 Mockups
 
-## Home Page Mockups
+## Home Page Mockups (Updated Sprint 2)
 
 The mockups are distributed per view (screen), each view has their own set of possible components as displayed in the pictures. Every sprint, the updated mockups shall be updated and it shall be noted besides the view. Otherwise, they have remained the same since. Finally, some mockups are literally the same thing (i.e. Home UI) for both campuses thus only one example of it has been kept in the wiki for the sake of keeping things light and compact.
 
@@ -10,7 +10,7 @@ Displays the home page view of our app, a simple map that tracks the user's loca
 #### Personas Consideration
 Alex Chen (rarely used secondary campus student), Daniel Roy (equally uses both campuses), Mark Thompson (visitor), Hugo Ortiz (wheelchair user student), Fatima Wade (color-blind), all have access to the map view displaying important information related to points of interest.
 
-<img width="556" height="648" alt="image" src="https://github.com/user-attachments/assets/9479279d-4332-45e3-81f5-385845f7e8f1" />
+<img width="491" height="551" alt="image" src="https://github.com/user-attachments/assets/c50d9a71-e8ae-4dd0-9ffa-aaa4878f32c2" />
 <img width="314" height="561" alt="image" src="https://github.com/user-attachments/assets/4aa467c8-29c9-47de-b288-789b5dc06744" />
 <img width="438" height="575" alt="image" src="https://github.com/user-attachments/assets/bc423029-72c1-4a46-985a-f10be79c47f4" />
 <img width="382" height="559" alt="image" src="https://github.com/user-attachments/assets/4e542715-b7e8-4588-9ad4-c1abede726e0" />
