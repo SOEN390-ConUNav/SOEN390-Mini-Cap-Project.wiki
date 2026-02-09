@@ -11,7 +11,8 @@ text
 |Total | 2 | 2 |
 
 ## Burndown Chart
-insert
+<img width="80%" height="480" alt="Sprint2-burndown" src="https://github.com/user-attachments/assets/f94ac26d-5410-4c65-955f-ef5215fc19a3" />
+
 
 ## Retrospective
 
