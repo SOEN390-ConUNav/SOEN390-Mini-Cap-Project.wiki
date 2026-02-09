@@ -7,8 +7,13 @@ This sprint started off with a great start. Epic 1 was completed and fully imple
 ## User Stories Table
 | Story ID | Planned USP | Status |
 |:---------|:------------|:------:|
-| [US1.1.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/30)  | 2 | DONE |
-|Total | 2 | 2 |
+| [US-1.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/54)  | 3 | DONE |
+| [US-1.1.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/53)  | 3 | DONE |
+| [US-1.2.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/1?issue=SOEN390-ConUNav%7CSOEN390-Mini-Cap-Project%7C54)  | 3 | DONE |
+| [US-1.2.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/55)  | 3 | DONE |
+| [US-2.6.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/63)  | 3 | DONE |
+
+|Total | 15 | 15 |
 
 ## Burndown Chart
 <img width="80%" height="480" alt="Sprint2-burndown" src="https://github.com/user-attachments/assets/f94ac26d-5410-4c65-955f-ef5215fc19a3" />
