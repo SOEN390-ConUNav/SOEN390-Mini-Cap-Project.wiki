@@ -11,7 +11,6 @@ Displays the home page view of our app, a simple map that tracks the user's loca
 Alex Chen (rarely used secondary campus student), Daniel Roy (equally uses both campuses), Mark Thompson (visitor), Hugo Ortiz (wheelchair user student), Fatima Wade (color-blind), all have access to the map view displaying important information related to points of interest.
 
 <img width="556" height="648" alt="image" src="https://github.com/user-attachments/assets/9479279d-4332-45e3-81f5-385845f7e8f1" />
-<img width="314" height="561" alt="image" src="https://github.com/user-attachments/assets/4aa467c8-29c9-47de-b288-789b5dc06744" />
 <img width="438" height="575" alt="image" src="https://github.com/user-attachments/assets/bc423029-72c1-4a46-985a-f10be79c47f4" />
 <img width="382" height="559" alt="image" src="https://github.com/user-attachments/assets/4e542715-b7e8-4588-9ad4-c1abede726e0" />
 <img width="391" height="555" alt="image" src="https://github.com/user-attachments/assets/cb14dfd9-0003-424c-99d3-df736574103f" />
