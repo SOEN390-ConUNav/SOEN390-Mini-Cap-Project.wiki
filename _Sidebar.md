@@ -20,6 +20,7 @@
    - [6.2 Test Coverage](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/Test-Code-Coverage)
    - [6.3 Acceptance Testing](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/Acceptance-Testing)
    - [6.4 System/End-2-End Tests](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/System-End%E2%80%902%E2%80%90End-Tests)
+   - [6.5 Usability Testing](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/Usability-Testing)
 - [7. Defect Tracking Report](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/Defect-Tracking-Report)
 - [8. Code Review Report](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/Code-Review-Report)
 - [9. Refactoring Report](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/Refactoring-Report)
