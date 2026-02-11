@@ -13,6 +13,7 @@
    - [4.5 Class Digram](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/Class-Diagram)
    - [4.6 Design Patterns](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/Design-Patterns)
    - [4.7 External Libraries](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/External-Libraries)
+   - [4.8 Package Diagram](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/Package-Diagram)
 - [5. User Interface Design](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/User-Interface-Design)
    - [5.2 Equity](Equity)
    - [5.3 Mockups](Mockups)
