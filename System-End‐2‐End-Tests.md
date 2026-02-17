@@ -6,6 +6,7 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [US-2.1.3 Implement the Search Page](#us-2.1.3-implement-the-search-page)
 
 ## US-2.1.3 Implement the Search Page
+Link to [AT-5](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
 
 ## Showcase of Feature 1
 
