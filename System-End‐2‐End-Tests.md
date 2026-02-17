@@ -15,6 +15,7 @@ Link to [AT-1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issue
 
 ## US-1.1 Create Maps with Location Tracking Part 2
 Link to [AT-2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
+![2026-02-17 10-37-21](https://github.com/user-attachments/assets/3262f6bc-ab79-4d73-8f63-b0e4e5ca8bdd)
 
 ## US-1.2 Create Campuses Markers, The Toggle and The Outlines
 Link to [AT-3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
