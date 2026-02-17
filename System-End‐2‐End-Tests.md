@@ -3,7 +3,7 @@ We chose Maestro as our end-2-end testing framework because of its simplicity an
 
 ## Acceptance Test GIFs
 The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to the Acceptance Test (AT-#) issues to be signed by the PO.1.
-* [US-2.1.3 Implement the Search Page](#US-2.1.3 Implement the Search Page)
+* [US-2.1.3 Implement the Search Page](#us-2.1.3-implement-the-search-page)
 
 ## US-2.1.3 Implement the Search Page
 
