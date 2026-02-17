@@ -4,6 +4,7 @@ We chose Maestro as our end-2-end testing framework because of its simplicity an
 ## Acceptance Test GIFs
 The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to the Acceptance Test (AT-#) issues to be signed by the PO.
 * [US-1.1 Create Maps with Location Tracking Part 1](#us-11-create-maps-with-location-tracking-part-1)
+* [US-1.1 Create Maps with Location Tracking Part 2](#us-11-create-maps-with-location-tracking-part-2)
 * [US-1.2 Create Campuses Markers, The Toggle and The Outlines](#us-12-create-campuses-markers-the-toggle-and-the-outlines)
 * [US-2.1.3 Implement the Search Page](#us-213-implement-the-search-page)
 * [US-2.1.8 Retrieve User Recent Search History](#us-218-retrieve-user-recent-search-history)
@@ -12,7 +13,8 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 Link to [AT-1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
 ![2026-02-17 10-30-48](https://github.com/user-attachments/assets/e2fae5b7-a00d-443b-8859-add4df076405)
 
-
+## US-1.1 Create Maps with Location Tracking Part 2
+Link to [AT-2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
 
 ## US-1.2 Create Campuses Markers, The Toggle and The Outlines
 Link to [AT-3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
