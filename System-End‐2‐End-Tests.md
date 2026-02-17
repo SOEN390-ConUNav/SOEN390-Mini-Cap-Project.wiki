@@ -10,7 +10,9 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 
 ## US-1.1 Create Maps with Location Tracking Part 1
 Link to [AT-1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
-![Uploading 2026-02-17 10-30-48.gif…]()
+![2026-02-17 10-30-48](https://github.com/user-attachments/assets/e2fae5b7-a00d-443b-8859-add4df076405)
+
+
 
 ## US-1.2 Create Campuses Markers, The Toggle and The Outlines
 Link to [AT-3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
