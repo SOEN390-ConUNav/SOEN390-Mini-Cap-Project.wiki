@@ -1,5 +1,7 @@
-Design Patterns
-
 ## Framework design patterns
 
+**Singleton:** Since we are using SpringBoot as our backend framework, we make extensive use of their @Service tag for our service layer classes. This tag inforces the singleton design pattern on all the classes that are marked as Severviced via the tag. Therefore, we have ensured that our service layer classes are limited to a single instance during runtime to avoid creating multple instances of our sevices which would not be needed.
+
 ## Our design patterns
+
+**Facade:** In our fronent we have a layared architecture aswell, for that reason we have a few classes that only have methods related to the calling our backend endpoints. For each backend service the frontend has a class that serves as a facade for the frontend to be able to make use of the related buisness logic without needing to know who the Service is implemented. Instead the facade object only has a set of methods for the backend endpoints to allow the frontend to reach the backend as needed. This makes it so that the fronend is not tightly coupled to any backend implementation, instead it only depends on the endpoints themselves. This means that if the backend is refactored the frontend would require very little to no changes in order to work with the refacatored backend. 
