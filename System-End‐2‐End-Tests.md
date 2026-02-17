@@ -4,7 +4,12 @@ We chose Maestro as our end-2-end testing framework because of its simplicity an
 ## Acceptance Test GIFs
 The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to the Acceptance Test (AT-#) issues to be signed by the PO.1.
 * [US-2.1.8 Retrieve User Recent Search History](#us-218-retrieve-user-recent-search-history)
+* [US-2.1.3 Implement the Search Page](#us-213-implement-the-search-page)
 
+## US-2.1.3 Implement the Search Page
+Link to [AT-4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
+
+![2026-02-17 10-08-39](https://github.com/user-attachments/assets/af3ef56a-b589-4a3d-b470-895677e2da43)
 
 ## US-2.1.8 Retrieve User Recent Search History
 Link to [AT-5](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
