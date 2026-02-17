@@ -1,5 +1,8 @@
 ## 6.5.1 Metrics
-List the metrics that you will use along with a description/definition.
+* Time to complete task: If the user completed the task, how much time did it take to complete it.
+* Number of mistakes: The number of mistakes that the user did while trying to complete the task.
+* Task success rate: Ratio between successful attempts and number of attempts.
+* Satisfaction rate (1-5 scale): On a scale of 1-5, how easy was the task?
 
 ## 6.5.2 Tools
 Discuss the research you did on tools and justify the selection of the tool(s) you will use.
