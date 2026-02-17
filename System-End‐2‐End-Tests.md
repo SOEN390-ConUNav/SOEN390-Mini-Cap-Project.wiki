@@ -11,7 +11,3 @@ Link to [AT-5](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issue
 ![2026-02-17 09-45-01 (1)](https://github.com/user-attachments/assets/702b5b94-0788-4292-b8b0-0f027648d340)
 
 
-## Showcase of Feature 1
-
-https://github.com/user-attachments/assets/0c3f3da5-6c1c-48f6-a378-70856c5da47e
-
