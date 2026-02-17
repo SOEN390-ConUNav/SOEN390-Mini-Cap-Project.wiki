@@ -5,10 +5,11 @@
 * Satisfaction rate (1-5 scale): On a scale of 1-5, how easy was the task?
 
 ## 6.5.2 Tools
-Discuss the research you did on tools and justify the selection of the tool(s) you will use.
+There are multiple types of tests such as five second testing, first click testing, preference testing, prototype testing, surveys, and think-aloud.
+We have concluded that to understand how the user thinks through a task, the best and easiest way would be to the a video recording of the user when prompted a task. This would enable us to see how the user interacts with app while being able to see the user's visual feedback.
 
 ## 6.5.3 User Group Characteristics/Load Characteristics
-For usability testing, present the characteristics (gender, age, technical expertise, etc.) of the test user group. If the test users are not the actual end-users, show that the characteristics of the test users are similar to those of the intended end-users.
+The test user group will be Concordia students between the age of 19 to 28. They should be familiar with cellular technology and using a navigation application. The user group is representative of the intended end-users. This will not represent the entirety of the end-users because there are still older or visitors that may use the app such as indicated from our user personas.
 
 ## 6.54 Test Results
 Depending on the tool(s) you selected, there are different kinds of generated reports (hot spots, mis-clicks, engagement time, time to complete a task, user errors).
