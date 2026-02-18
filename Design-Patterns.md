@@ -4,4 +4,14 @@
 
 ## Our design patterns
 
-**Facade:** In our frontend we have a layared architecture aswell, for that reason we have a few classes that only have methods related to the calling our backend endpoints. For each backend service the frontend has a class that serves as a facade for the backend. This allows the frontend to make use of the related backend buisness logic without needing direct acces to the Service object. Instead the facade object only has a set of methods to expose the backend endpoints in the frontend to allow it to reach the backend as needed. This makes it so that the fronend is not tightly coupled to any backend implementation, instead it only depends on the endpoints themselves. This means that if the backend is refactored the frontend would require very little to no changes in order to work with the refacatored backend. 
+**Facade:** In our frontend we have a layared architecture aswell, for that reason we have a few classes that only have methods related to the calling our backend endpoints. For each backend service the frontend has a class that serves as a facade for the backend. This allows the frontend to make use of the related backend buisness logic without needing direct acces to the Service object. Instead the facade object only has a set of methods to expose the backend endpoints in the frontend to allow it to reach the backend as needed. This makes it so that the fronend is not tightly coupled to any backend implementation, instead it only depends on the endpoints themselves. This means that if the backend is refactored the frontend would require very little to no changes in order to work with the refacatored backend.
+
+**Template:** In our project we have multiple pop ups that share the same UI design with little changes in terms of their content. With the template design pattern we want to have a generic pop up that is then reused by the more specialized pop ups for our building information or calendar event pop ups.
+
+**Singleton:** In our frontend we have logic that makes use of caching. We want to have a decicated object that is in charge of caching data as needed instead of having multipe objects that cache data related from a single component.
+
+**Strategy:**
+
+**Sate:**
+
+**Mediator:**
