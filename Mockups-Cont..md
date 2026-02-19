@@ -1,6 +1,6 @@
 ## Indoor Directions Page Mockups
 
-### Mockups 5  ([US-5.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/2), and [US-5.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/3))
+### Mockups 5  ([US-5.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/32), and [US-5.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/33))
 #### Description
 These mockups illustrate the indoor directions page that the user will see when navigating inside a building. The screens show how users can select a starting point and destination, view the mapped route, access step-by-step directions, and interact with search and floor selection features to easily find their way indoors.
 #### Personas Consideration
