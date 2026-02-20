@@ -12,7 +12,7 @@ We can also extract duplicated logic from our API classes related to response ha
 
 **Singleton:** In our frontend we have logic that makes use of caching. We want to have a decicated object that is in charge of caching data as needed instead of having multipe objects that cache data related from a single component.
 
-**Strategy:**
+**Strategy:** In our backend right now for finding the path between indoor classes/POI, we are implementing an algorithm that allows to find such path. However, sometimes depending on the user's settings, it might be possible that we would want to avoid certain components like stairs especially if the user is in a wheelchair.To handle this flexibility, we can use the Strategy pattern, which allows the system to choose the appropriate pathfinding algorithm at runtime based on the user’s preferences.
 
 **Sate:**
 
