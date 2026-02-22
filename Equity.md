@@ -21,14 +21,21 @@ Often, illiterate or marginalized people, as well as people with disabilities in
 ---
 
 
-### Users with Visual Disabilities(Color-Blind)
+### 2. Users with Visual Disabilities(Color-Blind)
 **Challenges**
-- Difficulty differentiating certain colors (color-blind people)
-- Difficulty reading small text
-- Blind users rely on screen readers to navigate and use applications
+-Color-blind people do not all see colors the same way. Some have problems telling red and green apart, what we call protanopia and deuteranopia, while others struggle with blue and yellow, tritanopia and a few see very few colors at all.
+- When an app uses only color to show meaning (like red = error, green = success), the message can be unclear
+- Low‑contrast colors can make text or icons hard to see
+- Charts or graphs that use many similar colors can be confusing
+- Small color changes used for warnings or active buttons may not be noticeable
 
 **Accessibility Solutions**
+- Do not rely on color alone; always add text, icons, shapes, or patterns to show meaning
+- Choose color‑blind‑friendly palettes and test them with color‑blind simulators and use strong contrast so colors stand out clearly
+- Add text labels to buttons, alerts, and graphs so users can understand them even if colors look similar
+- Make sure important changes (like errors or active states) use more than just a color change, for example, add an icon or bold text
 
+---
 
 ### 3. Users with Hearing Disabilities
 
