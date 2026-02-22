@@ -10,17 +10,27 @@ Often, illiterate or marginalized people, as well as people with disabilities in
 - Blind users rely on screen readers to navigate and use applications
 
 **Accessibility Solutions**
-- High color contrast to avoid relying solely on color
+- High color contrast to avoid relying only on color
 - Include text labels alongside icons instead of using color indicators alone
 - Ensure interface elements are clearly labeled and structured to be compatible with screen reader technologies  
   - Avoid images of text (use real text so it can be resized/read by screen readers)
-  - Use proper structure (headings/landmarks like `<main>`) so keyboard/screen-reader users can skip repetitive menus faster
+  - Use proper structure (headings/landmarks like `main`) so keyboard/screen-reader users can skip repetitive menus faster
 - Allow users to adjust text size according to their preferences
 - Provide voice-based feedback for essential information when needed
 
 ---
 
-### 2. Users with Hearing Disabilities
+
+### Users with Visual Disabilities(Color-Blind)
+**Challenges**
+- Difficulty differentiating certain colors (color-blind people)
+- Difficulty reading small text
+- Blind users rely on screen readers to navigate and use applications
+
+**Accessibility Solutions**
+
+
+### 3. Users with Hearing Disabilities
 
 **Challenges**
 - Cannot rely on audio alerts or announcements to receive information or notifications
@@ -34,7 +44,7 @@ Often, illiterate or marginalized people, as well as people with disabilities in
 
 ---
 
-### 3. Users with Motor Disabilities or Hand Injuries
+### 4. Users with Motor Disabilities or Hand Injuries
 
 **Challenges**
 - Difficulty tapping small buttons
@@ -49,7 +59,7 @@ Often, illiterate or marginalized people, as well as people with disabilities in
 
 ---
 
-### 4. Illiterate or Low-Literacy Users
+### 5. Illiterate or Low-Literacy Users
 
 **Challenges**
 - Difficulty reading long text or understanding complex terms
@@ -66,7 +76,7 @@ Often, illiterate or marginalized people, as well as people with disabilities in
 
 ---
 
-### 5. Marginalized or Underrepresented Users
+### 6. Marginalized or Underrepresented Users
 
 **Challenges**
 - Unfamiliar with the system or surrounding environment
