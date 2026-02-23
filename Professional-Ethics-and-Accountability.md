@@ -22,7 +22,7 @@ Missing a bus because our app displayed an incorrect schedule isn't just frustra
 The environmental side is not immediately obvious at first glance. But practically, people use the shuttle more when they can actually trust the schedule. Higher ridership means fewer people deciding to drive personal vehicles for quick trips across campus. That translates to less campus traffic and lower emissions. While our app is not, by itself, saving the planet, it still helps. User friction heavily influences how people travel. It's simple psychology: if we remove the confusion around the bus schedule, more people take the bus instead of driving. Persuading even a dozen students to change that habit adds up to a measurable drop in emissions over a few months.
 
 
-**Accessibility, Inclusivity, and Third-Party Bias*
+**Accessibility, Inclusivity, and Third-Party Bias**
  
 It is incredibly easy to accidentally design an app that is completely unusable for someone with motor issues or visual impairments. We actively avoided that approach. Big buttons, high contrast, and simple labels were treated as bare minimums for the build, not extra features to add on at the end. We also pull data from outside sources like Google Maps, which introduces its own risks. We can't control if Google experiences an outage or if their routing has biases, so our app explicitly labels any third-party data. Students making split-second decisions based on this info need to know exactly who is providing it.
 
