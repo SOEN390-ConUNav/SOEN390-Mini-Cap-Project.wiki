@@ -6,3 +6,6 @@ size, duplication, documentation, complexity, technical debt, security , and
 The project was around 3.9 thousand lines of code, with 0 security issues and 0% duplication. The test coverage is at 50.3%.
 Maintainability and reliability are the places where we have the most issues. for Maintainability we have around a day of technical debt and 75 code smells. for Reliability we have C of overall Rating the main issues could be summarized as losing precision for floats, and springboot annotations and field injections,
 Cyclomatic complexity is at 403 and cognitive complexity is at 220. we have around 1.8% of comments
+
+
+## Release 2
