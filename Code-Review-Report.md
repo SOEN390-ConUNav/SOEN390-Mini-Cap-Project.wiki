@@ -14,3 +14,8 @@ This PR discusses about the inconsistency of the current UI with the designed on
 
 ### PR 5. [Bug Report - Modified the Freeze on Markers](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/83)
 This PR discusses the bug where previously markers did not load without reloading, reviewers tested this fix thoroughly and also exposed a small typo that happened to be part of the PR.
+
+## Release 2 - Top 5 Pull Requests
+
+### PR 1. [Implement Directions HUD](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/125)
+This PR discusses many comments, the first comment suggested to add a grammar correction case for the number of steps in the Navigation HUD. Another comment talked about an unnecessary line in the code which was later removed. Another change was the refactoring of a test. A better test was suggested. Finally a redundant statement was centralized.
