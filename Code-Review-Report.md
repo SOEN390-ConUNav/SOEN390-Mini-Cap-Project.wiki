@@ -29,4 +29,5 @@ This PR discusses how the author could add some tests and how he could refactor 
 ## PR 4. [Search View Clickable](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/117)
 This PR discusses the lack of tests pointed out by SonarQube percentage coverage. Furthermore, some refactoring was pointed out and applied. It was mentioned that the tests coverage would be addressed at a later date.
 
-## PR 5.
+## PR 5. [Added Shuttle API and Refactored Frontend](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/104)
+This PR discusses some questions on the code and some refactoring suggestions as to keep things clear and easy to read.
