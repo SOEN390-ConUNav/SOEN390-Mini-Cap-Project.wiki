@@ -19,3 +19,8 @@ This PR discusses the bug where previously markers did not load without reloadin
 
 ### PR 1. [Implement Directions HUD](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/125)
 This PR discusses many comments, the first comment suggested to add a grammar correction case for the number of steps in the Navigation HUD. Another comment talked about an unnecessary line in the code which was later removed. Another change was the refactoring of a test. A better test was suggested. Finally a redundant statement was centralized.
+
+### PR 2. [Implementation of Nagivation](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/91)
+This PR discusses some changes made to the code, such as the change of the db port to avoid any future issues. Furthermore, a comment was about list of nearby points of interest which caused further review on behalf of the author. Further comments reminded the author to add unit tests and comply with the SonarQube merging requirements which were later addressed.
+
+### PR 3. [Next Class UI Route](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/124)
