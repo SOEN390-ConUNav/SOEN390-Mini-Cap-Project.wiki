@@ -24,3 +24,9 @@ This PR discusses many comments, the first comment suggested to add a grammar co
 This PR discusses some changes made to the code, such as the change of the db port to avoid any future issues. Furthermore, a comment was about list of nearby points of interest which caused further review on behalf of the author. Further comments reminded the author to add unit tests and comply with the SonarQube merging requirements which were later addressed.
 
 ### PR 3. [Next Class UI Route](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/124)
+This PR discusses how the author could add some tests and how he could refactor redundant/over bloated code. Finally, a comment was made to rename a variable.
+
+## PR 4. [Search View Clickable](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/117)
+This PR discusses the lack of tests pointed out by SonarQube percentage coverage. Furthermore, some refactoring was pointed out and applied. It was mentioned that the tests coverage would be addressed at a later date.
+
+## PR 5.
