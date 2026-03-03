@@ -3,7 +3,7 @@
 
 ## Sprint 4
 
-Template design pattern refactoring to extract duplicated logic from the event popup and building popup and create a template popup file
+Template design pattern refactoring to extract duplicated logic from the event popup and building popup into the new popup template class. Dead code from the commong sytling was removed from the specialized classes and common attributed were pulled up to the template class. Common functions were moved to the template class and a paramterized function was added to make use of render functions for the specialized content rendering.
 
 | Refactoring type | Commit |
 |:-----------|:------------:|
