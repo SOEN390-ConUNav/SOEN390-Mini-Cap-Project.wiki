@@ -9,3 +9,11 @@ Cyclomatic complexity is at 403 and cognitive complexity is at 220. we have arou
 
 
 ## Release 2
+### Sprint 3
+<img width="85%" height="auto" alt="image" src="https://github.com/user-attachments/assets/5f704200-588d-4334-b81a-f345e2ebd9ac" />
+
+### Metrics
+The project has reached 9.2 thousand lines of code, with 0 security issues, with this increase in lines of code we only have 0.2% duplication. The test coverage has risen to 84.6%.
+Maintainability and reliability are the places where we have the most issues. for Maintainability we have around a day of technical debt and 75 code smells. Reliability is still at a C of overall Rating with 3 bugs, as for maintainability debt has risen to 0.4%, around 2 days and 139 code smells. This will need to be taken care of before the next release.
+Cyclomatic complexity is at 1251 and cognitive complexity is at 774. we have around 1.8% of comments. Overall, test coverage has increased steadily to a higher standard, however debt is also increasing and needs to be taken care of.
+
