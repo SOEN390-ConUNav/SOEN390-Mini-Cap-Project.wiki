@@ -10,4 +10,6 @@ Release 2: Acceptance test (closed, Sprint 3 & 4):
 - [US 2.6, rejected](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/11)
 - [US 2.7, to be signed off](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/137)
 
-- [US 
+- [US 6.1, rejected](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/22)
+- [US 6.2, partially accepted](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/23)
+- [US 6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/24)
