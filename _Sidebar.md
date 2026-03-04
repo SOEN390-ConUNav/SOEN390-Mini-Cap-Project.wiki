@@ -21,6 +21,7 @@
    - [5.3 Mockups](Mockups)
    - [5.3 Mockups Cont.](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/Mockups-Cont.)
 - [6. Testing Plan and Report](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/Testing-Plan-and-Report)
+   - [6.1 Unit Testing](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/Unit-Testing)
    - [6.2 Test Coverage](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/Test-Code-Coverage)
    - [6.3 Acceptance Testing](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/Acceptance-Testing)
    - [6.4 System/End-2-End Tests](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/System-End%E2%80%902%E2%80%90End-Tests)
