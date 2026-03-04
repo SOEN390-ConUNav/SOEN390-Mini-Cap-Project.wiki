@@ -59,6 +59,10 @@ Alex Chen (rarely used secondary campus student), Daniel Roy (equally uses both 
 <img width="608" height="654" alt="image" src="https://github.com/user-attachments/assets/ea232a9b-e666-4789-8649-54a41d19e2fb" />
 <img width="587" height="523" alt="image" src="https://github.com/user-attachments/assets/03e16d9e-c5f2-4bf0-810b-e887d2ab1110" />
 
+## POI page mockups 
+### Description
+### Personas consideration
+
 
 
 
