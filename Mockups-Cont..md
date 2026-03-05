@@ -24,7 +24,7 @@ Alex Chen (rarely used secondary campus student), Daniel Roy (equally uses both 
 
 ## Search Page Mockups (Updated)
 
-### Mockup 6 ([Epic 6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/12))
+### Mockups 6 ([Epic 6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/12))
 #### Description
 View to search and start a route to said location. It can also show nearby points of interests.
 #### Personas Consideration
