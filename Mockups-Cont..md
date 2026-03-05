@@ -26,7 +26,7 @@ Alex Chen (rarely used secondary campus student), Daniel Roy (equally uses both 
 
 ### Mockups 6 ([Epic 6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/12))
 #### Description
-View to search and start a route to said location. It can also show nearby points of interests.
+View to search and start a route to said location. It can also show nearby points of interests and its details.
 #### Personas Consideration
 Alex Chen (rarely used secondary campus student), Daniel Roy (equally uses both campuses), Mark Thompson (visitor), Hugo Ortiz (wheelchair user student), Fatima Wade (color-blind), all have access to the search page.
 
