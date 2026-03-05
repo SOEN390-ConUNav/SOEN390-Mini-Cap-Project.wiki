@@ -17,3 +17,4 @@ Template design pattern refactoring to extract duplicated logic from the event p
 |Parametrized function|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/140/changes/d7657acb77917cbc1b164e744b1b145cce59c88e#diff-cb36bef4cfd6bbdafb8dbf4e74547a7067555c8b1c891c44551a79f1d8428a58R50-R89|
 |Move function|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/140/changes/d7657acb77917cbc1b164e744b1b145cce59c88e#diff-cb36bef4cfd6bbdafb8dbf4e74547a7067555c8b1c891c44551a79f1d8428a58R25-R48|
 |Hook creation|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/b7edd6f9715c434d768880a2d44caba2a4be96ae
+|Extract logic|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/fbbd3266406cbefab02d2bcd1bcfbdf23ddcb3e0
