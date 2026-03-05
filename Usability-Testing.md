@@ -6,8 +6,17 @@
 * Number of screens: The more screens users have to go through, the higher the chance they have of abandoning a task. By counting the number of screens, you can find and eliminate superfluous steps in your user flows.
 
 ## 6.5.2 Tools
-There are multiple types of tests such as five second testing, first click testing, preference testing, prototype testing, surveys, and think-aloud.
-We have concluded that to understand how the user thinks through a task, the best and easiest way would be the video recording of the user when prompted a task. This would enable us to see how the user interacts with app while being able to see the user's visual feedback.
+* Maze: Maze is a leading user research platform that offers [Mobile Usability Testing](https://maze.co/features/mobile-testing/) to help you create better, more cohesive mobile experiences. With Maze’s desktop and mobile testing platforms, your usability testing is fully native, giving you detailed recordings and mobile journey tracking.
+
+Combined with rich, quantitative metrics such as success rates, user paths, and heatmaps, Maze gives you authentic user insights in a fully mobile context. Plus, Maze also offers automated, AI-powered reports, making it easy to share your insights with stakeholders for swift, data-backed decision making.
+
+* Loop 11: Loop 11 is a UX research tool with advanced filtering and analysis capabilities. Besides offering a range of moderated and unmoderated mobile usability tests, such as A/B testing, Loop 11 also specializes in creating deep AI-assisted summaries alongside a range of flexible audio and screen recordings.
+
+* Playbook UX: Playbook UX is a user research platform that makes it especially easy to assign usability tasks and have participants record them live. While it comes with plenty of methods to choose from, Playbook UX is especially known for its flexible usability tests for mobile applications, websites, prototypes, concepts, and more. Users can quickly gather feedback in the form of videos and AI-assisted analytics reports with task completion and user flows.
+
+* UXtweak: UXtweak comes with a range of mobile testing options for Figma prototypes, beta versions on TestFlight, APK download links, Google Play, and App Store apps. It also offers a range of customization features, such as a rich text editor and follow-up questions for greater control over usability tests.
+
+* Userlytics: Userlytics is another research platform that helps you get both qualitative and quantitative data through mobile user research methods. Besides recording participants’ facial expressions during usability tests, Userlytics also offers a range of methods like A/B testing, preference tests, 5-second tests, and first-click testing.
 
 ## 6.5.3 User Group Characteristics/Load Characteristics
 The test user group will be Concordia students between the age of 19 to 28. They should be familiar with cellular technology and using a navigation application. The user group is representative of the intended end-users. This will not represent the entirety of the end-users because there are still older or visitors that may use the app such as indicated from our user personas.
