@@ -18,6 +18,10 @@
 
 We look for a tool that is simple, easy-to-use and free. User satisfaction is the most important aspect of an app and the best way to measure that is through a good usability testing tool. The project is still in its infancy thus we will not need a fancy AI powered usability testing tool. We want something that is able to easily generate reliable data that we can use and improve our app.
 
+We have decide to use UXTweak because it offers a really easy and simple setup to gather user insight.
+
+The following link brings you to our study: [CONUNAV Usability Testing](https://study.uxtweak.com/iosapp/BNJV1jwn7ic2D8uOIvWba)
+
 ## 6.5.3 User Group Characteristics/Load Characteristics
 The test user group will be Concordia students between the age of 19 to 28. They should be familiar with cellular technology and using a navigation application. The user group is representative of the intended end-users. This will not represent the entirety of the end-users because there are still older or visitors that may use the app such as indicated from our user personas.
 
