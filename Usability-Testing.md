@@ -3,7 +3,7 @@
 * Time on task: Measures how much time a user takes to complete a specific task. This metric is especially useful because longer times uncover potential user friction or confusion.
 * Tap accuracy: Measures how often users tap an element correctly on their first try. Use it to evaluate your mobile site or app’s tap targets, navigability, and overall ease-of-use when it comes to gestures.
 * Abandonment rates: This KPI tells you when users drop off in a testing session. It helps you pinpoint friction in your mobile flows where users are having the most trouble.
-* Number of screens: The more screens users have to go through, the higher the chance they have of abandoning a task. By counting the number of screens, you can find and eliminate superfluous steps in your user flows.
+* Enjoyment: The enjoyment can be measure through a Likert scale. It helps quantify the enjoyment of the user while using your app. This gives insight in the user experience of the app and how we can improve our UI and interactions.
 
 ## 6.5.2 Tools
 * Maze: Maze is a leading user research platform that offers [Mobile Usability Testing](https://maze.co/features/mobile-testing/) to help you create better, more cohesive mobile experiences. With Maze’s desktop and mobile testing platforms, your usability testing is fully native, giving you detailed recordings and mobile journey tracking. Combined with rich, quantitative metrics such as success rates, user paths, and heatmaps, Maze gives you authentic user insights in a fully mobile context. Plus, Maze also offers automated, AI-powered reports, making it easy to share your insights with stakeholders for swift, data-backed decision making.
