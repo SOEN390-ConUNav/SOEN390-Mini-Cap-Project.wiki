@@ -6,9 +6,7 @@
 * Number of screens: The more screens users have to go through, the higher the chance they have of abandoning a task. By counting the number of screens, you can find and eliminate superfluous steps in your user flows.
 
 ## 6.5.2 Tools
-* Maze: Maze is a leading user research platform that offers [Mobile Usability Testing](https://maze.co/features/mobile-testing/) to help you create better, more cohesive mobile experiences. With Maze’s desktop and mobile testing platforms, your usability testing is fully native, giving you detailed recordings and mobile journey tracking.
-
-Combined with rich, quantitative metrics such as success rates, user paths, and heatmaps, Maze gives you authentic user insights in a fully mobile context. Plus, Maze also offers automated, AI-powered reports, making it easy to share your insights with stakeholders for swift, data-backed decision making.
+* Maze: Maze is a leading user research platform that offers [Mobile Usability Testing](https://maze.co/features/mobile-testing/) to help you create better, more cohesive mobile experiences. With Maze’s desktop and mobile testing platforms, your usability testing is fully native, giving you detailed recordings and mobile journey tracking. Combined with rich, quantitative metrics such as success rates, user paths, and heatmaps, Maze gives you authentic user insights in a fully mobile context. Plus, Maze also offers automated, AI-powered reports, making it easy to share your insights with stakeholders for swift, data-backed decision making.
 
 * Loop 11: Loop 11 is a UX research tool with advanced filtering and analysis capabilities. Besides offering a range of moderated and unmoderated mobile usability tests, such as A/B testing, Loop 11 also specializes in creating deep AI-assisted summaries alongside a range of flexible audio and screen recordings.
 
