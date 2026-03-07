@@ -9,7 +9,7 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [US-2.1.3 Implement the Search Page](#us-213-implement-the-search-page)
 * [US-2.1.8 Retrieve User Recent Search History](#us-218-retrieve-user-recent-search-history)
 * [US-2.6.2 Implement the Concordia Shuttle API](#us-262-implement-the-concordia-shuttle-api)
-* [US-2.7 Having different style polylines for outdoor directions depending on mode of transport](us-27-having-different-style-polylines-for-outdoor-directions-depending-on-mode-of-transport)
+* [US-2.7 Having different style polylines for outdoor directions depending on mode of transport](#us-27-having-different-style-polylines-for-outdoor-directions-depending-on-mode-of-transport)
 
 ## US-1.1 Create Maps with Location Tracking Part 1
 Link to [AT-1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
