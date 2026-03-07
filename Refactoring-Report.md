@@ -1,6 +1,6 @@
-# Refactoring
+# Overview
 
-Most of the refactoring that occurred were based on [Refactoring Guru's catalog of refactoring techniques](https://refactoring.guru/refactoring/catalog).
+Most of the refactoring that occurred were based on [Refactoring Guru's catalog of refactoring techniques](https://refactoring.guru/refactoring/catalog). An important note, many of the refactoring solutions suggested were centered around class hierarchy, which is prevalent in languages such as Java, but less relevant in a TypeScript(React Native) heavy stack as it favors composition and functionality. Hence, many of our refactoring activities revolve around functions modifications.
 
 ## Sprint 3
 
