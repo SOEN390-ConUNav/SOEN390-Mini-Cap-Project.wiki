@@ -2,7 +2,14 @@
 
 For each release, here are the user story and their corresponding acceptance tests. 
 
-**Note**, some of the user story who have been closed don't have dedicated acceptance test issues because we initially integrated them within their given user stories:
+**Note**, some of the user story who have been closed don't have dedicated acceptance test issues because we initially integrated them within their given user stories.
+
+## Legend
+
+- Accepted = feature passed PO's acceptance test
+- Rejected = feature failed PO's acceptance test
+- Partially accepted = feature's core functionality passed PO's acceptance test
+- Pending sign-off = feature will be presented to PO next meeting
 
 ## Release 1 (Sprint 1 & 2): 
 
