@@ -8,7 +8,7 @@ These mockups illustrate the flow of importing a course schedule from the user's
 #### Personas Consideration
 Alex Chen (rarely uses the secondary campus), Daniel Roy (equally uses both campuses), Mark Thompson (visitor), Hugo Ortiz (wheelchair user student), and Fatima Wade (color-blind student) all have direct access to the Google Calendar import feature from the main page. Placing the import button prominently on the map screen reduces friction and ensures quick access without requiring navigation to a separate settings page.
 
-<img width="1030" height="730" alt="image" src="https://github.com/user-attachments/assets/d98c8590-bee2-4493-9219-e695a1f733b1" />
+<img width="895" height="807" alt="image" src="https://github.com/user-attachments/assets/0e08a63e-3635-4dc1-95a8-5ccbd517e4ff" />
 <img width="1410" height="741" alt="image" src="https://github.com/user-attachments/assets/dab2b672-ec2e-43f0-b877-82cbd2194608" />
 
 ## Indoor Directions Page Mockups
