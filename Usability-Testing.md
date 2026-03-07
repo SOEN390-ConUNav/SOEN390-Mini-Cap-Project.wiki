@@ -26,6 +26,8 @@ The following link brings you to our study: [CONUNAV Usability Testing](https://
 The test user group will be Concordia students between the age of 19 to 28. They should be familiar with cellular technology and using a navigation application. The user group is representative of the intended end-users. This will not represent the entirety of the end-users because there are still older or visitors that may use the app such as indicated from our user personas.
 
 ## 6.5.4 Test Results
+We have conducted a preliminary study to see the clarity and feasibility of the study.
+The results of the preliminary study are in the following [link](https://app.uxtweak.com/iosapp/results/221908/overview)
 Depending on the tool(s) you selected, there are different kinds of generated reports (hot spots, mis-clicks, engagement time, time to complete a task, user errors).
 In Release #3 you will add the reports after your UI improvements and compare with the previous ones.
 
