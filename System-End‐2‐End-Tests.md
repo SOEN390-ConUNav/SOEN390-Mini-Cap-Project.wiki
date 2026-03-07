@@ -46,3 +46,5 @@ Link to [AT-2.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/iss
 
 ## US-6.1 Display POIs based on distance filter set by user
 Link to [AT-6.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/149)
+
+![2026-03-07 13-33-57](https://github.com/user-attachments/assets/2bda0f54-2e29-4a3a-8768-da34865a377b)
