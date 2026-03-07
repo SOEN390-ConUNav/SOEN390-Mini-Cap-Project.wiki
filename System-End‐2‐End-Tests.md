@@ -8,6 +8,7 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [US-1.2 Create Campuses Markers, The Toggle and The Outlines](#us-12-create-campuses-markers-the-toggle-and-the-outlines)
 * [US-2.1.3 Implement the Search Page](#us-213-implement-the-search-page)
 * [US-2.1.8 Retrieve User Recent Search History](#us-218-retrieve-user-recent-search-history)
+* [US-2.6.2 Implement the Concordia Shuttle API](#us-262-implement-the-concordia-shuttle-api)
 
 ## US-1.1 Create Maps with Location Tracking Part 1
 Link to [AT-1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
@@ -30,5 +31,10 @@ Link to [AT-4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issue
 Link to [AT-5](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
 
 ![2026-02-17 09-45-01 (1)](https://github.com/user-attachments/assets/702b5b94-0788-4292-b8b0-0f027648d340)
+
+## US-2.6.2 Implement the Concordia Shuttle API
+Link to [AT-2.6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/143)
+
+![2026-03-07 13-10-57](https://github.com/user-attachments/assets/4f887e39-c860-44b6-a8bf-8f5f0fcb12f0)
 
 
