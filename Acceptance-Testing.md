@@ -41,7 +41,7 @@ For each release, here are the user story and their corresponding acceptance tes
 | [US 2.5](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/10) | [AT-2.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/141) | Partially Accepted |
 | [US-2.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/11) | [AT-2.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/161) | Rejected |
 | &nbsp;&nbsp;↳ [US-2.6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/64) | [AT-2.6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/162) | Rejected |
-| &nbsp;&nbsp;↳ [US 2.6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/135) | [AT-2.6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/135) | Rejected |
+| &nbsp;&nbsp;↳ [US 2.6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/135) | [AT-2.6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/143) | Rejected |
 | [US 2.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/137) | [AT-2.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/141) | Pending sign-off |
 | [US-4.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/18) | [AT-4.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/163) | Pending sign-off |
 | &nbsp;&nbsp;↳ [US-4.3.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/114) | [AT-4.3.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/164) | Pending sign-off |
