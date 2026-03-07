@@ -28,6 +28,7 @@ The test user group will be Concordia students between the age of 19 to 28. They
 ## 6.5.4 Test Results
 We have conducted a preliminary study to see the clarity and feasibility of the study.
 The results of the preliminary study are in the following [link](https://app.uxtweak.com/iosapp/results/221908/overview)
+
 Depending on the tool(s) you selected, there are different kinds of generated reports (hot spots, mis-clicks, engagement time, time to complete a task, user errors).
 In Release #3 you will add the reports after your UI improvements and compare with the previous ones.
 
