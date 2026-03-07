@@ -53,4 +53,4 @@ Link to [AT-6.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/iss
 ## US-6.2 Select a POI for more details and prompt to nav
 Link to [AT-6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/150)
 
-![2026-03-07 13-40-23](https://github.com/user-attachments/assets/b2e4871f-cbf0-420f-a47a-e93b4135c304)
+![2026-03-07 13-51-38](https://github.com/user-attachments/assets/bac7283a-b1c5-4d26-a488-9ae4d95241ec)
