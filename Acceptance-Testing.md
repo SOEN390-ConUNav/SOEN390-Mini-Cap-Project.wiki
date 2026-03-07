@@ -1,8 +1,24 @@
-For each release, here are the user story and their corresponding acceptance tests. Note, some of the user story who have been closed don't have dedicated acceptance test issues as we integrated them within their given user stories:
+# Overview
 
-Release 1 (Sprint 2): https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89
+For each release, here are the user story and their corresponding acceptance tests. 
 
-Release 2 (Sprint 3 & 4): 
+**Note**, some of the user story who have been closed don't have dedicated acceptance test issues because we initially integrated them within their given user stories:
+
+## Release 1 (Sprint 1 & 2): 
+
+| User Story | Acceptance Test | Status |
+|------------|-----------------|--------|
+| [US-1.1.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/30) | [Integrated in user story](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/30#issue-3843844196)* | Accepted |
+| [US-1.1.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/53) | [Integrated in user story](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/53#issue-3862894293)* | Accepted |
+| [US-1.2.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/54) | [Integrated in user story](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/54#issue-3862905695)* | Accepted |
+| [US-1.2.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/55) | [Integrated in user story](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/55#issue-3862909031)* | Accepted |
+| [US-2.1.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/67) | [Integrated in user story](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/67#issue-3863070172)* | Accepted |
+| [US-2.6.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/63) | [Integrated in user story](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/63#issue-3862987899)* | Accepted |
+
+### IMPORTANT
+*: prior to sprint 3, we planned on having 1 acceptance test listing all the **scenarios** to test per sprints ([Click here for Sprint 2's acceptance test](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)). After carefully reconsidering the project requirements, we decided to have multiple small acceptance tests. It will make it easier to be presented to the project owner, and they will be more fine-grained. 
+
+## Release 2 (Sprint 3 & 4): 
 | User Story | Acceptance Test | Status |
 |------------|-----------------|--------|
 | [US 2.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/7) | [AT-2.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/160) | Partially Accepted |
