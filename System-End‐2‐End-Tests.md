@@ -10,6 +10,7 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [US-2.1.8 Retrieve User Recent Search History](#us-218-retrieve-user-recent-search-history)
 * [US-2.6.2 Implement the Concordia Shuttle API](#us-262-implement-the-concordia-shuttle-api)
 * [US-2.7 Having different style polylines for outdoor directions depending on mode of transport](#us-27-having-different-style-polylines-for-outdoor-directions-depending-on-mode-of-transport)
+* [US-6.1 Display POIs based on distance filter set by user](#us-61-display-pois-based-on-distance-filter-set-by-user)
 
 ## US-1.1 Create Maps with Location Tracking Part 1
 Link to [AT-1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
@@ -43,4 +44,5 @@ Link to [AT-2.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/iss
 
 ![2026-03-07 13-25-11](https://github.com/user-attachments/assets/10325ebe-eaa4-4677-8a24-f53212275029)
 
-
+## US-6.1 Display POIs based on distance filter set by user
+Link to [AT-6.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/149)
