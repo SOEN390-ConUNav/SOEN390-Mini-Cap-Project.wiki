@@ -21,7 +21,7 @@ These mockups illustrate the indoor directions page that the user will see when 
 #### Personas Consideration
 Alex Chen (rarely used secondary campus student), Daniel Roy (equally uses both campuses), Mark Thompson (visitor), Hugo Ortiz (wheelchair user student), Fatima Wade (color-blind), all have access to all have access to the settings page in order to fine tune their experience according to their personal needs in terms of accesibilty or preferences.
 
-<img width="857" height="673" alt="Screenshot 2026-02-22 at 4 37 56 PM" src="https://github.com/user-attachments/assets/6383dec9-d969-4b9f-bd0c-c4dae38d0462" />
+<img width="846" height="534" alt="Screenshot 2026-03-08 at 6 27 02 PM" src="https://github.com/user-attachments/assets/980f88fc-a092-4cfb-b7b4-add90c33114b" />
 <img width="747" height="534" alt="Screenshot 2026-02-22 at 4 38 22 PM" src="https://github.com/user-attachments/assets/05965781-6d92-49f7-88b0-e8e7efb3dd43" />
 
 ## Search Page Mockups (Updated)
