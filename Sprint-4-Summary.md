@@ -15,9 +15,9 @@ The usability testing researched in the previous sprint was conducted. Users wer
 | [US-2.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/7)  | 5 | DONE |
 | [US-2.6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/135)  | 5 | DONE |
 | [US-2.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/137)  | 2 | DONE |
-| [US-4.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/18)  | 8 | IN PROGRESS |
-| [US-4.3.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/116)  | 5 | IN PROGRESS |
-| [US-4.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/65)  | 5 | IN PROGRESS |
+| [US-4.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/18)  | 8 | MOVED TO SPRINT 5 |
+| [US-4.3.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/116)  | 5 | MOVED TO SPRINT 5 |
+| [US-4.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/65)  | 5 | MOVED TO SPRINT 5 |
 | [US-5.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/34)  | 5 | DONE |
 | [US-5.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/35)  | 8 | DONE |
 | [US-6.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/22)  | 2 | DONE  |
