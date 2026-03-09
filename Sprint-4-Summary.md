@@ -26,7 +26,8 @@ The usability testing researched in the previous sprint was conducted. Users wer
 |Total | 50 |32 |
 
 ## Burndown Chart
-ADD SCREENSHOT HERE
+
+<img width="85%" height="auto" alt="sprint4_bd" src="https://github.com/user-attachments/assets/7a09ff6b-7601-4dda-98e5-193d8a18e3a6" />
 
 
 ## Retrospective
