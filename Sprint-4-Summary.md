@@ -12,18 +12,18 @@ The usability testing researched in the previous sprint was conducted. Users wer
 ## User Stories Table
 | Story ID | Planned USP | Status |
 |:---------|:------------|:------:|
-| [US-2.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/7)  | 5 | IN PROGRESS |
-| [US-2.6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/135)  | 5 | IN PROGRESS |
-| [US-2.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/137)  | 2 | IN PROGRESS |
+| [US-2.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/7)  | 5 | DONE |
+| [US-2.6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/135)  | 5 | DONE |
+| [US-2.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/137)  | 2 | DONE |
 | [US-4.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/18)  | 8 | IN PROGRESS |
 | [US-4.3.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/116)  | 5 | IN PROGRESS |
 | [US-4.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/65)  | 5 | IN PROGRESS |
-| [US-5.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/34)  | 5 | IN PROGRESS |
-| [US-5.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/35)  | 8 | IN PROGRESS |
-| [US-6.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/22)  | 2 | IN PROGRESS |
-| [US-6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/23)  | 3 | IN PROGRESS |
+| [US-5.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/34)  | 5 | DONE |
+| [US-5.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/35)  | 8 | DONE |
+| [US-6.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/22)  | 2 | DONE  |
+| [US-6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/23)  | 3 | DONE |
 | [US-6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/24)  | 2 | DONE |
-|Total | 50 |TBD |
+|Total | 50 |32 |
 
 ## Burndown Chart
 ADD SCREENSHOT HERE
@@ -32,35 +32,42 @@ ADD SCREENSHOT HERE
 ## Retrospective
 Link for the retrospective board: https://www.reetro.app/board/69792c5e6d7e4076342de898/69a896f4d39708ef3b672f3d
 ### What Went Well
-Overall, the team reported an optimistic view of Sprint 3. According to the statistics gathered based on the responses from the polls asked about the sprint rating, 80% of the team gave it a 5 on a scale of 1 to 5. 
 
-However, looking at the individual comments of team members, the statistics are not correctly demonstrated as certain team members as disatisified with the documentation of the setup and the PR reviewing process. 
-
-Overall, the team did report positive feedback regarding the number of features done during this sprint and seemed to have an optimistic view on the progression of the project. Additionally, they reported an increase on the number of test covered. 
-
+Based on the retrospective board, the sprint was viewed positively overall. Team members highlighted smooth progress, good code coverage, fair task distribution, and the successful completion of planned work. Some feedback also mentioned that the project is advancing well. However, there are still points to work on and improve that have been set in the previous sprint. Additionally, the team reported a positive view of the sprint. According to the statistics gathered from the sprint rating poll, 50% of the team rated the sprint a 4 out of 5, while the other 50% rated it a 5 out of 5, showing a strong level of satisfaction with the team’s progress and performance.
 ---
 
 ### What Could Be Improved
-Several recurring challenges were identified:
+Based on the retrospective board, the following points could be improved upon: 
 
-- PR Reviewing: 
-  Multiple team members noted that more team members need to contribute to PR reviewing
-- Documentation setup issues: 
-  A few members expressed that the documentation for the setup is still unclear and confusing. 
+- Communication for connected tasks and features: Multiple team members noted that better communication is needed when tasks or features are related, especially when different people are working on connected parts.
+- Dependent tasks being completed too late:  Some comments mentioned that tasks blocking other work should not be pushed to main at the last minute, since this slows down overall team progress.
+- Breaking down large issues: One suggestion was to separate issues into smaller chunks to make them easier to manage and complete.
+- PR reviewing process: A few members noted that more people should be involved in the PR review process, which is a point that was brought up in the previous sprint, indicating that there is still work left to do for this aspect. 
+- Clarity on documentation of work: Some team members expressed the need for better visibility into who is working on what, so the team does not need to repeatedly ask for updates.
+- Design pattern alignment: Feedback also showed that when multiple teammates work on related features, there should be clearer communication on which design pattern or implementation approach should be followed.
+- Acceptance testing before showing the PO: One comment pointed out that the team should review and decide which acceptance tests are complete before presenting to the Product Owner.
 
 ---
 
 ### Action Items for Next Sprint
 To address the identified issues and improve future sprints, the team agreed on the following action items:
 
-1. Better PR Reviewing Habits Implemented by all Team Members: 
-   All team members need to contribute to PR reviews.
+1. Improve communication on connected features and dependent tasks: Team members should communicate earlier when work overlaps or when one task depends on another.
 
-2. Improve Documentation Setup 
+2. Complete blocking work earlier: Tasks needed by others should be prioritized so they are not delayed until the last minute.
+
+3. Split larger issues into smaller tasks: Breaking down work more clearly will make tasks easier to track, review, and complete.
+
+4. Increase team participation in PR reviews: More team members should contribute consistently to the PR review process.
+
+5. Clarify ownership of issues and ongoing work: The team should make it easier to see who is working on what through better issue tracking and documentation.
+
+6. Align on design pattern decisions: When multiple people are working on related features, implementation decisions should be communicated clearly before development progresses too far.
+
+7. Review acceptance tests before PO demos: The team should confirm which tests are complete before presenting features to the Product Owner.
 
 ---
 
 ## Overall Reflection
-Sprint 3 was successful in terms of task completion, as a lot of the features for the project are done. However, better PR reviewing and improving the documentation setup need to be incorporated for the next Sprint. The feedback collected during this retrospective provides clear, actionable steps to strengthen team performance moving forward.
-
+This sprint was successful in terms of progress, task completion, and overall team satisfaction. The feedback shows that the team is working productively, completing planned work, and maintaining a positive view of both the sprint and the retrospective meeting. However, the retrospective also revealed important areas for improvement, mainly related to communication, coordination, task dependencies, PR reviews, and alignment on implementation decisions. The feedback collected during this retrospective needs to be implemented for the following release and sprint. 
 
