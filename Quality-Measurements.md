@@ -20,6 +20,7 @@ Overall, test coverage has increased steadily to a higher standard, however debt
 
 ### Sprint 4
 <img width="85%" height="auto" alt="image" src="https://github.com/user-attachments/assets/4bd62ed5-e170-4cc6-927d-91872c68a295" />
+<img width="95%" height="auto" alt="image" src="https://github.com/user-attachments/assets/4bd62ed5-e170-4cc6-927d-91872c68a295" />
 
 ### Metrics
 - **Lines of Code:** ~13,000 (≈ +4,000 since last sprint)
