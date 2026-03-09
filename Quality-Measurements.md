@@ -18,3 +18,17 @@ Maintainability and reliability are the places where we have the most issues. fo
 Cyclomatic complexity is at 1251 and cognitive complexity is at 774. we have around 1.8% of comments. 
 Overall, test coverage has increased steadily to a higher standard, however debt is also increasing and needs to be taken care of.
 
+### Sprint 4
+<img width="85%" height="auto" alt="image" src="https://github.com/user-attachments/assets/4bd62ed5-e170-4cc6-927d-91872c68a295" />
+
+### Metrics
+Lines of code: around thirteen thousand lines of code around 4000 lines increase from last sprint.
+Securit issues: Still at 0 which is good, it shows that we are maintaining a high standard.
+Duplication: only at 0.2% nothing to be alarmed about.
+Overall Test Coverage:Risen to 88.1%, a 4% small increase in an already high coverage number.
+We dealt with a lot of technical debt and it shows in our metrics.
+Maintainability: rating of A. Technical debt was reduced to less than 3 hours from 24 hours we only have 27 code smells left, this is especially hard since we are also increasing the size of the code base, meaning that prs dont get approved anymore unless a certain standard is met.
+Reliability: 0 bugs, rating went from C to A from the previous sprint.
+Cognitive complexity:  1185
+Cyclomatic Complexity: 1918
+The increase in complexity is normal since the code base is getting bigger.
