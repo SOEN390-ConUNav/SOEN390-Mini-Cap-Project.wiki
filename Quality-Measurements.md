@@ -22,13 +22,13 @@ Overall, test coverage has increased steadily to a higher standard, however debt
 <img width="85%" height="auto" alt="image" src="https://github.com/user-attachments/assets/4bd62ed5-e170-4cc6-927d-91872c68a295" />
 
 ### Metrics
-Lines of code: around thirteen thousand lines of code around 4000 lines increase from last sprint.
-Securit issues: Still at 0 which is good, it shows that we are maintaining a high standard.
-Duplication: only at 0.2% nothing to be alarmed about.
-Overall Test Coverage:Risen to 88.1%, a 4% small increase in an already high coverage number.
-We dealt with a lot of technical debt and it shows in our metrics.
-Maintainability: rating of A. Technical debt was reduced to less than 3 hours from 24 hours we only have 27 code smells left, this is especially hard since we are also increasing the size of the code base, meaning that prs dont get approved anymore unless a certain standard is met.
-Reliability: 0 bugs, rating went from C to A from the previous sprint.
-Cognitive complexity:  1185
-Cyclomatic Complexity: 1918
-The increase in complexity is normal since the code base is getting bigger.
+- **Lines of Code:** ~13,000 (≈ +4,000 since last sprint)
+- **Security Issues:** 0 - maintaining a high security standard
+- **Duplication:** 0.2% - very low, nothing concerning
+- **Test Coverage:** 88.1% - about a **4% increase** from the previous sprint
+- **Maintainability:** Rating **A** - technical debt reduced from **24h → <3h**, only **27 code smells** remaining
+- **Reliability:** **0 bugs**, rating improved from **C → A**
+- **Cognitive Complexity:** 1185
+- **Cyclomatic Complexity:** 1918
+
+Overall, we addressed a significant amount of technical debt this sprint. The improvement in metrics is notable given that the codebase also increased substantially in size. The rise in complexity metrics is expected as the project grows, and pull requests are now held to stricter quality standards before approval.
