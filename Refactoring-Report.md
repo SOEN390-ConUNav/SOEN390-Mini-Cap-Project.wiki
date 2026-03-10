@@ -22,3 +22,8 @@ Template design pattern refactoring to extract duplicated logic from the event p
 |Move function|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/140/changes/d7657acb77917cbc1b164e744b1b145cce59c88e#diff-cb36bef4cfd6bbdafb8dbf4e74547a7067555c8b1c891c44551a79f1d8428a58R25-R48|
 |Replace parameters with method call|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/b7edd6f9715c434d768880a2d44caba2a4be96ae
 |Extract logic|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/fbbd3266406cbefab02d2bcd1bcfbdf23ddcb3e0
+| Extract Class | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/a303147949d00a69a9abf5638ac315e4fdda4e17 |
+| Move Function | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/a303147949d00a69a9abf5638ac315e4fdda4e17 |
+| Encapsulate Variable | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/73d1c6d8e3f249b90586e378bad119b8e31da086 |
+| Extract Function | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/ff6c3ae6342a27864feacd5c5ff889b7357a7af2 |
+| Replace Conditional with Polymorphism | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/a303147949d00a69a9abf5638ac315e4fdda4e17 |
