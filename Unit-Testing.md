@@ -1,3 +1,12 @@
+## Tools used &  what is going to be tested
+For this project the tools used to for unit testing are JUnit for the backend and Jest for the front end with their respective helpers for the context of a react native frontend and a springboot backend.
+
+The components that are going to be tested are all main classes from the backend and most components and file from the frontend.
+
+In the frontend files such as our index.ts which is extreamly large and not testable individualy due to it's size and amount of task that it acomplishes. We will instead be testing all ther other components that the index.ts file makes use of individually.
+
+In the backend all of our Services and controllers will be tested, most objects will be tested if they contian any buisness logic. Objects that just hold static data will be omited from unit testing.
+
 ## Sprint 2 report
 
 ### Frontend report for unit tests
@@ -14,4 +23,14 @@ We did not write any unit tests for the frontend during this sprint
 
 ### Backend report for unit tests
 <img width="1251" height="872" alt="image" src="https://github.com/user-attachments/assets/c11f380a-a764-4886-ac26-1dcd78346b67" />
+
+## Sprint 4 report
+
+### Frontend report for unit tests
+<img width="567" height="1740" alt="image" src="https://github.com/user-attachments/assets/02ee8046-ed25-4d65-8e04-535701acd8db" />
+
+
+### Backend report for unit tests
+<img width="1203" height="1125" alt="image" src="https://github.com/user-attachments/assets/4199106a-b284-43e2-ad26-b51c5aaf42aa" />
+
 
