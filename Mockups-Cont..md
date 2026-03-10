@@ -33,9 +33,10 @@ These mockups illustrate the search pages that the user will see once they click
 Alex Chen (rarely used secondary campus student), Daniel Roy (equally uses both campuses), Mark Thompson (visitor), Hugo Ortiz (wheelchair user student), Fatima Wade (color-blind), all have access to the search page.
 
 <img width="570" height="814" alt="image" src="https://github.com/user-attachments/assets/f1fc866c-280b-4047-8b1f-bd6dec0b7b37" />
+<img width="543" height="757" alt="image" src="https://github.com/user-attachments/assets/68c6bb4b-0e3d-43d2-b42b-b253e14bd7bd" />
 <img width="519" height="683" alt="image" src="https://github.com/user-attachments/assets/91cc016f-812b-497b-a636-38e7a6465741" />
 <img width="506" height="625" alt="image" src="https://github.com/user-attachments/assets/6266fd48-d6a4-419f-b4c1-5e7b802a23e0" />
-<img width="543" height="757" alt="image" src="https://github.com/user-attachments/assets/68c6bb4b-0e3d-43d2-b42b-b253e14bd7bd" />
+
 
 
  
