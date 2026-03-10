@@ -1,3 +1,12 @@
+## Sprint 2 report
+
+### Frontend report for unit tests
+We did not write any unit tests for the frontend during this sprint
+
+### Backend report for unit tests
+<img width="1198" height="563" alt="image" src="https://github.com/user-attachments/assets/d4299d33-0095-436d-b0d2-1dc2f1805f82" />
+
+
 ## Sprint 3 report
 
 ### Frontend report for unit tests
