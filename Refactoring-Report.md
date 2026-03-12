@@ -25,14 +25,21 @@ Most of the refactoring that occurred were based on [Refactoring Guru's catalog 
 |Parametrized function|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/140/changes/d7657acb77917cbc1b164e744b1b145cce59c88e#diff-cb36bef4cfd6bbdafb8dbf4e74547a7067555c8b1c891c44551a79f1d8428a58R50-R89|
 |Move function|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/140/changes/d7657acb77917cbc1b164e744b1b145cce59c88e#diff-cb36bef4cfd6bbdafb8dbf4e74547a7067555c8b1c891c44551a79f1d8428a58R25-R48|
 
+### Singleton design pattern refactoring
+                                                                                                                                                                
+  To reduce duplicated caching logic and ensure a single source of truth, we introduced a dedicated cacheService singleton that centralizes in-memory and       
+  persistent cache operations, then integrated it into SearchPanel, searchHistory, and shuttleScheduleCache.                                                    
+| Refactoring type | Commit diff |
+|:-----------|:------------:|
+| Extract Class | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/73d1c6d8e3f249b90586e378bad119b8e31da086#diff-3b1f0d2c08568cdb4603fe9d45c925ef85a223ddc686339e45888739b8d3a363R1-R111 |
+| Encapsulate Variable | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/73d1c6d8e3f249b90586e378bad119b8e31da086#diff-3b1f0d2c08568cdb4603fe9d45c925ef85a223ddc686339e45888739b8d3a363R9-R10 |
+| Move Function | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/73d1c6d8e3f249b90586e378bad119b8e31da086#diff-a50e1840809bfac12137653c52140feae0089a95866b093b8a6d0efcd0fcfb12R24-R37 |
+| Move Function | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/73d1c6d8e3f249b90586e378bad119b8e31da086#diff-75aaf971fb6c52696a45a42dd5e3252b94b53eb1364831ac8a5d8f0c4bdfd980R13-R32 |
+| Replace Temp with Query | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/73d1c6d8e3f249b90586e378bad119b8e31da086#diff-573ab199931fba8a2307e5c9f63c393a06464087e7d6b1789974e29f4c3b7a21R86-R101 |                                                                                                                                           
+
 ### Other refactors
 
 | Refactoring type | Commit |
 |:-----------|:------------:|
 |Replace parameters with method call|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/b7edd6f9715c434d768880a2d44caba2a4be96ae
-|Extract logic|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/fbbd3266406cbefab02d2bcd1bcfbdf23ddcb3e0
-| Extract Class | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/a303147949d00a69a9abf5638ac315e4fdda4e17 |
-| Move Function | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/a303147949d00a69a9abf5638ac315e4fdda4e17 |
-| Encapsulate Variable | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/73d1c6d8e3f249b90586e378bad119b8e31da086 |
-| Extract Function | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/ff6c3ae6342a27864feacd5c5ff889b7357a7af2 |
-| Replace Conditional with Polymorphism | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/a303147949d00a69a9abf5638ac315e4fdda4e17 |
+|Extract logic|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/fbbd3266406cbefab02d2bcd1bcfbdf23ddcb3e0|
