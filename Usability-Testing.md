@@ -36,6 +36,20 @@ This document summarizes the preliminary results of usability testing conducted 
 The testing sessions involved participants completing predefined tasks while their interactions were observed and recorded.
 We have conducted a preliminary study to see the clarity and feasibility of the study.
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Item | Description
+-- | --
+Test Type | Moderated usability testing
+Participants | 10 users
+Environment | Android emulator / physical device
+Test Date | YYYY-MM-DD
+Duration per session | ~20 minutes
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 In Release #3 you will add the reports after your UI improvements and compare with the previous ones.
 
