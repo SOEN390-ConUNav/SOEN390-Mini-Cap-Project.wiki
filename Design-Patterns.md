@@ -20,9 +20,13 @@ This was implemented with PR:https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap
 <img alt="image" src="https://github.com/user-attachments/assets/8268cce1-eff3-4520-a208-903a3690f9a5" />
 
 
-**Singleton:** In our frontend we have logic that makes use of caching. We want to have a decicated object that is in charge of caching data as needed instead of having multipe objects that cache data related from a single component.
+### Singleton
 
-**Strategy:** The backend uses the Strategy pattern to choose the pathfinding behavior at runtime based on user preferences such as avoiding stairs for wheelchair users. The AccessibilityRoutingStrategy interface defines allowsStairs() and preferStairsForConnectors(), implemented by StairsAllowedStrategy and StairsAvoidedStrategy. The factory method AccessibilityRoutingStrategy.fromAvoidStairs(boolean) selects the strategy from the user’s avoidStairs setting. IndoorDirectionService.getIndoorDirections() uses this strategy when calling calculateRoute(), calculateCrossFloorRoute(), and filterPois(), and passes it to PathfindingService.findPathThroughWaypoints(), which selects either the full graph or the graphsNoStairs graph depending on strategy.allowsStairs(). This keeps routing logic separate from accessibility rules and allows new strategies to be added without changing existing code.
+In our frontend we have logic that makes use of caching. We want to have a decicated object that is in charge of caching data as needed instead of having multipe objects that cache data related from a single component.
+
+### Strategy
+
+The backend uses the Strategy pattern to choose the pathfinding behavior at runtime based on user preferences such as avoiding stairs for wheelchair users. The AccessibilityRoutingStrategy interface defines allowsStairs() and preferStairsForConnectors(), implemented by StairsAllowedStrategy and StairsAvoidedStrategy. The factory method AccessibilityRoutingStrategy.fromAvoidStairs(boolean) selects the strategy from the user’s avoidStairs setting. IndoorDirectionService.getIndoorDirections() uses this strategy when calling calculateRoute(), calculateCrossFloorRoute(), and filterPois(), and passes it to PathfindingService.findPathThroughWaypoints(), which selects either the full graph or the graphsNoStairs graph depending on strategy.allowsStairs(). This keeps routing logic separate from accessibility rules and allows new strategies to be added without changing existing code.
 
 Commit: https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/169/changes/7a2db5967dc23162350150bb6455ba8332725745
 
@@ -30,8 +34,13 @@ Commit: https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/169/cha
 
 
 
-**State:** The navigation view displayed on-screen while outside consists of four distinct states. While each state may consist of a variety of user interface components, the background process for each state will vary. Currently, the current state is represented by a string stored in a single variable, and the logic for transitioning between the four states is distributed throughout the component with little structure. By using the State design pattern, we can allow each state to determine their own behavior and specify which legal states they are able to transition to. This will create a cleaner flow of the program, and help us prevent bugs caused by entering an invalid state, or failing to properly clean-up prior to transitioning into another state.
+### State
 
-**Mediator:** On our frontend, we have several components on the same screen that need to interact with each other, such as the search bar, building popup, campus switcher, floor plan viewer, and navigation configuration panel. Instead of letting these components directly reference or control one another, we use a central coordinating layer at the page level that manages all communication between them.
+The navigation view displayed on-screen while outside consists of four distinct states. While each state may consist of a variety of user interface components, the background process for each state will vary. Currently, the current state is represented by a string stored in a single variable, and the logic for transitioning between the four states is distributed throughout the component with little structure. By using the State design pattern, we can allow each state to determine their own behavior and specify which legal states they are able to transition to. This will create a cleaner flow of the program, and help us prevent bugs caused by entering an invalid state, or failing to properly clean-up prior to transitioning into another state.
+
+
+###Mediator
+
+On our frontend, we have several components on the same screen that need to interact with each other, such as the search bar, building popup, campus switcher, floor plan viewer, and navigation configuration panel. Instead of letting these components directly reference or control one another, we use a central coordinating layer at the page level that manages all communication between them.
 Each component only communicates with this central coordinator. When something happens, the coordinator decides how the other components should respond. This keeps the components loosely coupled and avoids tight dependencies between them. 
 Right now, this coordinating logic already exists inside our main page components, but it is mixed in with the rendering logic. Our goal is to clean this up by extracting the coordination logic into dedicated mediator hooks. That way, the page components focus purely on rendering the UI, while the mediator handles the interaction logic. This will make the codebase easier to maintain, reason about, and test independently.
