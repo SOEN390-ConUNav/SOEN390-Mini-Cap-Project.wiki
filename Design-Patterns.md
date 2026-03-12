@@ -24,6 +24,9 @@ This was implemented with PR:https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap
 
 In our frontend we have logic that makes use of caching. We want to have a decicated object that is in charge of caching data as needed instead of having multipe objects that cache data related from a single component.
 
+<img width="60%" height="auto" alt="simpleCache" src="https://github.com/user-attachments/assets/7477394f-382d-46f1-acd8-08cd515dd167" />
+
+
 ### Strategy
 
 The backend uses the Strategy pattern to choose the pathfinding behavior at runtime based on user preferences such as avoiding stairs for wheelchair users. The AccessibilityRoutingStrategy interface defines allowsStairs() and preferStairsForConnectors(), implemented by StairsAllowedStrategy and StairsAvoidedStrategy. The factory method AccessibilityRoutingStrategy.fromAvoidStairs(boolean) selects the strategy from the user’s avoidStairs setting. IndoorDirectionService.getIndoorDirections() uses this strategy when calling calculateRoute(), calculateCrossFloorRoute(), and filterPois(), and passes it to PathfindingService.findPathThroughWaypoints(), which selects either the full graph or the graphsNoStairs graph depending on strategy.allowsStairs(). This keeps routing logic separate from accessibility rules and allows new strategies to be added without changing existing code.
