@@ -20,7 +20,11 @@ Refer to the table here regarding the template design pattern for more details r
 
 ## Singleton
 
-In our frontend we have logic that makes use of caching. We want to have a decicated object that is in charge of caching data as needed instead of having multipe objects that cache data related from a single component.
+Our implementation centralizes caching through a singleton service in cacheService.ts, where CacheService.getInstance() exposes one shared in-memory Map plus 
+  AsyncStorage-backed persistence, and each cached entry is addressed by a deterministic key (${namespace}:${key}) that effectively acts as the cached “name”   
+  identifier; this singleton is then used by feature caches like shuttleScheduleCache.ts (persistent TTL cache), searchHistory.ts (persistent raw list), and    
+  SearchPanel.tsx (memory cache keyed by place type + rounded coordinates), giving a consistent cache flow of singleton lookup, miss fallback, store/update, and
+  reuse across the app.  
 
 
 This sequence diagram shows how the singleton works on our application.  
