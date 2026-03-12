@@ -21,7 +21,7 @@ This was implemented with PR:https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap
 In our frontend we have logic that makes use of caching. We want to have a decicated object that is in charge of caching data as needed instead of having multipe objects that cache data related from a single component.
 
 
-This sequence diagram shows how the singleton works on our application.
+This sequence diagram shows how the singleton works on our application.  
 This was implemented on PR:https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/157
 
 <img alt="simpleCache" src="https://github.com/user-attachments/assets/7477394f-382d-46f1-acd8-08cd515dd167" />
@@ -35,7 +35,7 @@ Commit: https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/169/cha
 
 <img width="996" height="512" alt="Screenshot 2026-03-12 at 4 52 57 PM" src="https://github.com/user-attachments/assets/a0fab632-ed46-4388-a39d-f16745e01ac6" />
 
-# Planned Design Pattern in the future
+# Planned Design Patterns in the future
 
 ## State
 
