@@ -26,6 +26,8 @@ Our implementation centralizes caching through a singleton service in cacheServi
 This sequence diagram shows how the singleton works on our application.  
 This was implemented on PR:https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/157
 
+For more details on this refactoring, look at the singleton table in : [9. Refactoring Report](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/Refactoring-Report)
+
 <img alt="simpleCache" src="https://github.com/user-attachments/assets/7477394f-382d-46f1-acd8-08cd515dd167" />
 
 
