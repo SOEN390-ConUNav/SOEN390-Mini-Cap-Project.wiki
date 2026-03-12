@@ -10,8 +10,10 @@ We can also extract duplicated logic from our API classes related to response ha
 
 In our project we have multiple pop ups that share the same UI design with little changes in terms of their content. With the template design pattern we want to have a generic pop up that is then reused by the more specialized pop ups for our building information or calendar event pop ups.
 
-The sequence diagram below shows how the template design pattern work in our application.
-This was implemented with PR:https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/140
+The sequence diagram below shows how the template design pattern work in our application.  
+This was implemented with PR:https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/140   
+
+Refer to the table here regarding the template design pattern for more details regarding to this refactoring: [9. Refactoring Report](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/Refactoring-Report)
 
 <img alt="image" src="https://github.com/user-attachments/assets/8268cce1-eff3-4520-a208-903a3690f9a5" />
 
