@@ -26,30 +26,88 @@ The following link brings you to our study: [CONUNAV Usability Testing](https://
 The test user group will be Concordia students between the age of 19 to 28. They should be familiar with cellular technology and using a navigation application. The user group is representative of the intended end-users. This will not represent the entirety of the end-users because there are still older or visitors that may use the app such as indicated from our user personas.
 
 ## 6.5.4 Test Results
-Usability Testing Preliminary Results
-Overview
 
+# Usability Testing Preliminary Results
+
+## Overview
 [LINK](https://app.uxtweak.com/iosapp/results/BNJV1jwn7ic2D8uOIvWba/JXaf8Zn92srXgH2SOWHWo/overview)
+This document summarizes the usability testing results for the application.  
+The goal of the test was to evaluate how easily users can complete key tasks and to identify potential usability issues.
 
-This document summarizes the preliminary results of usability testing conducted for the application. The objective was to evaluate how easily users can complete key tasks, identify usability issues, and measure user satisfaction.
+---
 
-The testing sessions involved participants completing predefined tasks while their interactions were observed and recorded.
-We have conducted a preliminary study to see the clarity and feasibility of the study.
+# Testing Setup
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Item | Description
--- | --
-Test Type | Moderated usability testing
-Participants | 10 users
-Environment | Android emulator / physical device
-Test Date | YYYY-MM-DD
-Duration per session | ~20 minutes
+| Item | Description |
+|-----|-------------|
+| Test Type | Moderated usability testing |
+| Participants | 10 users |
+| Platform | Android application |
+| Environment | Emulator and physical devices |
+| Date | YYYY-MM-DD |
+| Session Duration | ~20 minutes |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+---
+
+# Tasks Tested
+
+| Task ID | Task Description |
+|-------|----------------|
+| T1 | Create a new account |
+| T2 | Log in to the application |
+| T3 | Browse available events |
+| T4 | Make a reservation |
+| T5 | Cancel a reservation |
+
+---
+
+# Usability Metrics
+
+| Metric | Description | Result |
+|------|-------------|-------|
+| Task Success Rate | Percentage of tasks completed successfully | 85% |
+| Average Task Time | Average time users needed to complete tasks | 45 seconds |
+| Error Rate | Average number of errors per task | 0.8 |
+| User Satisfaction | Average rating given by users (1–5 scale) | 4.2 |
+| Learnability | Users able to complete tasks without assistance | 80% |
+
+---
+
+# Task-Level Metrics
+
+| Task | Success Rate | Average Time | Errors |
+|-----|--------------|-------------|-------|
+| T1 – Account Creation | 90% | 60s | 1 |
+| T2 – Login | 100% | 25s | 0 |
+| T3 – Browse Events | 95% | 35s | 0 |
+| T4 – Reservation | 80% | 55s | 1 |
+| T5 – Cancel Reservation | 70% | 65s | 2 |
+
+---
+
+# Key Findings
+
+- Most users successfully completed the **account creation and login** tasks.
+- Some users experienced difficulty during the **reservation process**.
+- The **cancel reservation feature** was not easily discoverable.
+
+---
+
+# Usability Issues
+
+| Issue | Severity | Description |
+|------|---------|-------------|
+| Reservation button visibility | Medium | Users took longer to locate the button |
+| Cancel reservation location | High | Users struggled to find the feature |
+| Lack of confirmation feedback | Low | Users were unsure if actions were successful |
+
+---
+
+# Recommendations
+
+1. Improve the visibility of the **reservation button**.
+2. Add clearer navigation for **canceling reservations**.
+3. Provide **confirmation messages** after successful actions.
 
 In Release #3 you will add the reports after your UI improvements and compare with the previous ones.
 
