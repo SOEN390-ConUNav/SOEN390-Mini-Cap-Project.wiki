@@ -35,18 +35,22 @@ The test user group will be Concordia students between the age of 19 to 28. They
 This document summarizes the usability testing results for the application.  
 The goal of the test was to evaluate how easily users can complete key tasks and to identify potential usability issues.
 
+### Difficulties
+
+Since the free version of UXTweaks only allows one task per survey, we collated multiple tasks into one.
+
 ---
 
 # Testing Setup
 
 | Item | Description |
 |-----|-------------|
-| Test Type | Moderated usability testing |
-| Participants | 10 users |
+| Test Type | Unmoderated usability testing |
+| Participants | 5 users |
 | Platform | Android application |
 | Environment | Emulator and physical devices |
-| Date | YYYY-MM-DD |
-| Session Duration | ~20 minutes |
+| Date | March 5, 2026 |
+| Session Duration | ~10 minutes |
 
 ---
 
@@ -54,11 +58,11 @@ The goal of the test was to evaluate how easily users can complete key tasks and
 
 | Task ID | Task Description |
 |-------|----------------|
-| T1 | Create a new account |
-| T2 | Log in to the application |
-| T3 | Browse available events |
-| T4 | Make a reservation |
-| T5 | Cancel a reservation |
+| T1 | Locate yourself on the app |
+| T2 | Look at the shuttle bus schedule |
+| T3 | Search for nearby Mcdonald |
+| T4 | Start navigating to Mcdonald |
+| T5 | End navigation |
 
 ---
 
@@ -66,11 +70,10 @@ The goal of the test was to evaluate how easily users can complete key tasks and
 
 | Metric | Description | Result |
 |------|-------------|-------|
-| Task Success Rate | Percentage of tasks completed successfully | 85% |
-| Average Task Time | Average time users needed to complete tasks | 45 seconds |
-| Error Rate | Average number of errors per task | 0.8 |
-| User Satisfaction | Average rating given by users (1–5 scale) | 4.2 |
-| Learnability | Users able to complete tasks without assistance | 80% |
+| Task Success Rate | Percentage of tasks completed successfully | 60% |
+| Average Task Time | Average time users needed to complete tasks | 6 minutes 47 seconds |
+| Error Rate | Average number of errors per task | 1.33 |
+| User Satisfaction | Average rating given by users (1–5 scale) | 4.33 |
 
 ---
 
@@ -78,37 +81,15 @@ The goal of the test was to evaluate how easily users can complete key tasks and
 
 | Task | Success Rate | Average Time | Errors |
 |-----|--------------|-------------|-------|
-| T1 – Account Creation | 90% | 60s | 1 |
-| T2 – Login | 100% | 25s | 0 |
-| T3 – Browse Events | 95% | 35s | 0 |
-| T4 – Reservation | 80% | 55s | 1 |
-| T5 – Cancel Reservation | 70% | 65s | 2 |
+| T1 – App Navigation | 60% | 6 m 47 s | 1.33 |
 
 ---
 
 # Key Findings
 
-- Most users successfully completed the **account creation and login** tasks.
-- Some users experienced difficulty during the **reservation process**.
-- The **cancel reservation feature** was not easily discoverable.
+- Most users successfully completed the tasks.
+- Completion of tasks takes time.
 
----
-
-# Usability Issues
-
-| Issue | Severity | Description |
-|------|---------|-------------|
-| Reservation button visibility | Medium | Users took longer to locate the button |
-| Cancel reservation location | High | Users struggled to find the feature |
-| Lack of confirmation feedback | Low | Users were unsure if actions were successful |
-
----
-
-# Recommendations
-
-1. Improve the visibility of the **reservation button**.
-2. Add clearer navigation for **canceling reservations**.
-3. Provide **confirmation messages** after successful actions.
 
 In Release #3 you will add the reports after your UI improvements and compare with the previous ones.
 
