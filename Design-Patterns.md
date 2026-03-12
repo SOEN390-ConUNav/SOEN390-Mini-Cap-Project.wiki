@@ -23,6 +23,9 @@ This was implemented with PR:https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap
 **Singleton:** In our frontend we have logic that makes use of caching. We want to have a decicated object that is in charge of caching data as needed instead of having multipe objects that cache data related from a single component.
 
 **Strategy:** The backend uses the Strategy pattern to choose the pathfinding behavior at runtime based on user preferences such as avoiding stairs for wheelchair users. The AccessibilityRoutingStrategy interface defines allowsStairs() and preferStairsForConnectors(), implemented by StairsAllowedStrategy and StairsAvoidedStrategy. The factory method AccessibilityRoutingStrategy.fromAvoidStairs(boolean) selects the strategy from the user’s avoidStairs setting. IndoorDirectionService.getIndoorDirections() uses this strategy when calling calculateRoute(), calculateCrossFloorRoute(), and filterPois(), and passes it to PathfindingService.findPathThroughWaypoints(), which selects either the full graph or the graphsNoStairs graph depending on strategy.allowsStairs(). This keeps routing logic separate from accessibility rules and allows new strategies to be added without changing existing code.
+
+Commit: https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/169/changes/7a2db5967dc23162350150bb6455ba8332725745
+
 <img width="996" height="512" alt="Screenshot 2026-03-12 at 4 52 57 PM" src="https://github.com/user-attachments/assets/a0fab632-ed46-4388-a39d-f16745e01ac6" />
 
 
