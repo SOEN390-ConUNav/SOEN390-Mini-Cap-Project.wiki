@@ -33,3 +33,11 @@ Overall, test coverage has increased steadily to a higher standard, however debt
 - **Cyclomatic Complexity:** 1918
 
 Overall, we addressed a significant amount of technical debt this sprint. The improvement in metrics is notable given that the codebase also increased substantially in size. The rise in complexity metrics is expected as the project grows, and pull requests are now held to stricter quality standards before approval.
+Some of the issues were adressed in these commits:
+| Commits |
+|:-----------|
+| https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/158/changes/6d177497546e79ebeb1dd8b34c74feb35c67c613|
+|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/158/changes/eb8e9a211601770a71713bbd12dac1e419e000cc |
+|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/158/changes/a87687cc57d5970102fdd809592f9772df698a87 |
+|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/158/changes/47d5822e9944c4f8c27127d7df25d7d6edd5d956 |
+|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/157/changes/7a7c920c5fa8d7fc077186b54a1e7cb11b79c2d0 |
