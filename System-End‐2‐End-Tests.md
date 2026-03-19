@@ -13,6 +13,7 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [US-2.6 Support for the Concordia Shuttle Service (time-aware and location aware)](#us-26-support-for-the-concordia-shuttle-service)
 * [US-6.1 Display POIs based on distance filter set by user](#us-61-display-pois-based-on-distance-filter-set-by-user)
 * [US-6.2 Select a POI for more details and prompt to nav](#us-62-select-a-poi-for-more-details-and-prompt-to-nav)
+* [US-2.6 Support for the Concordia Shuttle Service](#us-26-support-for-the-concordia-shuttle-service)
 * [US-2.6.2 Implement the Concordia Shuttle API](#us-262-implement-the-concordia-shuttle-api)
 
 ## US-1.1 Create Maps with Location Tracking Part 1
