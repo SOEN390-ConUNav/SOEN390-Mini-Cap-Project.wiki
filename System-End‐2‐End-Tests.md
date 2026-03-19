@@ -8,7 +8,6 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [US-1.2 Create Campuses Markers, The Toggle and The Outlines](#us-12-create-campuses-markers-the-toggle-and-the-outlines)
 * [US-2.1.3 Implement the Search Page](#us-213-implement-the-search-page)
 * [US-2.1.8 Retrieve User Recent Search History](#us-218-retrieve-user-recent-search-history)
-* [US-2.6.2 Implement the Concordia Shuttle API](#us-262-implement-the-concordia-shuttle-api)
 * [US-2.7 Having different style polylines for outdoor directions depending on mode of transport](#us-27-having-different-style-polylines-for-outdoor-directions-depending-on-mode-of-transport)
 * [US-2.6 Support for the Concordia Shuttle Service (time-aware and location aware)](#us-26-support-for-the-concordia-shuttle-service)
 * [US-6.1 Display POIs based on distance filter set by user](#us-61-display-pois-based-on-distance-filter-set-by-user)
