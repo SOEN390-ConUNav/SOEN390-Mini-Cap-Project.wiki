@@ -37,11 +37,6 @@ Link to [AT-5](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issue
 
 ![2026-02-17 09-45-01 (1)](https://github.com/user-attachments/assets/702b5b94-0788-4292-b8b0-0f027648d340)
 
-## US-2.6.2 Implement the Concordia Shuttle API
-Link to [AT-2.6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/143)
-
-![2026-03-07 13-10-57](https://github.com/user-attachments/assets/4f887e39-c860-44b6-a8bf-8f5f0fcb12f0)
-
 ## US-2.7 Having different style polylines for outdoor directions depending on mode of transport
 Link to [AT-2.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/141)
 
