@@ -10,8 +10,10 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [US-2.1.8 Retrieve User Recent Search History](#us-218-retrieve-user-recent-search-history)
 * [US-2.6.2 Implement the Concordia Shuttle API](#us-262-implement-the-concordia-shuttle-api)
 * [US-2.7 Having different style polylines for outdoor directions depending on mode of transport](#us-27-having-different-style-polylines-for-outdoor-directions-depending-on-mode-of-transport)
+* [US-2.6 Support for the Concordia Shuttle Service (time-aware and location aware)](#us-26-support-for-the-concordia-shuttle-service)
 * [US-6.1 Display POIs based on distance filter set by user](#us-61-display-pois-based-on-distance-filter-set-by-user)
 * [US-6.2 Select a POI for more details and prompt to nav](#us-62-select-a-poi-for-more-details-and-prompt-to-nav)
+* [US-2.6.2 Implement the Concordia Shuttle API](#us-262-implement-the-concordia-shuttle-api)
 
 ## US-1.1 Create Maps with Location Tracking Part 1
 Link to [AT-1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
@@ -54,3 +56,13 @@ Link to [AT-6.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/iss
 Link to [AT-6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/150)
 
 ![2026-03-07 13-51-38](https://github.com/user-attachments/assets/bac7283a-b1c5-4d26-a488-9ae4d95241ec)
+
+## US-2.6 Support for the Concordia Shuttle Service
+Link to [AT-2.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/161)
+![2026-03-19 12-32-36](https://github.com/user-attachments/assets/a3d183b6-91cd-4a8c-b1d3-a37e806e9a4a)
+
+## US-2.6.2 Implement the Concordia Shuttle API
+Link to [AT-2.6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/64)
+
+![2026-03-19 12-17-52](https://github.com/user-attachments/assets/cb29e918-917b-4268-8ddd-06c4526421ea)
+
