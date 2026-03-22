@@ -11,6 +11,7 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [US-2.6 Support for the Concordia Shuttle Service](#us-26-support-for-the-concordia-shuttle-service)
 * [US-2.6.2 Implement the Concordia Shuttle API](#us-262-implement-the-concordia-shuttle-api)
 * [US-2.7 Having different style polylines for outdoor directions depending on mode of transport](#us-27-having-different-style-polylines-for-outdoor-directions-depending-on-mode-of-transport)
+* [US-4.4 Implement the Settings Page](#us-44-implement-the-settings-page)
 * [US-5.6 Cross Campus Navigation](#us-56-cross-campus-navigation)
 * [US-6.1 Display POIs based on distance filter set by user](#us-61-display-pois-based-on-distance-filter-set-by-user)
 * [US-6.2 Select a POI for more details and prompt to nav](#us-62-select-a-poi-for-more-details-and-prompt-to-nav)
@@ -51,6 +52,11 @@ Link to [AT-2.6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/i
 Link to [AT-2.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/141)
 
 ![2026-03-07 13-25-11](https://github.com/user-attachments/assets/10325ebe-eaa4-4677-8a24-f53212275029)
+
+## US-4.4 Implement the Settings Page
+Link to [AT-4.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/168)
+
+![2026-03-22 13-24-12](https://github.com/user-attachments/assets/f9135f44-093e-49ec-b24f-7d054aa45a74)
 
 ## US-5.6 Cross Campus Navigation
 Link to [AT-5.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/147)
