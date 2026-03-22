@@ -10,7 +10,7 @@ A full-scale usability testing was also completed. Users had to be recruited, an
 ## User Stories Table
 | Story ID | Planned USP | Status |
 |:---------|:------------|:------:|
-| [US-2.2(https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/7)  | 5 | DONE |
+| [US-2.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/7)  | 5 | DONE |
 | [US-4.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/18)  | 8 | DONE |
 | [US-4.3.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/116)  | 5 | DONE |
 | [US-4.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/65)  | 5 | DONE |
