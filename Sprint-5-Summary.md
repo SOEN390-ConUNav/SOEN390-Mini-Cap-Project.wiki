@@ -15,7 +15,7 @@ A full-scale usability testing was also completed. Users had to be recruited, an
 | [US-4.3.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/116)  | 5 | DONE |
 | [US-4.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/65)  | 5 | DONE |
 | [US-4.4.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/66)  | 3 | DONE |
-|Total | 23 |23 |
+|Total | 26 |26 |
 
 ## Burndown Chart
 
