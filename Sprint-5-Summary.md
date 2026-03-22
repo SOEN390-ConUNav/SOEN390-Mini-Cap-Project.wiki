@@ -24,46 +24,53 @@ ADD BURNDOWN CHART HERE
 
 ## Retrospective
 Link for the retrospective board: https://www.reetro.app/board/69792c5e6d7e4076342de898/69babca7c92a69d8297d2c41
+
+
 ### What Went Well
+Based on the retrospective board, the overall experience during the sprint was very positive. The team members appreciated the communication, especially on pull requests and the order of the merge. Some team members’ comments indicated that the team was able to follow the work plan and has been moving at an efficient rate. 
 
-CHANGE
-Based on the retrospective board, the sprint was viewed positively overall. Team members highlighted smooth progress, good code coverage, fair task distribution, and the successful completion of planned work. Some feedback also mentioned that the project is advancing well. However, there are still points to work on and improve that have been set in the previous sprint. Additionally, the team reported a positive view of the sprint. According to the statistics gathered from the sprint rating poll, 50% of the team rated the sprint a 4 out of 5, while the other 50% rated it a 5 out of 5, showing a strong level of satisfaction with the team’s progress and performance.
+The team's overall perception was that the project is almost done, and they have been able to implement the majority of the features. The team has been able to wrap up the remaining work efficiently. The team has been able to work together, especially in solving issues like improving the indoor navigation. 
+
+The overall perception from the team was very positive. The team's overall perception from the sprint rating poll was very positive. 60% of the team rated the sprint a 5 out of 5, and 40% rated the sprint a 4 out of 5.
+
+
 ---
-
 ### What Could Be Improved
 Based on the retrospective board, the following points could be improved upon: 
 
-- Communication for connected tasks and features: Multiple team members noted that better communication is needed when tasks or features are related, especially when different people are working on connected parts.
-- Dependent tasks being completed too late:  Some comments mentioned that tasks blocking other work should not be pushed to main at the last minute, since this slows down overall team progress.
-- Breaking down large issues: One suggestion was to separate issues into smaller chunks to make them easier to manage and complete.
-- PR reviewing process: A few members noted that more people should be involved in the PR review process, which is a point that was brought up in the previous sprint, indicating that there is still work left to do for this aspect. 
-- Clarity on documentation of work: Some team members expressed the need for better visibility into who is working on what, so the team does not need to repeatedly ask for updates.
-- Design pattern alignment: Feedback also showed that when multiple teammates work on related features, there should be clearer communication on which design pattern or implementation approach should be followed.
-- Acceptance testing before showing the PO: One comment pointed out that the team should review and decide which acceptance tests are complete before presenting to the Product Owner.
+- Bug fixing and stability: Some of the members have pointed out that there are still bugs and errors in the code, which need to be fixed.
+- Documentation: There have been several comments regarding the need for documentation, both of the code and the members working on the particular feature.
+- Management of pull requests: From the feedback, it is clear that there is a need to reduce the number of pull requests. Some of the pull requests were left open for a longer time, making it difficult to manage them.
+- Coordination of tasks: There have been instances where two members have worked on the same feature. Thus, there is a need for better coordination of tasks so that there is no duplication of work.
+- Timing of the tasks: Some of the tasks were left for the end of the sprint, which made it difficult to address the SonarQube warnings.
+- Testing the application on real devices: There have been several comments regarding the need for testing the application on real Android devices.
+- Acceptance testing: There is a need for the team to ensure that the acceptance tests are completed earlier instead of leaving them for the end of the sprint.
 
-CHANGE 
 
 ---
-
 ### Action Items for Next Sprint
 To address the identified issues and improve future sprints, the team agreed on the following action items:
 
-1. Improve communication on connected features and dependent tasks: Team members should communicate earlier when work overlaps or when one task depends on another.
+1. Improve the documentation process, especially with regards to the ownership of tasks and the progress of features.
 
-2. Complete blocking work earlier: Tasks needed by others should be prioritized so they are not delayed until the last minute.
+2. Divide the tasks into smaller PRs to ensure they are reviewed and merged as soon as possible.
 
-3. Split larger issues into smaller tasks: Breaking down work more clearly will make tasks easier to track, review, and complete.
+3. Improve the way tasks are coordinated to prevent any overlaps.
 
-4. Increase team participation in PR reviews: More team members should contribute consistently to the PR review process.
+4. Start working on the tasks as soon as the sprint starts to avoid last-minute rushes.
 
-5. Clarify ownership of issues and ongoing work: The team should make it easier to see who is working on what through better issue tracking and documentation.
+5. Improve the priority of fixing bugs and stability.
 
-6. Align on design pattern decisions: When multiple people are working on related features, implementation decisions should be communicated clearly before development progresses too far.
+6. Conduct real-world application testing to obtain user feedback.
 
-7. Review acceptance tests before PO demos: The team should confirm which tests are complete before presenting features to the Product Owner.
+7. Finish the acceptance test as soon as possible.
+
 
 ---
-
 ## Overall Reflection
-This sprint was successful in terms of progress, task completion, and overall team satisfaction. The feedback shows that the team is working productively, completing planned work, and maintaining a positive view of both the sprint and the retrospective meeting. However, the retrospective also revealed important areas for improvement, mainly related to communication, coordination, task dependencies, PR reviews, and alignment on implementation decisions. The feedback collected during this retrospective needs to be implemented for the following release and sprint. 
+This sprint was a success in terms of progress, cooperation, and team satisfaction. Communication was good, features were developed as planned, and progress was steady towards completing the project.
+
+However, during the retrospective meeting, there are areas of improvement, especially in documentation, PR management, coordination, and testing. These are areas of concern that will be addressed in order to have a smooth workflow in the upcoming sprint.
+
+The team is in a good place as far as improvements are concerned, as steps are clear towards better performance and efficiency.
 
