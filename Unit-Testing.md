@@ -13,24 +13,33 @@ In the backend all of our Services and controllers will be tested, most objects 
 We did not write any unit tests for the frontend during this sprint
 
 ### Backend report for unit tests
-<img width="1198" height="563" alt="image" src="https://github.com/user-attachments/assets/d4299d33-0095-436d-b0d2-1dc2f1805f82" />
+<img alt="image" src="https://github.com/user-attachments/assets/d4299d33-0095-436d-b0d2-1dc2f1805f82" />
 
 
 ## Sprint 3 report
 
 ### Frontend report for unit tests
-<img width="706" height="1770" alt="image" src="https://github.com/user-attachments/assets/b169f26a-8e75-4a7a-b981-8c98a1861d75" />
+<img alt="image" src="https://github.com/user-attachments/assets/b169f26a-8e75-4a7a-b981-8c98a1861d75" />
 
 ### Backend report for unit tests
-<img width="1251" height="872" alt="image" src="https://github.com/user-attachments/assets/c11f380a-a764-4886-ac26-1dcd78346b67" />
+<img alt="image" src="https://github.com/user-attachments/assets/c11f380a-a764-4886-ac26-1dcd78346b67" />
 
 ## Sprint 4 report
 
 ### Frontend report for unit tests
-<img width="567" height="1740" alt="image" src="https://github.com/user-attachments/assets/02ee8046-ed25-4d65-8e04-535701acd8db" />
+<img alt="image" src="https://github.com/user-attachments/assets/02ee8046-ed25-4d65-8e04-535701acd8db" />
 
 
 ### Backend report for unit tests
-<img width="1203" height="1125" alt="image" src="https://github.com/user-attachments/assets/4199106a-b284-43e2-ad26-b51c5aaf42aa" />
+<img alt="image" src="https://github.com/user-attachments/assets/4199106a-b284-43e2-ad26-b51c5aaf42aa" />
+
+## Sprint 5 report
+
+### Frontend report for unit tests
+<img alt="image" src="https://github.com/user-attachments/assets/829059fa-5b9a-4560-8394-0bbb0d0dbef5" />
+
+### Backend report for unit tests
+<img alt="image" src="https://github.com/user-attachments/assets/3735ef77-8612-446e-85e6-62e79046b344" />
+
 
 
