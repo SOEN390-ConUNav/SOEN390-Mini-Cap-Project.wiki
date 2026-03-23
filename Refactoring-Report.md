@@ -8,6 +8,9 @@ Most of the refactoring that occurred were based on [Refactoring Guru's catalog 
 |Replace Magic Literal | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/125/changes/BASE..ca461b24a7f530e6d265b3ca4508187711dd00b6#diff-4f0a5720e8582966ee4412853c3607bea88a10dfd47fb2c9fb8beb541452fb7dR25-R45 | Replaced the hardcoded magical value `settings-outline` by introducing an identifier, `testID` |
 |Consolidate Conditional Expression | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/125/changes/BASE..accd3ee28cbabd96e2b64172e83dfe0819880ce3#diff-02ee58e1a6461a3e352a111db489c1fb29d817c072805a38f8c1c3b1f082f126R208-R224 | Combine the checks into one single conditional check |
 | Substitute Algorithm | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/124/changes/BASE..2696f477a2fa6c5d14c40bf3154da64e56e532a3#diff-2a9d7a8e57cf01b91ce9de2ef9ad10b0772b97a7d66ed65ae9bbb282f6e00f67R55-R57 | The older version does not account for word boundaries, using a `Regular Expression`, this can be done effectively |
+|Remove Dead Code / Duplicate | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/124/changes/BASE..2696f477a2fa6c5d14c40bf3154da64e56e532a3#diff-e5f8273e469cc525c93b045a63a6272165e766ea0d533b50b9a99c01315df2d4R26-R27 | Merged two duplicate variables that were doing the same thing |
+|Replace Primitive with Object | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/124/changes/BASE..2696f477a2fa6c5d14c40bf3154da64e56e532a3#diff-02ee58e1a6461a3e352a111db489c1fb29d817c072805a38f8c1c3b1f082f126R102-R107 | Redundant primitives that all belong to the same logical entity `EventDetailsPopUp` |
+
 
 ## Sprint 4
 
