@@ -54,6 +54,7 @@ Some of the issues were adressed in these commits:
 - **Reliability:** Rating **A**
 - **Cognitive Complexity:** 1433
 - **Cyclomatic Complexity:** 2406
+
 The maintainability issues were mostly addressed in this [PR](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/201)
 
 | Commits |
