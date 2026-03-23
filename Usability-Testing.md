@@ -136,4 +136,4 @@ Survey Results:
 ---
 
 ## 6.5.5 Analysis and Actions
-In the preliminary survey, the overall reception of the application was positive. However, we noted that some users had issues completing the survey, so we made it simpler to complete, with clearer instructions. In the final survey, user satisfaction and ease of use was positive. We do not think that there is anything to improve with the app.
+In the preliminary survey, the overall reception of the application was positive. However, we noted that some users had issues completing the survey, so we made it simpler to complete, with clearer instructions. In the final survey, user satisfaction and ease of use was positive. From looking at the recordings, we find that some users had difficulties locating the search bar among other icons in the home page. Improving the visibility and structure of the layout of the app could improve user experience.
