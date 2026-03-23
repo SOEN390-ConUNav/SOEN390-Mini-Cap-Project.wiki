@@ -94,6 +94,13 @@ Since the free version of UXTweaks only allows one task per survey, we collated 
 # Full Scale Usability Testing
 UXTweak free trial only allows three responses per survey, so we have conducted four survey for a total of 11 responses.
 
+Survey Results:
+
+* [Part 1](https://app.uxtweak.com/iosapp/results/zE3n5p8zfQq4RDQhRGgTc/vGicTsh9WfzoRXU2xYu2M)
+* [Part 2](https://app.uxtweak.com/iosapp/results/o1h8atv8mECYpMw4mpurP/fCToS2m1LwdXO7xjnSfDf)
+* [Part 3](https://app.uxtweak.com/iosapp/results/vGEloEAA6vO4sZrjipP9c/k1kHPE5UuZyDRmQHiOb3X)
+* [Part 4](https://app.uxtweak.com/iosapp/results/bPJ86ZOLkrJGdvkrb8O0M/bbPEja3WcAL4LCzAA26QG)
+
 ## 6.5.5 Analysis and Actions
 Analyze the reports and explain the actions you will take for UI improvements.
 In Release #3, include pull requests implementing the actions for UI improvements.
