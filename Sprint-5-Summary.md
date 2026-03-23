@@ -18,9 +18,7 @@ A full-scale usability testing was also completed. Users had to be recruited, an
 |Total | 26 |26 |
 
 ## Burndown Chart
-
-<img width="85%" height="auto" alt="Sprint5-bd" src="https://github.com/user-attachments/assets/37d8c96d-779e-4336-ba91-88b5cae12c26" />
-
+<img width="85%" height="auto" alt="Figure_5" src="https://github.com/user-attachments/assets/8c0bd70a-8635-4818-956e-a98068b87198" />
 
 
 ## Retrospective
