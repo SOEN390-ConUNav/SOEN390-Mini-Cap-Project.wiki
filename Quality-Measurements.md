@@ -55,10 +55,13 @@ Some of the issues were adressed in these commits:
 - **Cognitive Complexity:** 1433
 - **Cyclomatic Complexity:** 2406
 The maintainability issues were mostly addressed in this [PR](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/201)
+
 | Commits |
 |:-----------|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
+|[Rename Field](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/201/changes/2ac8526d2afacfdb4e0230a8ae1f52855f745ca6)|
+|[Replace generic with specific exception](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/201/changes/450736691106c545d9ae28bec2b2dc5b1b0a56e5)|
+|[Extract method](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/201/changes/6944dcff728da9e7c3b664f4bd0567bf102809cb)|
+|[Extract method for tab icon rendering](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/201/changes/c268daa3843f70645a13ee9298963917581c27a6)|
+|[Replace primitive type with type code](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/201/changes/75d029dbe709d6a04389c8364ccd04f9d59acb74)|
+|[Extract error message helper](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/201/changes/f1087a67847c5e0f5338294cd20890760cc7113c)|
+|[dead code removal](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/201/changes/13609b09600ec8f223e12bd6d274e104e15c9b24)|
