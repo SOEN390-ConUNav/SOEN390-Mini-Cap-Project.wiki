@@ -101,6 +101,40 @@ Survey Results:
 * [Part 3](https://app.uxtweak.com/iosapp/results/vGEloEAA6vO4sZrjipP9c/k1kHPE5UuZyDRmQHiOb3X)
 * [Part 4](https://app.uxtweak.com/iosapp/results/bPJ86ZOLkrJGdvkrb8O0M/bbPEja3WcAL4LCzAA26QG)
 
+# Testing Setup
+
+| Item | Description |
+|-----|-------------|
+| Test Type | Unmoderated usability testing |
+| Participants | 11 users |
+| Platform | Android application |
+| Environment | Emulator and physical devices |
+| Date | March 22, 2026 |
+| Session Duration | ~5 minutes |
+
+---
+
+# Tasks Tested
+
+| Task ID | Task Description |
+|-------|----------------|
+| T1 | Search for a nearby Sports Experts |
+| T2 | Start navigation with the bus mode |
+| T3 | End navigation |
+
+---
+
+# Usability Metrics
+
+| Metric | Description | Result |
+|------|-------------|-------|
+| Task Success Rate | Percentage of tasks completed successfully | 60% |
+| Average Task Time | Average time users needed to complete tasks | 49.5 seconds |
+| Ease of use | Average rating given by users (1–5 Likert scale) | 4.45 |
+| Satisfaction | Average rating given by users (1–5 Likert scale) | 4.36 |
+| Would you use the app| Yes | 91% |
+---
+
 ## 6.5.5 Analysis and Actions
 Analyze the reports and explain the actions you will take for UI improvements.
 In Release #3, include pull requests implementing the actions for UI improvements.
