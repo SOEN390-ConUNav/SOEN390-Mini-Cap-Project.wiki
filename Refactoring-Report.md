@@ -10,7 +10,8 @@ Most of the refactoring that occurred were based on [Refactoring Guru's catalog 
 | Substitute Algorithm | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/124/changes/BASE..2696f477a2fa6c5d14c40bf3154da64e56e532a3#diff-2a9d7a8e57cf01b91ce9de2ef9ad10b0772b97a7d66ed65ae9bbb282f6e00f67R55-R57 | The older version does not account for word boundaries, using a `Regular Expression`, this can be done effectively |
 |Remove Dead Code / Duplicate | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/124/changes/BASE..2696f477a2fa6c5d14c40bf3154da64e56e532a3#diff-e5f8273e469cc525c93b045a63a6272165e766ea0d533b50b9a99c01315df2d4R26-R27 | Merged two duplicate variables that were doing the same thing |
 |Replace Primitive with Object | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/124/changes/BASE..2696f477a2fa6c5d14c40bf3154da64e56e532a3#diff-02ee58e1a6461a3e352a111db489c1fb29d817c072805a38f8c1c3b1f082f126R102-R107 | Redundant primitives that all belong to the same logical entity `EventDetailsPopUp` |
-
+|Replace Primitive with Object | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/104/changes/BASE..9d749f3acc114dfbc28c1158065e43435a033d87#diff-14f6606f46bc7870ed7470d7d5883cfe38b3f5fd81d82846dda59723d3ca30a9R21 | Replace `Map` primitive with a DTO called `ShuttleScheduleResponse` to clearly define the structure and easier to extend in the future |
+|Move Field | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/117/changes/BASE..6b528f2c08dd4d92a1e2546628c8a2c30771b3c9#diff-02ee58e1a6461a3e352a111db489c1fb29d817c072805a38f8c1c3b1f082f126R91-R96 | Move the relevant code to its relevant file, thus from `index.ts` to the type files |
 
 ## Sprint 4
 
