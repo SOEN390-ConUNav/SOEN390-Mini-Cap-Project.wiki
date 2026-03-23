@@ -33,6 +33,20 @@ Most of the refactoring that occurred were based on [Refactoring Guru's catalog 
 |Parametrized function|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/140/changes/d7657acb77917cbc1b164e744b1b145cce59c88e#diff-cb36bef4cfd6bbdafb8dbf4e74547a7067555c8b1c891c44551a79f1d8428a58R50-R89| Added parameters to give more styling parameters to children of `PopupTemplate` |
 |Move function|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/140/changes/d7657acb77917cbc1b164e744b1b145cce59c88e#diff-cb36bef4cfd6bbdafb8dbf4e74547a7067555c8b1c891c44551a79f1d8428a58R25-R48| Gave reusablle functionality to `PopupTemplate` class |
 
+## Sprint 5
+| Refactoring type | Commit | Comments |
+|:-----------|:------------:|:------------:|
+| Extract Class | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/017d0e72c0209d5eaee7254428c0b5df3f7adfa9#diff-63da822c0c93f9e5e8231991fcfe0e596d1156cf869d329159735fc6d51888c3R23 | Extracted `SettingsScreenScaffold` to centralize settings screen layout (back row, title, scroll container). |
+| Move Method | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/017d0e72c0209d5eaee7254428c0b5df3f7adfa9#diff-63da822c0c93f9e5e8231991fcfe0e596d1156cf869d329159735fc6d51888c3R17 | Moved the shared back-navigation header and scroll scaffold behavior out of each settings screen into `SettingsScreenScaffold`. |
+| Extract Method | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/017d0e72c0209d5eaee7254428c0b5df3f7adfa9#diff-1d915fb2a2ea4a6c1652823d7b273643a471a0d7ec44714227c9ceb6e6958d70R133 | Extracted `useAccessibleTypography` to centralize font scaling and weight logic used by settings UI. |
+| Extract Variable | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/017d0e72c0209d5eaee7254428c0b5df3f7adfa9 | Replaced inline font size option list with shared `FONT_SIZE_OPTIONS` in `useAccessibilitySettings`. |
+| Extract Variable | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/017d0e72c0209d5eaee7254428c0b5df3f7adfa9#diff-1d915fb2a2ea4a6c1652823d7b273643a471a0d7ec44714227c9ceb6e6958d70R134| Replaced inline font weight option list with shared `FONT_WEIGHT_OPTIONS` in `useAccessibilitySettings`. |
+| Extract Method | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/4c7ba0be99816899f414603b80f4f0afd6d4f36e#diff-abf75589b93f40ab8bc66e37e6fb5df704546b612c5d4a0511acf699973d3ff7R337 | Extracted `getPreferredStartFloor` to isolate entrance-floor selection logic in `eventIndoorNavigation`. |
+| Extract Method | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/4c7ba0be99816899f414603b80f4f0afd6d4f36e#diff-abf75589b93f40ab8bc66e37e6fb5df704546b612c5d4a0511acf699973d3ff7R349 | Extracted `resolveStartRoomForFloor` to centralize start-room resolution per floor in `eventIndoorNavigation`. |
+| Extract Method | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/b54306a2cf08f6fe9b8755d4b4b49f4e6f9d6563#diff-89fa26ea496a742ed0aac055f28d571b4f88561f2c8c0ccad3e3e2dd0e57a877R861 | Extracted `splitRoomsAndPois` to build room and POI marker datasets in `indoor-navigation`. |
+| Extract Method | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/b54306a2cf08f6fe9b8755d4b4b49f4e6f9d6563#diff-b73d6e3b3524941803596fa38080afec00da69a332501507c825daac7925b5caR18 | Extracted `inferPoiType` into `floorPlanPoiUtils` to encapsulate POI type inference. |
+| Extract Method | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/b54306a2cf08f6fe9b8755d4b4b49f4e6f9d6563#diff-b73d6e3b3524941803596fa38080afec00da69a332501507c825daac7925b5caR32 | Extracted `getDisplayNameFromRoomId` into `floorPlanPoiUtils` to encapsulate room label formatting. |
+
 ### Singleton design pattern refactoring
                                                                                                                                                                 
   To reduce duplicated caching logic and ensure a single source of truth, we introduced a dedicated cacheService singleton that centralizes in-memory and       
