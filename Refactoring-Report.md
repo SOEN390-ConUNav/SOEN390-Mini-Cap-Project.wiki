@@ -3,7 +3,10 @@
 Most of the refactoring that occurred were based on [Refactoring Guru's catalog of refactoring techniques](https://refactoring.guru/refactoring/catalog). An important note, many of the refactoring solutions suggested were centered around class hierarchy, which is prevalent in languages such as Java, but less relevant in a TypeScript(React Native) heavy stack as it favors composition and functionality. Hence, many of our refactoring activities revolve around functions modifications.
 
 ## Sprint 3
-
+| Refactoring type | Commit | Comments |
+|:-----------|:------------:|:------------:|
+|Replace Magic Literal | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/125/changes/BASE..ca461b24a7f530e6d265b3ca4508187711dd00b6#diff-4f0a5720e8582966ee4412853c3607bea88a10dfd47fb2c9fb8beb541452fb7dR25-R45 | Replaced the hardcoded magical value `settings-outline` by introducing an identifier, `testID` |
+|  |  |
 
 ## Sprint 4
 
