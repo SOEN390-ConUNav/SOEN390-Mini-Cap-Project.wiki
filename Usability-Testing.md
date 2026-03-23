@@ -91,7 +91,8 @@ Since the free version of UXTweaks only allows one task per survey, we collated 
 - Completion of tasks takes time.
 
 
-In Release #3 you will add the reports after your UI improvements and compare with the previous ones.
+# Full Scale Usability Testing
+UXTweak free tri
 
 ## 6.5.5 Analysis and Actions
 Analyze the reports and explain the actions you will take for UI improvements.
