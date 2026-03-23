@@ -92,7 +92,7 @@ Since the free version of UXTweaks only allows one task per survey, we collated 
 
 
 # Full Scale Usability Testing
-UXTweak free tri
+UXTweak free trial only allows three responses per survey, so we have conducted four survey for a total of 11 responses.
 
 ## 6.5.5 Analysis and Actions
 Analyze the reports and explain the actions you will take for UI improvements.
