@@ -19,8 +19,7 @@ Cyclomatic complexity is at 1251 and cognitive complexity is at 774. we have aro
 Overall, test coverage has increased steadily to a higher standard, however debt is also increasing and needs to be taken care of.
 
 ### Sprint 4
-<img width="85%" height="auto" alt="image" src="https://github.com/user-attachments/assets/4bd62ed5-e170-4cc6-927d-91872c68a295" />
-<img width="95%" height="auto" alt="image" src="https://github.com/user-attachments/assets/4bd62ed5-e170-4cc6-927d-91872c68a295" />
+<img width="90%" height="auto" alt="image" src="https://github.com/user-attachments/assets/4bd62ed5-e170-4cc6-927d-91872c68a295" />
 
 ### Metrics
 - **Lines of Code:** ~13,000 (≈ +4,000 since last sprint)
@@ -41,3 +40,17 @@ Some of the issues were adressed in these commits:
 |https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/158/changes/a87687cc57d5970102fdd809592f9772df698a87 |
 |https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/158/changes/47d5822e9944c4f8c27127d7df25d7d6edd5d956 |
 |https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/157/changes/7a7c920c5fa8d7fc077186b54a1e7cb11b79c2d0 |
+
+## Release 3
+### Sprint 5
+<img width="90%" height="auto" alt="image" src="https://github.com/user-attachments/assets/b807679a-e531-4699-aa4e-91aefb846183" />
+
+### Metrics
+- **Lines of Code:** ~17,000 (≈ +4,000 since last sprint)
+- **Security Issues:** 0 - maintaining a high security standard
+- **Duplication:** 0.7% - slight increase from last sprint, expected with the addition of more features.
+- **Test Coverage:** 89.1% - about a **1% increase** from the previous sprint
+- **Maintainability:** Rating **A** - fixed all the open issues
+- **Reliability:** Rating **A**
+- **Cognitive Complexity:** 1433
+- **Cyclomatic Complexity:** 2406
