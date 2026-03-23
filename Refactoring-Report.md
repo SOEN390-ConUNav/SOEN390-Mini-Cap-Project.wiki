@@ -6,7 +6,8 @@ Most of the refactoring that occurred were based on [Refactoring Guru's catalog 
 | Refactoring type | Commit | Comments |
 |:-----------|:------------:|:------------:|
 |Replace Magic Literal | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/125/changes/BASE..ca461b24a7f530e6d265b3ca4508187711dd00b6#diff-4f0a5720e8582966ee4412853c3607bea88a10dfd47fb2c9fb8beb541452fb7dR25-R45 | Replaced the hardcoded magical value `settings-outline` by introducing an identifier, `testID` |
-|  |  |
+|Consolidate Conditional Expression | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/125/changes/BASE..accd3ee28cbabd96e2b64172e83dfe0819880ce3#diff-02ee58e1a6461a3e352a111db489c1fb29d817c072805a38f8c1c3b1f082f126R208-R224 | Combine the checks into one single conditional check |
+|  |   |   |
 
 ## Sprint 4
 
