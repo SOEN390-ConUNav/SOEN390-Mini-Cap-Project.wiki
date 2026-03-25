@@ -96,10 +96,10 @@ UXTweak free trial only allows three responses per survey, so we have conducted 
 
 Survey Results:
 
-* [Part 1](https://app.uxtweak.com/iosapp/results/zE3n5p8zfQq4RDQhRGgTc/vGicTsh9WfzoRXU2xYu2M)
-* [Part 2](https://app.uxtweak.com/iosapp/results/o1h8atv8mECYpMw4mpurP/fCToS2m1LwdXO7xjnSfDf)
-* [Part 3](https://app.uxtweak.com/iosapp/results/vGEloEAA6vO4sZrjipP9c/k1kHPE5UuZyDRmQHiOb3X)
-* [Part 4](https://app.uxtweak.com/iosapp/results/bPJ86ZOLkrJGdvkrb8O0M/bbPEja3WcAL4LCzAA26QG)
+* [Part 1.1](https://app.uxtweak.com/iosapp/results/zE3n5p8zfQq4RDQhRGgTc/vGicTsh9WfzoRXU2xYu2M)
+* [Part 1.2](https://app.uxtweak.com/iosapp/results/o1h8atv8mECYpMw4mpurP/fCToS2m1LwdXO7xjnSfDf)
+* [Part 1.3](https://app.uxtweak.com/iosapp/results/vGEloEAA6vO4sZrjipP9c/k1kHPE5UuZyDRmQHiOb3X)
+* [Part 1.4](https://app.uxtweak.com/iosapp/results/bPJ86ZOLkrJGdvkrb8O0M/bbPEja3WcAL4LCzAA26QG)
 
 # Testing Setup
 
@@ -118,9 +118,9 @@ Survey Results:
 
 | Task ID | Task Description |
 |-------|----------------|
-| T1 | Search for a nearby Sports Experts |
-| T2 | Start navigation with the bus mode |
-| T3 | End navigation |
+| T1.1 | Search for a nearby Sports Experts |
+| T1.2 | Start navigation with the bus mode |
+| T1.3 | End navigation |
 
 ---
 
@@ -136,4 +136,4 @@ Survey Results:
 ---
 
 ## 6.5.5 Analysis and Actions
-In the preliminary survey, the overall reception of the application was positive. However, we noted that some users had issues completing the survey, so we made it simpler to complete, with clearer instructions. In the final survey, user satisfaction and ease of use was positive. From looking at the recordings, we find that some users had difficulties locating the search bar among other icons in the home page. Improving the visibility and structure of the layout of the app could improve user experience.
+In the preliminary survey, the overall reception of the application was positive. However, we noted that some users had issues completing the survey, so we made it simpler to complete, with clearer instructions. In the final survey, user satisfaction and ease of use was positive. From looking at the recordings, we find that some users had difficulties the correct icons to start the stop navigation flow. We can improve this flow by making the initial button for this flow, more visible.
