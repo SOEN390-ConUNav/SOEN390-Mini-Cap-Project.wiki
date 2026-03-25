@@ -101,6 +101,7 @@ Survey Results:
 * [Part 1.3](https://app.uxtweak.com/iosapp/results/vGEloEAA6vO4sZrjipP9c/k1kHPE5UuZyDRmQHiOb3X)
 * [Part 1.4](https://app.uxtweak.com/iosapp/results/bPJ86ZOLkrJGdvkrb8O0M/bbPEja3WcAL4LCzAA26QG)
 * [Part 2.1](https://app.uxtweak.com/iosapp/results/5yQJ8sSSYyJoZz94Kk4OL/BuJI6cF8jyks2pnxU95S4)
+* [Part 2.2](https://app.uxtweak.com/iosapp/results/znoEOxcuegi6yNa5WmBvS/4zi2N9Y1Zc9INcAHyQAw0)
 
 # Testing Setup
 
@@ -136,7 +137,7 @@ Task 1
 | Average Task Time | Average time users needed to complete tasks | 49.5 seconds |
 | Ease of use | Average rating given by users (1–5 Likert scale) | 4.45 |
 | Satisfaction | Average rating given by users (1–5 Likert scale) | 4.36 |
-| Would you use the app| Yes | 91% | | |
+| Would you use the app| Yes | 91% |
 
 Task 2
 | Metric | Description | Result |
@@ -145,7 +146,7 @@ Task 2
 | Average Task Time | Average time users needed to complete tasks | 49.5 seconds |
 | Ease of use | Average rating given by users (1–5 Likert scale) | 4.45 |
 | Satisfaction | Average rating given by users (1–5 Likert scale) | 4.36 |
-| Would you use the app| Yes | 91% | | |
+| Would you use the app| Yes | 91% |
 ---
 
 ## 6.5.5 Analysis and Actions
