@@ -129,8 +129,17 @@ Survey Results:
 ---
 
 # Usability Metrics
+Task 1
+| Metric | Description | Result |
+|------|-------------|-------|
+| Task Success Rate | Percentage of tasks completed successfully | 60% |
+| Average Task Time | Average time users needed to complete tasks | 49.5 seconds |
+| Ease of use | Average rating given by users (1–5 Likert scale) | 4.45 |
+| Satisfaction | Average rating given by users (1–5 Likert scale) | 4.36 |
+| Would you use the app| Yes | 91% | | |
 
-| Metric | Description | Task 1 |
+Task 2
+| Metric | Description | Result |
 |------|-------------|-------|
 | Task Success Rate | Percentage of tasks completed successfully | 60% |
 | Average Task Time | Average time users needed to complete tasks | 49.5 seconds |
