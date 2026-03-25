@@ -103,6 +103,7 @@ Survey Results:
 * [Part 2.1](https://app.uxtweak.com/iosapp/results/5yQJ8sSSYyJoZz94Kk4OL/BuJI6cF8jyks2pnxU95S4)
 * [Part 2.2](https://app.uxtweak.com/iosapp/results/znoEOxcuegi6yNa5WmBvS/4zi2N9Y1Zc9INcAHyQAw0)
 * [Part 2.3](https://app.uxtweak.com/iosapp/results/i2uCwn5GcJM5SyRiXnzum/CbpY5rm9NsilyuYhB2Qny)
+* [Part 2.4](https://app.uxtweak.com/iosapp/results/dO5EE0wK5tDUDOGFSkQjH/AioWVsnF688oUtDFZDPOS)
 
 # Testing Setup
 
@@ -134,8 +135,8 @@ Survey Results:
 Task 1
 | Metric | Description | Result |
 |------|-------------|-------|
-| Task Success Rate | Percentage of tasks completed successfully | 60% |
-| Average Task Time | Average time users needed to complete tasks | 49.5 seconds |
+| Task Success Rate | Percentage of tasks completed successfully | 100% |
+| Average Task Time | Average time users needed to complete tasks | 49.5 secs |
 | Ease of use | Average rating given by users (1–5 Likert scale) | 4.45 |
 | Satisfaction | Average rating given by users (1–5 Likert scale) | 4.36 |
 | Would you use the app| Yes | 91% |
@@ -143,12 +144,12 @@ Task 1
 Task 2
 | Metric | Description | Result |
 |------|-------------|-------|
-| Task Success Rate | Percentage of tasks completed successfully | 60% |
-| Average Task Time | Average time users needed to complete tasks | 49.5 seconds |
-| Ease of use | Average rating given by users (1–5 Likert scale) | 4.45 |
-| Satisfaction | Average rating given by users (1–5 Likert scale) | 4.36 |
+| Task Success Rate | Percentage of tasks completed successfully | 100% |
+| Average Task Time | Average time users needed to complete tasks | 2 mins |
+| Ease of use | Average rating given by users (1–5 Likert scale) | 4.55 |
+| Satisfaction | Average rating given by users (1–5 Likert scale) | 4.45 |
 | Would you use the app| Yes | 91% |
 ---
 
 ## 6.5.5 Analysis and Actions
-In the preliminary survey, the overall reception of the application was positive. However, we noted that some users had issues completing the survey, so we made it simpler to complete, with clearer instructions. For the first task, we found that the users were successfully completing their task, however, they were using on average, 50 seconds which we found odd. By inspecting the recordings, we found that users had a problem finding the back button during the navigation mode. To make it clearer and easier to use, we have made the button more visible. In turn, this also improves our apps accessibility towards people that have color blindness.
+In the preliminary survey, the overall reception of the application was positive. However, we noted that some users had issues completing the survey, so we made it simpler to complete, with clearer instructions. For the first task, we found that the users were successfully completing their task, however, they were using on average, 50 seconds which we found odd. By inspecting the recordings, we found that users had a problem finding the back button during the navigation mode. To make it clearer and easier to use, we have made the button more visible. In turn, this also improves our apps accessibility towards people that have color blindness. For the second task, which was to successfully complete a route, the success rate was 100% which is great. We cannot infer anything for the average task time since every users had different distances to travel to their chosen location. The average satisfaction and ease of use rating were around 4.5 out of 5. This is overall satisfactory but improvement can be made. Users have suggested to have an alert or the app being able to detect when the user has arrived at their destination. They have also suggested that during the navigation, the map should keep the user's location centered in the map, and to have the ability to keep the direction oriented towards the "North" of the screen. Furthermore, they have suggested to have the results of the searches to be more dynamic and to show results while typing.
