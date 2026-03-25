@@ -100,6 +100,7 @@ Survey Results:
 * [Part 1.2](https://app.uxtweak.com/iosapp/results/o1h8atv8mECYpMw4mpurP/fCToS2m1LwdXO7xjnSfDf)
 * [Part 1.3](https://app.uxtweak.com/iosapp/results/vGEloEAA6vO4sZrjipP9c/k1kHPE5UuZyDRmQHiOb3X)
 * [Part 1.4](https://app.uxtweak.com/iosapp/results/bPJ86ZOLkrJGdvkrb8O0M/bbPEja3WcAL4LCzAA26QG)
+* [Part 2.1](https://app.uxtweak.com/iosapp/results/5yQJ8sSSYyJoZz94Kk4OL/BuJI6cF8jyks2pnxU95S4)
 
 # Testing Setup
 
@@ -121,18 +122,21 @@ Survey Results:
 | T1.1 | Search for a nearby Sports Experts |
 | T1.2 | Start navigation with the bus mode |
 | T1.3 | End navigation |
+| T2.1 | Search for a nearby McDonalds |
+| T2.2 | Start navigation |
+| T2.3 | Navigate to destination |
 
 ---
 
 # Usability Metrics
 
-| Metric | Description | Result |
+| Metric | Description | Task 1 | Task 2 | Task 3|
 |------|-------------|-------|
-| Task Success Rate | Percentage of tasks completed successfully | 60% |
-| Average Task Time | Average time users needed to complete tasks | 49.5 seconds |
-| Ease of use | Average rating given by users (1–5 Likert scale) | 4.45 |
-| Satisfaction | Average rating given by users (1–5 Likert scale) | 4.36 |
-| Would you use the app| Yes | 91% |
+| Task Success Rate | Percentage of tasks completed successfully | 60% | | |
+| Average Task Time | Average time users needed to complete tasks | 49.5 seconds | | |
+| Ease of use | Average rating given by users (1–5 Likert scale) | 4.45 | | |
+| Satisfaction | Average rating given by users (1–5 Likert scale) | 4.36 | | |
+| Would you use the app| Yes | 91% | | |
 ---
 
 ## 6.5.5 Analysis and Actions
