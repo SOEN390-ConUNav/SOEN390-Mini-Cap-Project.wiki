@@ -92,7 +92,7 @@ Since the free version of UXTweaks only allows one task per survey, we collated 
 
 
 # Full Scale Usability Testing
-UXTweak free trial only allows three responses per survey, so we have conducted four survey for a total of 11 responses.
+UXTweak free trial only allows three responses per survey, so we have conducted three sets of surveys each containing a task because we are limited to one task per survey. For each set of surveys, we have four identical survey so that we are able to gather enough responses to conduct a complete analysis of our app's usability.
 
 Survey Results:
 
@@ -140,4 +140,4 @@ Survey Results:
 ---
 
 ## 6.5.5 Analysis and Actions
-In the preliminary survey, the overall reception of the application was positive. However, we noted that some users had issues completing the survey, so we made it simpler to complete, with clearer instructions. In the final survey, user satisfaction and ease of use was positive. From looking at the recordings, we find that some users had difficulties the correct icons to start the stop navigation flow. We can improve this flow by making the initial button for this flow, more visible.
+In the preliminary survey, the overall reception of the application was positive. However, we noted that some users had issues completing the survey, so we made it simpler to complete, with clearer instructions. For the first task, we found that the users were successfully completing their task, however, they were using on average, 50 seconds which we found odd. By inspecting the recordings, we found that users had a problem finding the back button during the navigation mode. To make it clearer and easier to use, we have made the button more visible. In turn, this also improves our apps accessibility towards people that have color blindness.
