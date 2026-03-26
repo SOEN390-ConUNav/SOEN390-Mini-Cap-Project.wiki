@@ -177,3 +177,12 @@ For the first task, we found that the users were successfully completing their t
 For the second task, which was to successfully complete a route, the success rate was 100% which is great. We cannot infer anything for the average task time since every users had different distances to travel to their chosen location. The average satisfaction and ease of use rating were around 4.5 out of 5. This is overall satisfactory but improvement can be made. Users have suggested to have an alert or the app being able to detect when the user has arrived at their destination. They have also suggested that during the navigation, the map should keep the user's location centered in the map, and to have the ability to keep the direction oriented towards the "North" of the screen. Furthermore, they have suggested to have the results of the searches to be more dynamic and to show results while typing.
 
 For the third task, which was to use the POI feature to find a nearby restaurant and to use the find my next class feature, the users were all able to complete the task. The average time to complete this task was 56 seconds which is decent. We could always improve this metric but from the post task completion survey, the respondents found both task easy to use with a respective 4.72 and 4.45 Likert rating. While it is always nice to strive for the quickest and lowest time to completion statistics, if our users found that the app was satisfactory then we should put more of our focus in features that can bring more value to the users. However, from the comments sections for each feature it is noted that there was a request to display the POIs on the map and to make them clickable and to make the display next event more visible or easier to find. 
+
+## Improvement List
+* Improve back button visibility during navigation
+* Alert users that the trip has ended when users arrive at their destination
+* Keep user centered on the map when they are moving during a trip
+* Results on the search bar shows when user is typing in the search bar
+* The user's orientation stays the same on the map during the trip
+* Display and have clickable POIs on the map
+* Rename next event to a more obvious word for the next class feature
