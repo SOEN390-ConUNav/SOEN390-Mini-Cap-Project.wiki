@@ -94,6 +94,10 @@ Since the free version of UXTweaks only allows one task per survey, we collated 
 # Full Scale Usability Testing
 UXTweak free trial only allows three responses per survey, so we have conducted three sets of surveys each containing a task because we are limited to one task per survey. For each set of surveys, we have four identical survey so that we are able to gather enough responses to conduct a complete analysis of our app's usability.
 
+We divided our tasks to reflect the main features of our app. These features are our epics from our issues. The epics are: Concordia Map, Indoor and Outdoor navigation, Find my next class and Points of interests.
+
+The first two task focus on the outdoor navigation, while the third focuses on the point of interests and find my next class. Finally the fourth task asks the users to use the Concordia map overlay as well as the indoor navigation features.
+
 Survey Results:
 
 * [Part 1.1](https://app.uxtweak.com/iosapp/results/zE3n5p8zfQq4RDQhRGgTc/vGicTsh9WfzoRXU2xYu2M)
@@ -104,6 +108,10 @@ Survey Results:
 * [Part 2.2](https://app.uxtweak.com/iosapp/results/znoEOxcuegi6yNa5WmBvS/4zi2N9Y1Zc9INcAHyQAw0)
 * [Part 2.3](https://app.uxtweak.com/iosapp/results/i2uCwn5GcJM5SyRiXnzum/CbpY5rm9NsilyuYhB2Qny)
 * [Part 2.4](https://app.uxtweak.com/iosapp/results/dO5EE0wK5tDUDOGFSkQjH/AioWVsnF688oUtDFZDPOS)
+* [Part 3.1](https://app.uxtweak.com/iosapp/results/hHBpRVXtkauHc7ruXsTTk/3al7MqUtQVakLdfDZfRcL)
+* [Part 3.2](https://app.uxtweak.com/iosapp/results/ktf7VPrb63xZRvxf1ewAj/ZtYw6hltWKjCzRieUze3e)
+* [Part 3.3](https://app.uxtweak.com/iosapp/results/NbYiTAcCpd9m5yZwJo4dt/c1xyZF7OChVdJidqTecpx)
+* [Part 3.4](https://app.uxtweak.com/iosapp/results/2wFsHRC2lqELn9wYaOX74/jE8deJSzoirSDuTiFCfAc)
 
 # Testing Setup
 
@@ -128,6 +136,8 @@ Survey Results:
 | T2.1 | Search for a nearby McDonalds |
 | T2.2 | Start navigation |
 | T2.3 | Navigate to destination |
+| T3.1 | Use the POI feature to find a nearby restaurant |
+| T3.2 | Use the find my next class event to navigate to next class |
 
 ---
 
@@ -149,6 +159,14 @@ Task 2
 | Ease of use | Average rating given by users (1–5 Likert scale) | 4.55 |
 | Satisfaction | Average rating given by users (1–5 Likert scale) | 4.45 |
 | Would you use the app| Yes | 91% |
+
+Task 3
+| Metric | Description | Result |
+|------|-------------|-------|
+| Task Success Rate | Percentage of tasks completed successfully | 100% |
+| Average Task Time | Average time users needed to complete tasks | 56 secs |
+| Ease of use for POI | Average rating given by users (1–5 Likert scale) | 4.72 |
+| Ease of use for Find my next class| Average rating given by users (1–5 Likert scale) | 4.45 |
 ---
 
 ## 6.5.5 Analysis and Actions
@@ -157,3 +175,5 @@ In the preliminary survey, the overall reception of the application was positive
 For the first task, we found that the users were successfully completing their task, however, they were using on average, 50 seconds which we found odd. By inspecting the recordings, we found that users had a problem finding the back button during the navigation mode. To make it clearer and easier to use, we have made the button more visible. In turn, this also improves our apps accessibility towards people that have color blindness. 
 
 For the second task, which was to successfully complete a route, the success rate was 100% which is great. We cannot infer anything for the average task time since every users had different distances to travel to their chosen location. The average satisfaction and ease of use rating were around 4.5 out of 5. This is overall satisfactory but improvement can be made. Users have suggested to have an alert or the app being able to detect when the user has arrived at their destination. They have also suggested that during the navigation, the map should keep the user's location centered in the map, and to have the ability to keep the direction oriented towards the "North" of the screen. Furthermore, they have suggested to have the results of the searches to be more dynamic and to show results while typing.
+
+For the third task, which was to use the POI feature to find a nearby restaurant and to use the find my next class feature, the users were all able to complete the task. The average time to complete this task was 56 seconds which is decent. We could always improve this metric but from the post task completion survey, the respondents found both task easy to use with a respective 4.72 and 4.45 Likert rating. While it is always nice to strive for the quickest and lowest time to completion statistics, if our users found that the app was satisfactory then we should put more of our focus in features that can bring more value to the users. However, from the comments sections for each feature it is noted that there was a request to display the POIs on the map and to make them clickable and to make the display next event more visible or easier to find. 
