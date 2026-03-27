@@ -12,6 +12,7 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [US-2.6 Support for the Concordia Shuttle Service](#us-26-support-for-the-concordia-shuttle-service)
 * [US-2.6.2 Implement the Concordia Shuttle API](#us-262-implement-the-concordia-shuttle-api)
 * [US-2.7 Having different style polylines for outdoor directions depending on mode of transport](#us-27-having-different-style-polylines-for-outdoor-directions-depending-on-mode-of-transport)
+* [US-4.3 View directions to next class](#us-43-view-directions-to-next-class)
 * [US-4.4 Implement the Settings Page](#us-44-implement-the-settings-page)
 * [US-4.4.1 Implement the Settings Local Caching](#us-441-implement-the-settings-local-caching)
 * [US-5.6 Cross Campus Navigation](#us-56-cross-campus-navigation)
@@ -59,6 +60,11 @@ Link to [AT-2.6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/i
 Link to [AT-2.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/141)
 
 ![2026-03-07 13-25-11](https://github.com/user-attachments/assets/10325ebe-eaa4-4677-8a24-f53212275029)
+
+## US-4.3 View directions to next class
+Link to [AT-4.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/163)
+
+![2026-03-27 16-56-00](https://github.com/user-attachments/assets/e8391292-07b2-4329-9d41-8fb383eff1c9)
 
 ## US-4.4 Implement the Settings Page
 Link to [AT-4.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/168)
