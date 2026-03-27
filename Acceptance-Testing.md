@@ -36,22 +36,22 @@ For each release, here are the user story and their corresponding acceptance tes
 | &nbsp;&nbsp;↳[US-2.1.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/60) | [Integrated in user story](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/60#issue-3862976620) | Accepted |
 | &nbsp;&nbsp;↳[US-2.1.5](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/61) | [Integrated in user story](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/61#issue-3862979105) | Accepted |
 | &nbsp;&nbsp;↳[US-2.1.8](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/71) | [Integrated in user story](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/71#issue-3882552554) | Accepted |
-| [US 2.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/7) | [AT-2.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/160) | Partially Accepted |
+| [US 2.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/7) | [AT-2.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/160) | Accepted |
 | [US 2.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/8) | [Integrated in user story](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/8#issuecomment-3969690998) | Accepted |
-| [US 2.5](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/10) | [AT-2.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/141) | Partially Accepted |
-| [US-2.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/11) | [AT-2.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/161) | Rejected |
-| &nbsp;&nbsp;↳ [US-2.6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/64) | [AT-2.6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/162) | Rejected |
-| &nbsp;&nbsp;↳ [US 2.6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/135) | [AT-2.6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/143) | Rejected |
-| [US 2.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/137) | [AT-2.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/141) | Pending sign-off |
-| [US-4.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/18) | [AT-4.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/163) | Pending sign-off |
-| &nbsp;&nbsp;↳ [US-4.3.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/114) | [AT-4.3.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/164) | Pending sign-off |
-| &nbsp;&nbsp;↳ [US-4.3.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/116) | [AT-4.3.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/144) | Pending sign-off |
-| [US-4.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/65) | [AT-4.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/168) | Pending sign-off |
-| [US-5.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/21) | [AT-5.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/165) | Pending sign-off |
-| [US-5.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/32) | [AT-5.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/166) | Pending sign-off |
-| [US-5.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/33) | [AT-5.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/167) | Pending sign-off |
-| [US-5.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/34) | [AT-5.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/142) | Pending sign-off |
-| [US-5.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/35) | [AT-5.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/147) | Pending sign-off |
-| [US 6.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/22) | [AT-6.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/149) | Rejected |
-| [US 6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/23) | [AT-6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/150) | Partially accepted |
+| [US 2.5](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/10) | [AT-2.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/141) | Accepted |
+| [US-2.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/11) | [AT-2.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/161) | Accepted |
+| &nbsp;&nbsp;↳ [US-2.6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/64) | [AT-2.6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/162) | Accepted |
+| &nbsp;&nbsp;↳ [US 2.6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/135) | [AT-2.6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/143) | Accepted |
+| [US 2.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/137) | [AT-2.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/141) | Accepted |
+| [US-4.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/18) | [AT-4.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/163) | Accepted |
+| &nbsp;&nbsp;↳ [US-4.3.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/114) | [AT-4.3.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/164) | Accepted |
+| &nbsp;&nbsp;↳ [US-4.3.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/116) | [AT-4.3.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/144) | Accepted |
+| [US-4.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/65) | [AT-4.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/168) | Accepted |
+| [US-5.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/21) | [AT-5.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/165) | Accepted |
+| [US-5.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/32) | [AT-5.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/166) | Accepted |
+| [US-5.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/33) | [AT-5.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/167) | Accepted |
+| [US-5.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/34) | [AT-5.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/142) | Accepted |
+| [US-5.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/35) | [AT-5.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/147) | Accepted |
+| [US 6.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/22) | [AT-6.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/149) | Accepted |
+| [US 6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/23) | [AT-6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/150) | Accepted |
 | [US 6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/24) | [AT-6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/148) | Accepted |
