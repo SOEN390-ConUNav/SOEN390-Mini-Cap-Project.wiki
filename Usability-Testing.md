@@ -138,6 +138,8 @@ Survey Results:
 | T2.3 | Navigate to destination |
 | T3.1 | Use the POI feature to find a nearby restaurant |
 | T3.2 | Use the find my next class event to navigate to next class |
+| T4.1 | Check the shuttle bus schedule at different times of the day |
+| T4.2 | Use the indoor navigation to find room VL-209 and get there |
 
 ---
 
@@ -167,7 +169,18 @@ Task 3
 | Average Task Time | Average time users needed to complete tasks | 56 secs |
 | Ease of use for POI | Average rating given by users (1–5 Likert scale) | 4.72 |
 | Ease of use for Find my next class| Average rating given by users (1–5 Likert scale) | 4.45 |
+
+
+Task 4
+| Metric | Description | Result |
+|------|-------------|-------|
+| Task Success Rate | Percentage of tasks completed successfully | 100% |
+| Average Task Time | Average time users needed to complete tasks | 3 mins 41 secs |
+| Shuttle Schedule Accessibility & Intuitiveness | Average rating given by users (1–5 Likert scale) | 5.00 |
+| Indoor Navigation Clarity | Average rating given by users (1–5 Likert scale) | 4.33 |
+| Mental Effort (Shuttle Status) | Average effort to identify unavailable shuttles (1–5 scale) | 2.67 |
 ---
+
 
 ## 6.5.5 Analysis and Actions
 In the preliminary survey, the overall reception of the application was positive. However, we noted that some users had issues completing the survey, so we made it simpler to complete, with clearer instructions. 
@@ -178,6 +191,10 @@ For the second task, which was to successfully complete a route, the success rat
 
 For the third task, which was to use the POI feature to find a nearby restaurant and to use the find my next class feature, the users were all able to complete the task. The average time to complete this task was 56 seconds which is decent. We could always improve this metric but from the post task completion survey, the respondents found both task easy to use with a respective 4.72 and 4.45 Likert rating. While it is always nice to strive for the quickest and lowest time to completion statistics, if our users found that the app was satisfactory then we should put more of our focus in features that can bring more value to the users. However, from the comments sections for each feature it is noted that there was a request to display the POIs on the map and to make them clickable and to make the display next event more visible or easier to find. 
 
+For the fourth task, which was to check the shuttle bus schedule and use the indoor navigation to find room VL-209, the users were all able to complete the task. The shuttle schedule feature was rated perfectly for accessibility and intuitiveness with a 5 out of 5. However, the effort required to figure out if shuttles were not running got a lower score of 2.67 out of 5. From the comments, we found that users checking late at night had to manually scan the full schedule to make sure there were no more departures.
+
+For the indoor navigation, the visual clarity scored an average of 4.33 out of 5. This is overall satisfactory, but improvements can be made. We noted that users had issues with text overlapping on the map, and one user couldn't figure out how to navigate to the second floor of the VL building. Users have suggested displaying only the rooms near them to reduce clutter on the map, and to make the "exit building" button only appear at the specific step where they actually leave the building.
+
 ## Improvement List
 * Improve back button visibility during navigation
 * Alert users that the trip has ended when users arrive at their destination
@@ -186,3 +203,7 @@ For the third task, which was to use the POI feature to find a nearby restaurant
 * The user's orientation stays the same on the map during the trip
 * Display and have clickable POIs on the map
 * Rename next event to a more obvious word for the next class feature
+* Fix text overlapping issues on the indoor map navigation
+* Implement a filter to show rooms on the building/floor that you are on first
+* Adjust the "exit building" button to trigger only at the correct routing step
+* Add an explicit "No shuttles currently running" alert during off-hours
