@@ -124,6 +124,8 @@ Link to [AT-4.4.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/i
 ## AT-5.4 Cross Floor Navigation
 Link to [AT-5.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/142)
 
+![5 4](https://github.com/user-attachments/assets/aa76afd0-1083-47f5-9e6b-f363e47b7b0d)
+
 ## US-5.6 Cross Campus Navigation
 Link to [AT-5.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/147)
 
