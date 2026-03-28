@@ -1,4 +1,3 @@
-
 ## Tool of Choice
 We chose Maestro as our end-2-end testing framework because of its simplicity and its compatibility with Android app made by Expo React Native. The framework is capable of automatically identify and connect to a running emulator which makes the setup process very easy for all members of the team. Maestro lets us write flows which mimics user flow and how they would navigate through the app.
 
@@ -101,7 +100,7 @@ Link to [AT-4.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/iss
 ## US-4.3.1 Preview Next Class Route
 Link to [AT-4.3.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/164)
 
-![2026-03-28 13-24-12](https://github.com/user-attachments/assets/0a9549d1-3f8f-4909-9741-2faff4c14629)
+![3 4 1 (4)](https://github.com/user-attachments/assets/65231a7b-0a33-4736-867d-928e65a1df76)
 
 ## US-4.4 Implement the Settings Page
 Link to [AT-4.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/168)
