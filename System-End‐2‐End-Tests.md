@@ -7,6 +7,7 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [US-1.1 Create Maps with Location Tracking Part 2](#us-11-create-maps-with-location-tracking-part-2)
 * [US-1.2 Create Campuses Markers, The Toggle and The Outlines](#us-12-create-campuses-markers-the-toggle-and-the-outlines)
 * [US-2.1.3 Implement the Search Page](#us-213-implement-the-search-page)
+* [US-2.1.7 Implement the Nearby Search and Filters API](#us-217-implement-the-nearby-search-and-filters-api)
 * [US-2.1.8 Retrieve User Recent Search History](#us-218-retrieve-user-recent-search-history)
 * [US-2.2 Use Current Location as Start](#us-22-use-current-location-as-start)
 * [US-2.6 Support for the Concordia Shuttle Service](#us-26-support-for-the-concordia-shuttle-service)
@@ -36,6 +37,11 @@ Link to [AT-3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issue
 Link to [AT-4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
 
 ![2026-02-17 10-08-39](https://github.com/user-attachments/assets/af3ef56a-b589-4a3d-b470-895677e2da43)
+
+## US-2.1.7 Implement the Nearby Search and Filters API
+Link to [AT-2.1.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/212)
+
+![2026-03-27 21-00-54](https://github.com/user-attachments/assets/72b45275-5dd6-42f9-bdf1-e2cb701cbb4e)
 
 ## US-2.1.8 Retrieve User Recent Search History
 Link to [AT-5](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
