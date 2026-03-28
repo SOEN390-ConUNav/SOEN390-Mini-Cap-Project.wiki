@@ -6,6 +6,7 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [US-1.1 Create Maps with Location Tracking Part 1](#us-11-create-maps-with-location-tracking-part-1)
 * [US-1.1 Create Maps with Location Tracking Part 2](#us-11-create-maps-with-location-tracking-part-2)
 * [US-1.2 Create Campuses Markers, The Toggle and The Outlines](#us-12-create-campuses-markers-the-toggle-and-the-outlines)
+* [US-2.1.1 Implement the Navigation Page](#us-211-implement-the-navigation-page)
 * [US-2.1.3 Implement the Search Page](#us-213-implement-the-search-page)
 * [US-2.1.7 Implement the Nearby Search and Filters API](#us-217-implement-the-nearby-search-and-filters-api)
 * [US-2.1.8 Retrieve User Recent Search History](#us-218-retrieve-user-recent-search-history)
@@ -32,6 +33,11 @@ Link to [AT-2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issue
 ## US-1.2 Create Campuses Markers, The Toggle and The Outlines
 Link to [AT-3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
 ![2026-02-17 10-22-14](https://github.com/user-attachments/assets/4014922e-983a-4819-b71c-de3b2d19291c)
+
+## US-2.1.1 Implement the Navigation Page
+Link to [AT-2.1.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/213)
+
+![2026-03-27 21-11-06](https://github.com/user-attachments/assets/feff0d81-7cc0-4fb8-bfcb-867beea45278)
 
 ## US-2.1.3 Implement the Search Page
 Link to [AT-4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
