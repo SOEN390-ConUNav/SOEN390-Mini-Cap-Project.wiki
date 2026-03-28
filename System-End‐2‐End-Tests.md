@@ -8,6 +8,7 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [US-1.2 Create Campuses Markers, The Toggle and The Outlines](#us-12-create-campuses-markers-the-toggle-and-the-outlines)
 * [US-2.1.1 Implement the Navigation Page](#us-211-implement-the-navigation-page)
 * [US-2.1.3 Implement the Search Page](#us-213-implement-the-search-page)
+* [US-2.1.4 Implement the Directions HUD component](#us-214-mplement-the-directions-hud-component)
 * [US-2.1.7 Implement the Nearby Search and Filters API](#us-217-implement-the-nearby-search-and-filters-api)
 * [US-2.1.8 Retrieve User Recent Search History](#us-218-retrieve-user-recent-search-history)
 * [US-2.2 Use Current Location as Start](#us-22-use-current-location-as-start)
@@ -43,6 +44,11 @@ Link to [AT-2.1.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/i
 Link to [AT-4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
 
 ![2026-02-17 10-08-39](https://github.com/user-attachments/assets/af3ef56a-b589-4a3d-b470-895677e2da43)
+
+## US-2.1.4 Implement the Directions HUD component
+Link to [AT-2.1.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/214)
+
+![2026-03-27 21-21-01](https://github.com/user-attachments/assets/32df35ba-5ef9-4e41-b565-9b885d6c2b5a)
 
 ## US-2.1.7 Implement the Nearby Search and Filters API
 Link to [AT-2.1.7](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/212)
