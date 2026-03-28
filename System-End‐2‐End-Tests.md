@@ -26,6 +26,7 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [US-6.1 Display POIs based on distance filter set by user](#us-61-display-pois-based-on-distance-filter-set-by-user)
 * [US-6.2 Select a POI for more details and prompt to nav](#us-62-select-a-poi-for-more-details-and-prompt-to-nav)
 * [AT-5.3: [Fine Grained] Indoor Points of Interest](#indoor-points-of-interest)
+* [AT-6.3: Directions Selected POI](#at-directions-selected-poi)
 
 ## US-1.1 Create Maps with Location Tracking Part 1
 Link to [AT-1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
@@ -129,9 +130,12 @@ Link to [AT-6.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/iss
 ![2026-03-07 13-33-57](https://github.com/user-attachments/assets/2bda0f54-2e29-4a3a-8768-da34865a377b)
 
 ## US-6.2 Select a POI for more details and prompt to nav
-Link to [AT-6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/150)
+Link to [AT-6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/150
 
 ![2026-03-07 13-51-38](https://github.com/user-attachments/assets/bac7283a-b1c5-4d26-a488-9ae4d95241ec)
+
+## AT-6.3 Directions Selected POI
+Link to [AT-6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/148)
 
 ## Indoor Points of Interest
 Link [AT-5.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/167)
