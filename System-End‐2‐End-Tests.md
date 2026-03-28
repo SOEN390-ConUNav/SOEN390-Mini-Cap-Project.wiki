@@ -126,12 +126,12 @@ Link to [AT-4.4.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/i
 ## AT-5.1 Shortest Route To Next Class
 Link to [AT-5.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/166)
 
-![5 2](https://github.com/user-attachments/assets/a40cfeb4-df24-458e-9954-3fac1599860f)
+![5 1](https://github.com/user-attachments/assets/cbf7f612-a98f-4af9-8596-1498b59e9725)
 
 ## AT-5.2 Show Indoor Current Location And Destination
 Link to [AT-5.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/165)
 
-![5 1](https://github.com/user-attachments/assets/a40cfeb4-df24-458e-9954-3fac1599860f)
+![5 2](https://github.com/user-attachments/assets/a40cfeb4-df24-458e-9954-3fac1599860f)
 
 ## AT-5.4 Cross Floor Navigation
 Link to [AT-5.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/142)
