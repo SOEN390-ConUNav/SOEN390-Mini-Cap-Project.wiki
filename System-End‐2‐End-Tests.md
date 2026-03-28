@@ -18,7 +18,7 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [US-2.6.2 Implement the Concordia Shuttle API](#us-262-implement-the-concordia-shuttle-api)
 * [US-2.7 Having different style polylines for outdoor directions depending on mode of transport](#us-27-having-different-style-polylines-for-outdoor-directions-depending-on-mode-of-transport)
 * [US-4.3 View directions to next class](#us-43-view-directions-to-next-class)
-* [US-4.3.1 Preview Next Class Route](#us-431-preview-next-class-route)
+* [US-4.3.1 Preview Next Class Route](#us-431-view-directions-to-next-class)
 * [US-4.4 Implement the Settings Page](#us-44-implement-the-settings-page)
 * [US-4.4.1 Implement the Settings Local Caching](#us-441-implement-the-settings-local-caching)
 * [US-5.6 Cross Campus Navigation](#us-56-cross-campus-navigation)
