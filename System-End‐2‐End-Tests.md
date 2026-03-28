@@ -13,6 +13,7 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [US-2.1.7 Implement the Nearby Search and Filters API](#us-217-implement-the-nearby-search-and-filters-api)
 * [US-2.1.8 Retrieve User Recent Search History](#us-218-retrieve-user-recent-search-history)
 * [US-2.2 Use Current Location as Start](#us-22-use-current-location-as-start)
+* [US-2.3 Display Outdoor Directions on the Map](#us-23-display-outdoor-directions-on-the-map)
 * [US-2.6 Support for the Concordia Shuttle Service](#us-26-support-for-the-concordia-shuttle-service)
 * [US-2.6.2 Implement the Concordia Shuttle API](#us-262-implement-the-concordia-shuttle-api)
 * [US-2.7 Having different style polylines for outdoor directions depending on mode of transport](#us-27-having-different-style-polylines-for-outdoor-directions-depending-on-mode-of-transport)
@@ -70,6 +71,11 @@ Link to [AT-5](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issue
 Link to [AT-2.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/160)
 
 ![2026-03-22 13-46-41](https://github.com/user-attachments/assets/7838e631-3879-423b-9310-720336e712ae)
+
+## US-2.3 Display Outdoor Directions on the Map
+Link to [AT-2.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/216)
+
+![2026-03-27 21-33-51](https://github.com/user-attachments/assets/7e500403-b599-4b1c-aff2-fb70f3aa0597)
 
 ## US-2.6 Support for the Concordia Shuttle Service
 Link to [AT-2.6](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/161)
