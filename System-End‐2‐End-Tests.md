@@ -22,6 +22,7 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [AT-4.3.2: [Fine Grained] Routing to Next Class](#at-432-routing-to-next-class)
 * [US-4.4 Implement the Settings Page](#us-44-implement-the-settings-page)
 * [US-4.4.1 Implement the Settings Local Caching](#us-441-implement-the-settings-local-caching)
+* [AT-5.1: [Fine Grained] Shortest Route To Next Class](#AT-51-shortest-route-to-next-class)
 * [AT-5.2: [Fine Grained] Show Indoor Current Location And Destination](#AT-52-show-indoor-current-location-and-destination)
 * [AT-5.4: [Fine Grained] Cross Floor Navigation](#AT-54-cross-floor-navigation)
 * [US-5.6 Cross Campus Navigation](#us-56-cross-campus-navigation)
@@ -122,10 +123,15 @@ Link to [AT-4.4.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/i
 
 ![2026-03-22 13-36-34](https://github.com/user-attachments/assets/556ac4ea-33ff-4df1-877f-9765b3171822)
 
-## AT-5.2 Show Indoor Current Location And Destination
-Link to [AT-5.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/166)
+## AT-5.1 Shortest Route To Next Class
+Link to [AT-5.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/166)
 
 ![5 2](https://github.com/user-attachments/assets/a40cfeb4-df24-458e-9954-3fac1599860f)
+
+## AT-5.2 Show Indoor Current Location And Destination
+Link to [AT-5.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/165)
+
+![5 1](https://github.com/user-attachments/assets/a40cfeb4-df24-458e-9954-3fac1599860f)
 
 ## AT-5.4 Cross Floor Navigation
 Link to [AT-5.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/142)
