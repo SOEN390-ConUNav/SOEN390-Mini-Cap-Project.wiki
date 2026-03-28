@@ -106,7 +106,7 @@ Link to [AT-4.3.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/i
 ## AT-4.3.2 Routing to Next Class
 Link to [AT-4.3.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/144)
 
-
+![3 4 2](https://github.com/user-attachments/assets/0a830d10-bbdc-4c0e-983d-7361b9d07669)
 
 ## US-4.4 Implement the Settings Page
 Link to [AT-4.4](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/168)
