@@ -25,8 +25,9 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [US-5.6 Cross Campus Navigation](#us-56-cross-campus-navigation)
 * [US-6.1 Display POIs based on distance filter set by user](#us-61-display-pois-based-on-distance-filter-set-by-user)
 * [US-6.2 Select a POI for more details and prompt to nav](#us-62-select-a-poi-for-more-details-and-prompt-to-nav)
-* [AT-5.3: [Fine Grained] Indoor Points of Interest](#indoor-points-of-interest)
 * [AT-6.3: Directions Selected POI](#at-directions-selected-poi)
+* [AT-5.3: [Fine Grained] Indoor Points of Interest](#indoor-points-of-interest)
+
 
 ## US-1.1 Create Maps with Location Tracking Part 1
 Link to [AT-1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/89)
