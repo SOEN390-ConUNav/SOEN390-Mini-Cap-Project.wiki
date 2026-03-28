@@ -18,8 +18,8 @@ The GIFs below show our project's Maestro E2E Tests. Each GIF is also linked to 
 * [US-2.6.2 Implement the Concordia Shuttle API](#us-262-implement-the-concordia-shuttle-api)
 * [US-2.7 Having different style polylines for outdoor directions depending on mode of transport](#us-27-having-different-style-polylines-for-outdoor-directions-depending-on-mode-of-transport)
 * [US-4.3 View directions to next class](#us-43-view-directions-to-next-class)
-* [US-4.3.1 Preview Next Class Route](#us-431-preview-next-class-route)
-* [US-4.3.2 Routing to Next Class](#us-432-routing-to-next-class)
+* [AT-4.3.1: [Fine Grained] Preview Next Class Route](#at-431-preview-next-class-route)
+* [AT-4.3.2: [Fine Grained] Routing to Next Class](#at-432-routing-to-next-class)
 * [US-4.4 Implement the Settings Page](#us-44-implement-the-settings-page)
 * [US-4.4.1 Implement the Settings Local Caching](#us-441-implement-the-settings-local-caching)
 * [US-5.6 Cross Campus Navigation](#us-56-cross-campus-navigation)
@@ -98,12 +98,12 @@ Link to [AT-4.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/iss
 
 ![2026-03-27 16-56-00](https://github.com/user-attachments/assets/e8391292-07b2-4329-9d41-8fb383eff1c9)
 
-## US-4.3.1 Preview Next Class Route
+## AT-4.3.1 Preview Next Class Route
 Link to [AT-4.3.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/164)
 
 ![3 4 1 (4)](https://github.com/user-attachments/assets/65231a7b-0a33-4736-867d-928e65a1df76)
 
-## US-4.3.2 Routing to Next Class
+## AT-4.3.2 Routing to Next Class
 Link to [AT-4.3.1](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/144)
 
 
