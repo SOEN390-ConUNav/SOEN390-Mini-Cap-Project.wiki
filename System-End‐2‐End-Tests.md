@@ -138,6 +138,8 @@ Link to [AT-6.2](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/iss
 ## AT-6.3 Directions Selected POI
 Link to [AT-6.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/148)
 
+![6 3](https://github.com/user-attachments/assets/34f2c6d7-420a-43f8-a725-528394e66bbc)
+
 ## Indoor Points of Interest
 Link [AT-5.3](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/167)
 
