@@ -65,3 +65,19 @@ Most of the refactoring that occurred were based on [Refactoring Guru's catalog 
 |:-----------|:------------:|:------------:|
 |Replace parameters with method call|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/b7edd6f9715c434d768880a2d44caba2a4be96ae| Separation of concern from the component `SearchPanel` with the hook functionality |
 |Extract logic|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/fbbd3266406cbefab02d2bcd1bcfbdf23ddcb3e0| Kept unique logic of `NearbyPlaceItems` within unique reusable component |
+
+## Sprint 6
+
+### Remove Dead Code from NavigationInfoTop and NavigationInfoTopExt Components
+| Refactoring type | Commit | Comments |
+|:-----------|:------------:|:------------:|
+|Remove Dead Code|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/219/changes/681873845b0d76e752b6788de4d0715e8533dd75|Removed `NavigationInfoTop` component that was not being used|
+|Remove Dead Code|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/219/changes/cd41174396606c02d31323005fde07791baf1c33|Removed `NavigationInfoTopExt` component that was not being used|
+
+### Add ModalHeader Component
+| Refactoring type | Commit | Comments |
+|:-----------|:------------:|:------------:|
+|Extract Class|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/220/changes/2b9d994036530ece789a9a8ec0d42544901d8fa7| Added `ModalHeader` component to reduce duplicated lines related to layout|
+|Extract Class|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/220/changes/97b114d36e2aaa33bd422627e1b3e7d4ab68e02c#diff-0a3929452ff749b01de35a166fc7dbb5f52df15d6aee7c21cbef3be7ea919121R52-R56|made use of the new component|
+|Extract Class|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/220/changes/97b114d36e2aaa33bd422627e1b3e7d4ab68e02c#diff-573ab199931fba8a2307e5c9f63c393a06464087e7d6b1789974e29f4c3b7a21R199-R204|made use of the new component|
+
