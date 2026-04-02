@@ -201,7 +201,8 @@ For the indoor navigation, the visual clarity scored an average of 4.33 out of 5
 * Keep user centered on the map when they are moving during a trip
   Related Commit: https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/223/changes/215f470e11f7e941be9064338868856788bd6a02
 * Results on the search bar shows when user is typing in the search bar
-* The user's orientation stays the same on the map during the trip
+* The user's orientation stays the same on the map during the trip.
+  Related commit: https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/223/changes/d039740b41b64add0b273f880204c32f0ff355b9
 * Display and have clickable POIs on the map
 * Rename next event to a more obvious word for the next class feature
 * Fix text overlapping issues on the indoor map navigation
