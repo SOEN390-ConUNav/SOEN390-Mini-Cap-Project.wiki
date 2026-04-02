@@ -203,7 +203,8 @@ For the indoor navigation, the visual clarity scored an average of 4.33 out of 5
 * Results on the search bar shows when user is typing in the search bar
 * The user's orientation stays the same on the map during the trip.
   Related commit: https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/223/changes/d039740b41b64add0b273f880204c32f0ff355b9
-* Display and have clickable POIs on the map
+* Display and have clickable POIs on the map.
+Related Commit: 2e9f3988bfd6c4ff012c693945a10a4b4f0e6fbb
 * Rename next event to a more obvious word for the next class feature
 * Fix text overlapping issues on the indoor map navigation
 * Implement a filter to show rooms on the building/floor that you are on first
