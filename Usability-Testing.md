@@ -198,7 +198,7 @@ For the indoor navigation, the visual clarity scored an average of 4.33 out of 5
 ## Improvement List
 * Improve back button visibility during navigation
 * Alert users that the trip has ended when users arrive at their destination
-* Keep user centered on the map when they are moving during a trip
+* Keep user centered on the map when they are moving during a trip.
   Related Commit: https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/223/changes/215f470e11f7e941be9064338868856788bd6a02
 * Results on the search bar shows when user is typing in the search bar
 * The user's orientation stays the same on the map during the trip.
