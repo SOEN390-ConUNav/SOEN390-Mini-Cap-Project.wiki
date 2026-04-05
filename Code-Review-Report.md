@@ -36,3 +36,14 @@ This PR discusses some questions on the code and some refactoring suggestions as
 
 ### PR 1. [Added Test Coverage Documentation Generation and Deployments](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/192)
 This PR concerned the implementation of test coverage for ConUNav. With it, came a new challenge, should we open source the results for the sake of viewing things easily by having the possibility to link them in the wiki at the expense of having these results be public to everyone? One could argue, external users besides the professor need to have access to this information. In the end, for the sake of simplifying things for the teacher, the results were open sourced.
+
+### PR 2. [Dynamic Search](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/225)
+This PR discusses how a section of the code was suboptimal. A reviewer suggested the use of fake timers as to smooth things out when using the app. Furthermore, there is a refactor change after another reviewer pointed out that there was duplicate code thus having the author fix that. Otherwise SonarQube judged to PR to be up with the set standards
+
+### PR 3. [POI Map](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/227)
+This PR discuses the possibility of a race condition when the user wants to view parking, restaurants but clicks on the filters in succession to quickly which leads to an improper display of POIS (points of interest), ex: showing parking when you are on restaurants. The author however thoroughly tested this possibility and explained that whilst it could in theory happen (the race condition), it had never shown itself in while testing. Thus, no change was made. Following this, another refactoring comment was made suggesting to remove duplicate code and instead extracting it to make another file from which the ordinal files can import from. Finally, some tests were added after a reviewer's reminder.
+
+### PR 4. [Implemented Composite Design Pattern to Settings](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/229)
+This PR discusses how some code could be better written with the help of an `export`, then the author implemented that comment into the code. Furthermore, some code was duplicated as pointed out by a reviewer which then got merged into one by the author. Finally, SonarQube made sure the PR was up to standards before the merge.
+
+### PR 5.
