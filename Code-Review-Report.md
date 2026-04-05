@@ -33,3 +33,6 @@ This PR discusses the lack of tests pointed out by SonarQube percentage coverage
 This PR discusses some questions on the code and some refactoring suggestions as to keep things clear and easy to read.
 
 ## Release 3 - Top 5 Pull Requests
+
+### PR 1. [Added Test Coverage Documentation Generation and Deployments](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/192)
+This PR concerned the implementation of test coverage for ConUNav. With it, came a new challenge, should we open source the results for the sake of viewing things easily by having the possibility to link them in the wiki at the expense of having these results be public to everyone? One could argue, external users besides the professor need to have access to this information. In the end, for the sake of simplifying things for the teacher, the results were open sourced.
