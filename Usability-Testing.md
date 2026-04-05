@@ -201,15 +201,17 @@ For the indoor navigation, the visual clarity scored an average of 4.33 out of 5
 
 ## Improvement List
 * Improve back button visibility during navigation
-* Alert users that the trip has ended when users arrive at their destination
+  [Related Commit](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/741870e2972ab47fbea607e9b372acabc4978ff0)
+* Alert users that the trip has ended when users arrive at their destination 
+  [Related Commit](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/d06cc7bc0acdd5b86c9159a90e1632c7ccdabd24)
 * Keep user centered on the map when they are moving during a trip.
-  Related Commit: https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/223/changes/215f470e11f7e941be9064338868856788bd6a02
+  [Related Commit](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/223/changes/215f470e11f7e941be9064338868856788bd6a02)
 * Results on the search bar shows when user is typing in the search bar
-Related Commit: https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/225/changes/d37f1661e82ee2d9e9e9278542684bfa087db24f
+  [Related Commit](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/225/changes/d37f1661e82ee2d9e9e9278542684bfa087db24f)
 * The user's orientation stays the same on the map during the trip.
-  Related commit: https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/223/changes/d039740b41b64add0b273f880204c32f0ff355b9
+  [Related commit](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/223/changes/d039740b41b64add0b273f880204c32f0ff355b9)
 * Display and have clickable POIs on the map.
-Related Commit: [2e9f3988bfd6c4ff012c693945a10a4b4f0e6fbb](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/227/commits/2e9f3988bfd6c4ff012c693945a10a4b4f0e6fbb)
+  [Related Commit](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/227/commits/2e9f3988bfd6c4ff012c693945a10a4b4f0e6fbb)
 * Rename next event to a more obvious word for the next class feature
 * Fix text overlapping issues on the indoor map navigation
 * Implement a filter to show rooms on the building/floor that you are on first
