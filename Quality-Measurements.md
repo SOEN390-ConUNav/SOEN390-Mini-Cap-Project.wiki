@@ -66,3 +66,18 @@ The maintainability issues were mostly addressed in this [PR](https://github.com
 |[Replace primitive type with type code](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/201/changes/75d029dbe709d6a04389c8364ccd04f9d59acb74)|
 |[Extract error message helper](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/201/changes/f1087a67847c5e0f5338294cd20890760cc7113c)|
 |[dead code removal](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/201/changes/13609b09600ec8f223e12bd6d274e104e15c9b24)|
+
+### Sprint 6
+<img width="90%" height="auto" alt="image" src="https://github.com/user-attachments/assets/e2bca785-129d-473c-8c65-2b5145dfb7fa" />
+
+### Metrics
+- **Lines of Code:** ~19,000 (≈ +2,000 since last sprint)
+- **Security Issues:** 0 - maintaining a high security standard
+- **Duplication:** 0.3% - decrease from previous sprint as we added more code without adding new duplication
+- **Test Coverage:** 88.8% - very slight decrease from sprint 5, still great standard.
+- **Maintainability:** Rating **A** - no new issues were introduced.
+- **Reliability:** Rating **A**
+- **Cognitive Complexity:** 1613
+- **Cyclomatic Complexity:** 2707
+
+No issues were resolved in this sprint. The remaining issues were taken care of in sprint 5, and there were no new issues introduced in sprint 6.
