@@ -9,3 +9,6 @@ Three bugs were encountered, documented, and resolved this sprint. View [here](h
 
 ## Sprint 5
 Two bugs were encountered and documented during this sprint. View [here](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues?q=is%3Aissue%20state%3Aclosed%20type%3ABug%20milestone%3A%22Sprint%205%22) for the resolved one and [here](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues/194) for the open bug.
+
+## Sprint 6
+ 1 bug was encountered, documented, and fixed during this sprint. View [here](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/issues?q=is%3Aissue%20state%3Aclosed%20type%3ABug%20milestone%3A%22Sprint%206%22)
