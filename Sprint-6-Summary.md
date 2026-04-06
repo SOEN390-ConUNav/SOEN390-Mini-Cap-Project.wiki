@@ -9,7 +9,8 @@ Since the core features had already been completed, Sprint 6 was mostly centered
 There were no user stories planned for this sprint as all user stories were completed in Sprint 5. There were only bugs, refactoring, and improvements collected from the usability testing. 
 
 ## Burndown Chart
-ADD BURNDOWN CHART HERE 
+<img width="952" height="475" alt="image" src="https://github.com/user-attachments/assets/45fbd8f8-d924-40b5-a340-afe6c805d0aa" />
+
 
 
 ## Retrospective
