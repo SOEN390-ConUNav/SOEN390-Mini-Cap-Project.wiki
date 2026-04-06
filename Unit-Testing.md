@@ -44,9 +44,10 @@ We did not write any unit tests for the frontend during this sprint
 ## Sprint 6 report
 
 ### Frontend report for unit tests
-
+<img alt="image" src="https://github.com/user-attachments/assets/b3961ca3-9ef9-4b9c-98c3-8afc186a47f2" />
 
 ### Backend report for unit tests
+<img alt="image" src="https://github.com/user-attachments/assets/9298ec12-487c-45de-b14c-0c7044af354d" />
 
 
 
