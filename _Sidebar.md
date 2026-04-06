@@ -9,7 +9,7 @@
    - [3.3 Sprint 3 Summary](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/Sprint-3-Summary)
   - [3.4 Sprint 4 Summary](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/Sprint-4-Summary)
   - [3.4 Sprint 5 Summary](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/Sprint-5-Summary)
- - [3.4 Sprint 6 Summary](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/Sprint-6-Summary)
+   - [3.5 Sprint 6 Summary](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/wiki/Sprint-6-Summary)
 - [4. Architecture](Architecture)
    - [4.2 Domain Model](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/Domain-Model)
    - [4.3 Component Diagram](https://github.com/DaKingzz/SOEN390-Mini-Cap-Project/wiki/Component-Diagram)
