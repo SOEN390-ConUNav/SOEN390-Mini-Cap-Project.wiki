@@ -73,11 +73,20 @@ Most of the refactoring that occurred were based on [Refactoring Guru's catalog 
 |:-----------|:------------:|:------------:|
 |Remove Dead Code|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/219/changes/681873845b0d76e752b6788de4d0715e8533dd75|Removed `NavigationInfoTop` component that was not being used|
 |Remove Dead Code|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/219/changes/cd41174396606c02d31323005fde07791baf1c33|Removed `NavigationInfoTopExt` component that was not being used|
-
-### Add ModalHeader Component
-| Refactoring type | Commit | Comments |
-|:-----------|:------------:|:------------:|
 |Extract Class|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/220/changes/2b9d994036530ece789a9a8ec0d42544901d8fa7| Added `ModalHeader` component to reduce duplicated lines related to layout|
 |Extract Class|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/220/changes/97b114d36e2aaa33bd422627e1b3e7d4ab68e02c#diff-0a3929452ff749b01de35a166fc7dbb5f52df15d6aee7c21cbef3be7ea919121R52-R56|made use of the new component|
 |Extract Class|https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/220/changes/97b114d36e2aaa33bd422627e1b3e7d4ab68e02c#diff-573ab199931fba8a2307e5c9f63c393a06464087e7d6b1789974e29f4c3b7a21R199-R204|made use of the new component|
+| Extract Class | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/db657e417ebf52c57f59991369ecccd9a8d2a607#diff-5ff51ed64ef3d2be81d89369639ba64e049b8052R16 | Extracted `SettingsCard` into `mobile/src/components/settings/SettingsCard.tsx` to standardize settings card layout. |
+| Extract Class | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/db657e417ebf52c57f59991369ecccd9a8d2a607#diff-ab38a4b3e9106292be9e404bb4d46f9415d9f3beR29 | Extracted `SettingsSwitchRow` into `mobile/src/components/settings/SettingsSwitchRow.tsx` to reuse switch row UI across settings screens. |
+| Extract Class | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/db657e417ebf52c57f59991369ecccd9a8d2a607#diff-3475622c21d86e90e98e823dd9ff5d14aa44adc8R11 | Extracted `SettingsSectionLabel` into `mobile/src/components/settings/SettingsSectionLabel.tsx` to reuse section headers in settings screens. |
+| Extract Class | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/db657e417ebf52c57f59991369ecccd9a8d2a607#diff-b9f0cc0bed885af2d4bfcbb57de1d7c5cfcb46c0R19 | Extracted `SettingsRowHeader` into `mobile/src/components/settings/SettingsRowHeader.tsx` to centralize row header structure. |
+| Extract Class | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/db657e417ebf52c57f59991369ecccd9a8d2a607#diff-7d16fcd76dc2f7edd3f94df9b2a7a311f8a25a71R24 | Extracted `SettingsLinkRow` into `mobile/src/components/settings/SettingsLinkRow.tsx` for consistent link rows. |
+| Extract Class | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/db657e417ebf52c57f59991369ecccd9a8d2a607#diff-f60a182e4ca9cc08b9a127da0b36bfcaa1529bbcR51 | Extracted `SettingsLegalText` helpers into `mobile/src/components/settings/SettingsLegalText.tsx` to reuse legal text blocks. |
+| Extract Class | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/db657e417ebf52c57f59991369ecccd9a8d2a607#diff-677d158ed3018e9f4ac5a18789f50fd87df5bd03R19 | Extracted `SettingsStepCard` into `mobile/src/components/settings/SettingsStepCard.tsx` to reuse step-based card layouts. |
+| Extract Class | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/db657e417ebf52c57f59991369ecccd9a8d2a607#diff-33dc5703322da70cfe4acf5a6d8fb7907d56545bR12 | Extracted `SettingsIconCircle` into `mobile/src/components/settings/SettingsIconCircle.tsx` to reuse icon badge styling. |
+| Extract Class | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/2b9d994036530ece789a9a8ec0d42544901d8fa7#diff-4d39142e39ecd408e660614ea21f84770b9c105eR14 | Extracted `ModalHeader` into `mobile/src/components/ModalHeader.tsx` to reuse modal header layout. |
+| Extract Class | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/d3130eddb52a4e72596de3b24b2c1981f65fb2fa#diff-2332ff0eedcc057b5f383c7838e902b88392aeaeR16 | Extracted `PoiDetailsContent` into `mobile/src/components/PoiDetailsContent.tsx` to isolate POI detail rendering. |
+| Extract Method | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/13eb0f721afa12093050b2dcbca1d3b8f79fd99b#diff-54e41839cbddd831e1d163b370e1a7daea4efd44R41 | Extracted `resolveCoordinates` in `mobile/src/components/SearchPanel.tsx` to centralize coordinate selection logic. |
+| Replace Magic Number with Symbolic Constant | https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/038c7f89d65c0ffda815c7f7c1efe051a58cb9d4#diff-f364e656d8f7b393f37dcf4f6c441e4cb9f214faR1 | Replaced inline place type literals with `PLACE_TYPES` in `mobile/src/constants/placeTypes.ts`. |
+
 
