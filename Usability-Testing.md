@@ -214,8 +214,5 @@ For the indoor navigation, the visual clarity scored an average of 4.33 out of 5
   [Related Commit](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/227/commits/2e9f3988bfd6c4ff012c693945a10a4b4f0e6fbb)
 * Rename next event to a more obvious word for the next class feature
   [Replated Commit](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/commit/74100996a335b12ed6be612e0b8c5e98a44dda5f)
-* Fix text overlapping issues on the indoor map navigation
 * Implement a filter to show rooms on the building/floor that you are on first. 
 [Replated Commit](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/221/changes/b9fe71dccc804d0871dbaf58e46c442d0ad77639)
-* Adjust the "exit building" button to trigger only at the correct routing step
-* Add an explicit "No shuttles currently running" alert during off-hours
