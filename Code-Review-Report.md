@@ -46,4 +46,5 @@ This PR discuses the possibility of a race condition when the user wants to view
 ### PR 4. [Implemented Composite Design Pattern to Settings](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/229)
 This PR discusses how some code could be better written with the help of an `export`, then the author implemented that comment into the code. Furthermore, some code was duplicated as pointed out by a reviewer which then got merged into one by the author. Finally, SonarQube made sure the PR was up to standards before the merge.
 
-### PR 5.
+### PR 5. [Dark Mode Fix](https://github.com/SOEN390-ConUNav/SOEN390-Mini-Cap-Project/pull/233)
+This PR discusses the fact that no core feature was modified, only the styling thus after further analysis and checks, the PR was approved without any issues.
